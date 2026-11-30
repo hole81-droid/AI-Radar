@@ -3818,3 +3818,6 @@ CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 
 
 ## [2026-11-30] scan | 항목 5건, 반영 0건(전부 뉴스레터만, 11-29 소급 항목은 별도)
 - 신규 페이지 없음. Antigravity 쿼터 4배 소모 논란(11-30 철회 확인)·GameAnything 논문·AI Frontier Korea EP125 재게재. Udemy 주간 점검 필요(월요일, 사용자 대화형 세션).
+
+## [2026-11-30] scan | ⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-11-30 (PR #6)
+- `gh pr merge --auto --squash`가 "Protected branch rules not configured for this branch"로 거부됨(auto-merge 사용 불가). 즉시 머지로 우회하지 않고 PR을 열어 둠.
