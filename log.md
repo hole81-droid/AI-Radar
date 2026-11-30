@@ -3831,3 +3831,27 @@ CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 
 - 신규: updates 3(2026-11-30-anthropic-mythos-5-2-govcloud · 2026-11-30-mollick-organizational-ai-gap · 2026-11-30-latent-space-canva-craft-brush-mcp), use-case 1(hardman-ld-four-ai-builds-effect-sizes). 갱신: 2026-11-28-claude-code-task-framing-study(HN 1,017점 후속), claude-code 허브·index·timeline·case-catalog. raw/2026-12/ 4건.
 - 뉴스레터 2026-12-01(공백 없음). 도구 실사용 평가 1건(HN 사보타주 논쟁). Udemy는 데일리 제외 규칙에 따라 미점검(마지막 주간 점검 11-16, 점검 지연).
 - 한계: Harvard Business Impact 403, MIT Sloan 403, Reddit RSS 빈 응답으로 미확인. HBR 슈퍼스타 기업 글은 유료벽(제목 수준). AX LABS RSS에 날짜가 없어 신규 글을 제목으로만 대조(전부 기존 반영분). YouTube 2건은 제목 수준. AI Frontier Korea 오늘 신규 업로드 없음.
+
+## [2026-12-01] ingest | 스캔 4차 정지(11-18~11-30) 원인 기록 + 저장소 쪽 외부 감시 신설
+
+**증상**: 11-17 스캔은 정상(exit 0, `6a4d842`)이었는데 11-18부터 iMac의 07:00 스캔 로그가
+**한 줄도 없다.** 디스크 13GB 여유, 토큰 유효(108자), plist·스크립트 모두 정상이었다.
+
+**근본 원인 — 앞선 세 번과 다르다**: 11-18 00:10 비정상 재부팅(로그인 세션이 `crash`로 종료)
+후 **13일간 GUI 로그인이 없었다**(`last`: console 세션이 11-16 22:19~crash, 다음 로그인이
+12-01 08:36). 사용자 LaunchAgent는 `gui/<uid>` 도메인에서만 적재되므로 전원이 켜져 있어도
+로그인 전에는 스캔도 sync도 아예 실행되지 않는다. 오늘 로그인 직후 sync 잡의 `runs`가 1이
+된 것(15분 주기인데 13일간 1회)이 그 증거다. `autorestart`는 이미 1이라 전원 복귀는 되지만,
+FileVault가 On이라 재부팅 후 로그인 화면에서 멈춘다.
+
+**로컬 감시의 한계를 인정한다**: 11-16에 붙인 정지 감시(`ai-radar-sync.sh`)는 같은
+LaunchAgent라 **함께 잠들어 이 유형을 구조적으로 못 잡는다.** 이번에도 사용자가 물어서 발견했다.
+
+**조치**: `.github/workflows/scan-watchdog.yml` 신설 — GitHub에서 매일 23:00(KST) `newsletter/`
+최신 날짜를 보고 2일 넘게 밀리면 이슈를 열고(원인 4종·점검 순서 포함) 복구되면 자동으로 닫는다.
+iMac의 전원·로그인 상태와 무관하게 돈다. 커밋 활동이 아니라 **뉴스레터 날짜**를 보는 이유는
+규칙 수정·정정 커밋으로도 활동은 생기지만 그것이 스캔 생존을 뜻하지는 않기 때문이다.
+
+**남은 한계(사용자 결정 사항)**: 감시는 알려줄 뿐 재부팅 후 미로그인 자체를 막지 못한다.
+없애려면 FileVault 해제(보안 저하) 또는 LaunchDaemon 전환(키체인 토큰 접근·알림 불가)이
+필요해 둘 다 권하지 않았다. 현 구조에서는 "멈춘 것을 빨리 아는 것"이 최선이다.
