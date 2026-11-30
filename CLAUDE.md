@@ -443,13 +443,19 @@ date: YYYY-MM-DD
   Browser pane으로 최신순 쿼리 2개(`lang=ko`·`lang=en`)를 열고 `scripts/udemy-extract.js`로 카드를 뽑는다.
   페이지 전문을 읽지 않는다 — 검색 결과를 통째로 읽으면 한 페이지에 3천 자가 넘는다.
   카테고리별 상위 전면 재수집은 분기 1회.
-- **논문(저비용, 필수 — 2026-11-30 신설)**: curl 두 번이면 끝난다 —
-  `https://huggingface.co/api/daily_papers?limit=30`(최신 제출)과 `?sort=trending&limit=20`(화제).
-  JSON이라 파싱이 싸고 `ai_summary`·`ai_keywords`가 들어 있어 제목이 애매해도 추가 fetch 없이 판단된다.
-  에이전트 구조·권한 설계·평가·비용 절감·컴퓨터 사용 쪽만 보고, 원문(arxiv abs)은 채택 후보에만 1회 연다.
-  **trending에는 2023~2024년 고전이 섞이니 `publishedAt`을 반드시 확인한다.**
-  **Papers with Code는 폐쇄됐다(302 → Hugging Face). 접근을 시도하지 말 것.**
-  별도 뉴스레터 섹션을 만들지 말고 "업무 적용 Case"·"빅 뉴스"에 흡수한다. 상세 규칙은 sources.md의 "논문·연구" 절.
+- **논문(저비용, 필수 — 2026-11-30 신설, 같은 날 정정)**: curl 두 번이면 끝난다.
+  1차는 **Papers with Code** `https://paperswithcode.co/api/v1/papers/trending?limit=30`,
+  보조는 Hugging Face `https://huggingface.co/api/daily_papers?limit=30`(갓 올라온 제출분).
+  - Papers with Code는 **Hugging Face가 `paperswithcode.co`로 운영 중이다**(저장소 `huggingface/paperswithcode`).
+    구 `.com`은 리다이렉트만 남았으니 **`.co`를 쓴다.** 11-30 실측에서 trending 20건 중 10건이 에이전트 계열로,
+    우리 관심사 밀도가 가장 높은 소스다.
+  - `tasks[].slug`에 `agent`가 들어가는지로 **클라이언트에서 거른다**(쿼리 파라미터 필터는 동작하지 않는다).
+    `paper_age_days`로 신규 여부를, `has_official_implementation`·`code_repository_count`로 **재현 가능성**을 본다.
+  - 벤더 발표 글도 색인되니(`source` 필드 확인) 논문이 아닌 것은 빅 뉴스로 다룬다.
+  - HF 쪽은 `ai_summary`·`ai_keywords`가 있어 제목이 애매할 때 추가 fetch 없이 판단된다. trending에는
+    2023~2024년 고전이 섞이니 `publishedAt`을 확인한다.
+  - 원문(arxiv abs)은 채택 후보에만 1회 연다. 별도 뉴스레터 섹션을 만들지 말고 "업무 적용 Case"·"빅 뉴스"에
+    흡수한다. 상세 규칙은 sources.md의 "논문·연구" 절.
 - **Query는 선택적으로 읽기**: index.md → 관련 페이지만. 위키 전체 훑기 금지.
 - **병렬 에이전트는 대규모 작업에만**: 백필·린트처럼 명시적 요청이 있을 때만 다중 에이전트 사용.
   데일리 운영은 에이전트 1개로 충분하다.

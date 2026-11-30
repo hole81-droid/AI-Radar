@@ -3781,3 +3781,30 @@ CLAUDE.md 토큰 효율 규칙에도 같은 내용을 넣어 iMac 스캔에 자�
 **실측 메모**: GitHub 쪽에는 **브랜치 보호 규칙도 룰셋도 없다**(`branches/main/protection` 404, rulesets 0건).
 즉 코드리뷰 강제는 **로컬 훅뿐**이고 서버 측 게이트는 없다. 따라서 `--auto`는 대기 없이 즉시 머지된다.
 PR 기록은 남지만 실제 리뷰 관문은 아니라는 점을 사용자에게 알렸다.
+
+## [2026-11-30] sources | 정정 — Papers with Code는 살아 있다 (paperswithcode.co, Hugging Face 운영)
+
+같은 날 앞 항목에서 "Papers with Code는 폐쇄됐다"고 적은 것은 **틀렸다.** 사용자가 `paperswithcode.co`가
+열려 있다고 알려줘 재확인했다.
+
+**무엇을 잘못했나**: `paperswithcode.com`이 302로 Hugging Face Papers에 리다이렉트되는 것만 보고 서비스가
+죽었다고 단정했다. **도메인 리다이렉트는 그 도메인의 처분을 알려줄 뿐 서비스의 생사를 알려주지 않는다.**
+후속 서비스가 다른 주소에 있는지 저장소·조직 계정으로 한 번 더 확인했어야 했다.
+
+**검증한 것(11-30)**: GitHub 저장소 `huggingface/paperswithcode` — 소유자가 **검증된 Hugging Face 조직**,
+homepage 필드가 `https://paperswithcode.co`, 2026-11-30 갱신, 별 363개. 사이트 자체도 "Sign in with Hugging Face"와
+해당 저장소 링크를 달고 있다. (WHOIS만으로는 판단이 안 됐다 — GoDaddy 등록, 2025-10-30 생성이라 오히려
+사칭 도메인처럼 보였다.)
+
+**재등록**: `https://paperswithcode.co/api/v1/papers/trending?limit=30`을 **논문 1차 소스로** 올리고 HF
+daily_papers는 보조로 내렸다. 근거는 관심사 밀도다 — **trending 20건 중 10건이 에이전트 계열**(실측).
+필드에 `has_official_implementation`·`code_repository_count`가 있어 **"코드가 붙은 논문인가"로 재현 가능성을
+바로 거를 수 있다.** use-case 승격 판단에 직접 쓴다.
+
+**API 실측 메모**: `task`·`tasks`·`task_slug` 쿼리 파라미터는 **동작하지 않는다**(값을 바꿔도 결과 동일) —
+받아서 `tasks[].slug`로 클라이언트에서 거른다. `/api/v1/papers`는 `limit`·`ordering`이 먹지 않고 50건 고정이라
+보조로만 쓴다. trending에는 오래된 항목이 섞이니(최대 96일 확인) `paper_age_days`로 거른다.
+arXiv 논문만이 아니라 벤더 발표 글도 색인된다("Introducing Claude Sonnet 5.5", "GPT-6 Astra") — `source` 필드로 구분한다.
+
+CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 지시도 함께 지웠다. 그대로 뒀다면 스캔이
+이 소스를 영구히 건너뛸 뻔했다.
