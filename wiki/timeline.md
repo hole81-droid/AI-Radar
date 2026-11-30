@@ -8,6 +8,14 @@ date: 2026-07-07
 
 ## 2026-11
 
+- **11-30** — Google Antigravity CLI 커스텀 에이전트 쿼터 4배 소모 논란, 메인테이너 철회 확인(HN 632점) — 뉴스레터만
+- **11-29** — Claude+Joshua Wolk 왜소행성 후보 발견(Rubin 데이터·500억 궤도 대조) → [[wolk-claude-dwarf-planet-candidate-search]]
+- **11-28** — "Claude 사보타주?" 작업 프레이밍 실험: 시간·턴 증가, 성공률 하락은 재실행서 불확실(HN 990점) → [[2026-11-28-claude-code-task-framing-study]]
+- **11-26** — GPT-6.2 Astra·Sol 과제당 토큰 감소 분석, 사용 한도 축소 보고(HN 516점) → [[2026-11-26-openai-gpt-6-2-token-reduction-usage-limits]]
+- **11-26** — Clay, GTM 에이전트를 코딩 에이전트로 재구축(Latent Space) → [[clay-sculptor-gtm-coding-agent]]
+- **11-24** — Google Gemini 4 "Neon" 출시 → [[2026-11-24-google-gemini-4-neon-launch]]
+- **11-24** — Google Workspace MCP 서버 8종 GA, Gmail 전송은 파트너 전용 → [[2026-11-24-google-workspace-mcp-servers-ga]]
+- **11-23** — NVIDIA 젠슨 황 CEO 복귀(사임 11일 만) → [[2026-11-23-nvidia-jensen-huang-reinstated]]
 - **11-13** — OpenAI, ChatGPT Wallet 출시 — 에이전트가 실제 카드정보 없이 거래별 범위제한 토큰으로 결제, 11-16부터 미국 Pro 구독자 롤아웃 → [[2026-11-13-openai-chatgpt-wallet-agent-payments]]
 - **11-12** — NVIDIA 젠슨 황 CEO 사임 발표(33년), CFO 콜렛 크레스 임시 CEO, 이사회 조사·후임 탐색 개시(사유 비공식, 2차 요약 기반) → [[2026-11-12-nvidia-jensen-huang-resigns]]
 - **11-11** — Google, Gemini Decisions API·Decision-1 공개(선택지 채점 전용 모델) → [[2026-11-11-google-gemini-decisions-api]]

@@ -3808,3 +3808,16 @@ arXiv 논문만이 아니라 벤더 발표 글도 색인된다("Introducing Clau
 
 CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 지시도 함께 지웠다. 그대로 뒀다면 스캔이
 이 소스를 영구히 건너뛸 뻔했다.
+
+## [2026-11-29] scan | 소급 11-24~11-29, 항목 19건, 반영 11건
+- 소급 스캔: 11-24 ~ 11-29 (공백 7일 상한). 신규 페이지: updates 5(nvidia-reinstated·gemini-4-neon·workspace-mcp-ga·gpt-6-2-token-reduction·claude-code-task-framing-study), use-cases 3(clay-sculptor·wolk-dwarf-planet·jangpm-motion-graphic). 갱신: 11-12 사임 페이지에 `⚠️ 상충` 추가, 허브(gemini·codex·claude-code)·timeline·index·case-catalog.
+- 논문(paperswithcode.co 1차 + HF daily/trending 보조): PwC trending 30건·HF 최신 30건·HF trending 20건 확인, 채택 2건(OS-Omni, GameAnything, 뉴스레터만·페이지화 없음). PwC trending 30건 중 paper_age_days 14일 이하는 9건뿐, slug에 agent 포함 12건.
+- 실패: Reddit 6개 서브 중 ClaudeAI·LocalLLaMA 빈 응답(266B)·AI_Agents·OpenAI 0바이트(429 추정) — HN Algolia로 대체. McKinsey State of AI류 WebFetch 60초 타임아웃. AX LABS 블로그 RSS 최신 09-29로 정체.
+
+## [2026-11-29] scan | 공백 미소급: 11-18 ~ 11-23
+
+## [2026-11-30] scan | 항목 5건, 반영 0건(전부 뉴스레터만, 11-29 소급 항목은 별도)
+- 신규 페이지 없음. Antigravity 쿼터 4배 소모 논란(11-30 철회 확인)·GameAnything 논문·AI Frontier Korea EP125 재게재. Udemy 주간 점검 필요(월요일, 사용자 대화형 세션).
+
+## [2026-11-30] scan | ⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-11-30 (PR #6)
+- `gh pr merge --auto --squash`가 "Protected branch rules not configured for this branch"로 거부됨(auto-merge 사용 불가). 즉시 머지로 우회하지 않고 PR을 열어 둠.

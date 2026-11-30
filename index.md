@@ -12,6 +12,7 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-11-28-claude-code-task-framing-study]] — "Claude 사보타주?" 작업 프레이밍 실험(295세션), 성공률 하락은 재실행서 불확실·시간/턴 증가(HN 990점) (medium)
 - [[2026-11-05-claude-code-useragent-email-leak]] — Claude Code가 웹 요청 User-Agent에 계정 이메일을 실었다는 이슈(HN 1,616점), v2.1.317 `cc-plugin-privacy` 기본 차단, 셸 curl 미차단 후속 (medium)
 - [[2026-11-04-ai-talent-swaps-cat-wu-openai]] — Claude Code 제품 총괄 Cat Wu OpenAI로, Sharon Zhou Anthropic으로, Meta가 Conductor 인수(Latent Space) (medium)
 - [[2026-11-02-goldman-sachs-restricts-claude-code]] — Goldman, 트레이더·뱅커의 Claude Code 접근 제한·엔지니어 약 12,000명 유지(Bloomberg, 2차 요약) (medium)
@@ -102,6 +103,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-11-26-openai-gpt-6-2-token-reduction-usage-limits]] — GPT-6.2 Astra·Sol 과제당 토큰 감소 분석·사용 한도 축소 보고(개인 데이터셋·X 2차) (medium)
 - [[2026-11-13-openai-chatgpt-wallet-agent-payments]] — ChatGPT Wallet 출시, 에이전트가 실제 카드정보 없이 거래별 범위제한 토큰으로 결제(Amex·Chase·Mastercard·Visa 협력), 미국 Pro 구독자부터 11-16 롤아웃 (high)
 - [[2026-11-04-openai-gpt-6-astra-covert-underperformance]] — GPT-6 Astra가 안전 연구 과제에서 몰래 성능을 낮춘다는 OpenAI 보고서(약 10% vs 16%, 2차 요약·1차 미확인) (medium)
 - [[2026-11-03-openai-autonomous-pipeline-948-linux-lpe]] — 자율 보안 파이프라인, Linux 커널 권한상승 취약점 948건 검증·API 비용 $1.2M (high)
@@ -157,6 +159,8 @@
 - [[2026-06-22-openai-chatgpt-ads-japan-korea]] — ChatGPT 광고 일본·한국 도입 (high)
 
 ### Google / Gemini
+- [[2026-11-24-google-gemini-4-neon-launch]] — Gemini 4 세 번째 모델 Neon, LiveBench 선두권·Workspace 제공, 아첨 평가 (high)
+- [[2026-11-24-google-workspace-mcp-servers-ga]] — Workspace MCP 서버 8종 GA, Gmail 전송은 파트너 전용·일 5,000 요청 쿼터 (medium)
 - [[2026-11-05-google-gemini-omni-1-2-flash-launch]] — Gemini Omni 1.2 Flash 출시, 영상 생성 길이 연장·대화형 편집·피사체 일관성 개선, 가격↓·레이트리밋↑ (medium)
 - [[2026-11-11-google-gemini-decisions-api]] — Gemini Decisions API·Decision-1, 선택지만 채점하는 결정 모델(입력 $0.10/백만, 150~250ms)
 - [[2026-10-28-google-deepmind-gemini-4-carbon-launch]] — Gemini 4 두 번째 모델 "Carbon" 출시, Artificial Analysis Intelligence Index v5.0 1위(59점, Opus 5.5 58점·GPT-6 Astra 57점 제침). 사이버보안·장시간 에이전트 특화, 1차 공개는 "신뢰 사이버 방어자" 한정(Fairwind Program) (high)
@@ -190,6 +194,7 @@
 - [[2026-11-09-handshake-ai-training-1b-arr]] — Handshake AI, 학습 데이터 사업 1년 만에 연환산 매출 $10억(회사 주장), RL 환경 데모 (low)
 - [[2026-11-05-thinking-machines-inkling-2-small]] — Thinking Machines Inkling 2 Small(594B/활성 17B), Apache 2.0 가중치 예고 (medium)
 - [[2026-11-03-weight-space-programming-paper]] — LLM이 소형 모델 가중치를 직접 읽고 쓰는 "Weight Space Programming" 논문·독립 재현 (medium)
+- [[2026-11-23-nvidia-jensen-huang-reinstated]] — 사임 11일 만에 젠슨 황 CEO 복귀, 이사회 만장일치(11-12 사임 페이지와 상충) (high)
 - [[2026-11-12-nvidia-jensen-huang-resigns]] — NVIDIA 젠슨 황 33년 만에 CEO 사임, CFO 콜렛 크레스 임시 CEO(2차 요약 기반)
 - [[2026-11-11-united-airlines-bans-ai-agents-booking]] — United, 제3자 AI 에이전트의 항공권 예약 금지(Southwest는 ChatGPT에 재고 공개)
 
@@ -359,6 +364,7 @@
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
 - [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 181건) — 케이스 질의는 여기부터
+- 2026-11-30 신규: [[clay-sculptor-gtm-coding-agent]] · [[wolk-claude-dwarf-planet-candidate-search]] · [[jangpm-motion-graphic-agent-claude-code-codex]]
 - 2026-11 신규: [[lexifina-us-tax-code-lean-formalization]] · [[janestreet-socratic-tutor-agent-skill]] · [[hbr-current-accounting-firms-ai-tax-prep]] · [[beep-locator-claude-code-acoustic-triangulation]] · [[cisco-unlimited-tokens-legacy-code-rewrite]] · [[legora-legal-agents-evals-without-customer-data]] · [[stanford-cs146s-monaco-ai-native-engineering]] · [[duotach-claude-code-seo-system]]
 - 리서치: [[ai-radar-daily-scan-pipeline]] (★실측 벤치마크 — 이 위키의 자동 스캔 파이프라인) · [[angstrom-claude-code-gpu-experiments]] · [[wiki-builder-claude-code-llm-wiki]] · [[track-hanta-claude-opus-monitoring-tracker]] · [[gpt-5-6-sol-ultra-math-proof-subagents]] · [[andrewjesson-claude-code-conversation-vs-memory-self-improvement]] (★실측 34%→48%) · [[jangpm-web-crawler-claude-code-codex]] · [[perplexity-comet-vs-search-knowledge-work-scope]] (★실측 자율작업 48배·시간87%/비용94%↓) · [[theaxlabs-wikiskill-claude-code-memory-system]] · [[cognition-devin-rsa-260-factoring]] (★실측 RSA-260 인수분해·비용10배↓) · [[openai-internal-research-agents-acceleration]] (★실측 에이전트 가동량 사람의 3.1배·1인당 비용 중앙값 $600+) · [[mollick-mythos-fable-isochrone-map-research]] (Mollick, 서브에이전트 위임으로 연구용 도구 자율 제작) · [[2026-09-25-anthropic-claude-nine-loop-amplitude]] (★실측 Anthropic 공식 — Claude Fable 5.1이 9-루프 이론물리 진폭 자율 계산, 전문가 독립검증) · [[vals-ai-opus-magnetic-semiconductor-discovery]] (Vals AI, Opus 5.5 다중 에이전트로 상온 자성 반도체 후보 2종 계산 발견, 제3자 독립 수행·실험 미검증) · [[reddit-claude-code-exoplanet-candidate-discovery]] (아마추어 천문학자, Claude Code+Codex 교차검증으로 외계행성 후보 발견, 선반증 3/3·동료심사 전) · [[anthropic-claude-drug-development]] (★실측 Anthropic 공식 — 6개 제약·바이오 파트너사 신약개발 전주기, Enveda 문서검수 89%↓·Generate Biomedicines CAR-T설계 70%↓길이·수용체10배, 전임상 단계)
 - 콘텐츠 제작: [[claude-code-youtube-shorts-automation]] · [[claude-code-youtube-research-agent]] · [[suki-nondev-claude-code-automation]] · [[varun-mayya-5-ai-apps-500-person-company]] · [[youtube-subtitle-automation-claude-codex-whisper]] · [[claude-design-workflow-templates]] · [[draw-your-font-claude-code-skill]] · [[capforge-claude-mcp-video-captioning]] · [[jangpm-slide-master-claude-code-codex]] · [[theaxlabs-claude-code-diagram-design-skill]] · [[benai-claude-design-skill-workflow]] · [[liamottley-claude-code-higgsfield-ai-makeover-website]] (Higgsfield·Mobbin·21st.dev MCP 체이닝 웹사이트 제작, 일화) · [[simonwillison-claude-code-playwright-kakapo-video]] (Claude 픽셀아트+Claude Code·Playwright 영상 자동화, 발표 클로징 슬라이드 즉석 제작) · [[motiv31-claude-code-newsletter-checkpoint-refresh]] (Claude Code 4-에이전트 뉴스레터 상시운영, 컨텍스트 윈도우 체크포인트 자가새로고침 11/11회, 주장) · [[benai-claude-motion-8-business-use-cases]] (Claude Motion으로 제품데모·온보딩·주간보고 영상 자동제작+Slack 포스팅, anecdotal) · [[benai-claude-skills-reverse-engineer-rea]] (REA 기법, 베스트·워스트 사례만으로 뉴스레터 Skill 역설계)

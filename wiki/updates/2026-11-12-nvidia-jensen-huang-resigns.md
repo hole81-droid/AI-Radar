@@ -9,6 +9,8 @@ source: https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leadin
 
 # NVIDIA 젠슨 황, 33년 만에 CEO 사임 — CFO 콜렛 크레스가 임시 CEO
 
+> ⚠️ 상충: 11-23 NVIDIA가 젠슨 황을 CEO로 복귀시켰다 — 아래 사임·임시 CEO 체제는 더 이상 유효하지 않다. [[2026-11-23-nvidia-jensen-huang-reinstated]]
+
 ## 무엇이 있었나
 
 NVIDIA가 11-12 젠슨 황의 사임을 발표했다(SEC 공시상 이사회 수락일은 11-11). **Colette Kress**(2013년부터 CFO)가 CFO를 겸하며 임시 CEO를 맡고, **Harvey Jones**가 이사회 첫 의장이 된다. 11-10 독립이사들이 Joon H. Kim과 Wachtell, Lipton, Rosen & Katz에 조사를 맡겼고 CEO 탐색이 시작됐다.
