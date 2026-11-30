@@ -421,6 +421,40 @@ javascript_tool  scripts/udemy-extract.js 의 IIFE 실행
 - 하루 0~5건이 정상이다. 억지로 채우지 않는다.
 - 평점·후기가 없는 갓 등록 강의는 그렇게 적는다("신규, 후기 없음"). 추정하지 않는다.
 
+## 논문·연구 (2026-11-30 추가 — Papers with Code 대체)
+
+사용자 요청은 "Papers with Code 추가"였으나 **그 사이트는 이미 문을 닫았다(2026-11-30 실측).**
+`paperswithcode.com`의 모든 경로(`/`, `/latest`, `/api/v1/papers/`)가 **302로 `huggingface.co/papers/trending`**에
+넘어가고, `www.paperswithcode.com`은 301로 Hugging Face 루트로 간다. 그래서 실질 후속 서비스인
+**Hugging Face Papers**를 등록한다.
+
+| 소스 | 엔드포인트 | 실측(11-30) | 성격 |
+|---|---|---|---|
+| **HF Daily Papers — 최신** | `https://huggingface.co/api/daily_papers?limit=30` | 200 · JSON | 최근 제출 순. 업보트 0인 갓 올라온 논문 포함 |
+| **HF Papers — 화제** | `https://huggingface.co/api/daily_papers?sort=trending&limit=20` | 200 · JSON | 업보트 순. **2023~2024년 고전 논문이 섞여 올라온다** (vLLM PagedAttention·OpenDevin 등 실측) — `publishedAt` 확인 필수 |
+| arXiv RSS | `https://rss.arxiv.org/rss/cs.AI` | 200이나 **892바이트 빈 응답, item 0** | 현재 쓸 수 없음. 필요해지면 `export.arxiv.org` 경로를 다시 실측할 것 |
+| alphaXiv | `https://www.alphaxiv.org/` | 200 (HTML) | 보조. API 미확인, 지금은 등록만 |
+
+- **`?date=YYYY-MM-DD`는 동작하지 않는다**(0건 반환, 11-30 실측). 날짜로 자르지 말고 `publishedAt`으로 거를 것.
+- JSON 필드: `paper.title` · `paper.upvotes` · `paper.id`(arXiv ID) · `paper.ai_summary` · `paper.ai_keywords` ·
+  `publishedAt` · `numComments`. **AI 요약이 들어 있어 제목만으로 애매할 때 추가 fetch 없이 판단할 수 있다.**
+- 논문 페이지 `https://huggingface.co/papers/<id>`, 원문 `https://arxiv.org/abs/<id>`.
+
+### 스크리닝 규칙 — 논문을 논문으로 읽지 않는다
+
+우리 독자는 연구자가 아니다. 채택 기준은 하나다 — **읽고 나서 업무 적용·강의 설계·도구 선택이 달라지는가.**
+
+- **우선 채택**: 에이전트 구조·하네스 설계, 사람 개입과 권한 설계, 평가 방법, 토큰·비용 절감, 컴퓨터 사용,
+  업무 자동화 벤치마크. 11-30 실측에서도 상위권이 이쪽에 몰려 있었다(Harness^2 74↑, OS-Omni 117↑,
+  PaperOrchestra 22↑, ARIS 158↑).
+- **제외**: 모델 아키텍처 미세 개선, 수식 중심 이론, 벤치마크 점수만 갱신한 논문, 우리 업무와 무관한
+  도메인(의료영상·단백질 등).
+- **업보트는 화제성 신호일 뿐 품질 보증이 아니다.** 100 이상이면 "커뮤니티가 주목" 정도로 읽는다.
+  `publishedAt`이 1년 넘은 논문이 trending에 떠 있으면 재부상한 고전이므로 **신규로 싣지 않는다.**
+- **별도 뉴스레터 섹션을 만들지 않는다.** 채택한 논문은 재현 가능한 기법이면 "업무 적용 Case",
+  판도를 바꾸는 결과면 "빅 뉴스"에 넣는다. 섹션을 늘리면 매일 채워야 할 빈칸이 는다(Udemy에서 겪은 문제).
+- 페이지화는 기법이 재현 가능할 때만 — `concept` 또는 `use-case`. 논문 소개 자체로는 페이지를 만들지 않는다.
+
 ## 커뮤니티
 
 > ⚠️ **2026-09-07 정정 — 도메인이 뒤바뀌었다.** 2026-07-07에는 "www는 차단, old가 정상"이었으나

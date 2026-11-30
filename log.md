@@ -3741,3 +3741,23 @@ AI Frontier Korea는 신규 업로드 없음(EP123은 11-16 뉴스레터에 이�
 index.md·case-catalog.md·timeline.md·wiki/tools/{chatgpt,gemini}.md 갱신분만 수정. Reddit은
 www.reddit.com도 WebFetch에서 거부되고 curl은 샌드박스 승인이 필요해 이번 스캔에서 접근 불가
 (HN Algolia로 대체). Udemy는 주간 점검 대상이라 이번 스캔에서 제외.
+
+## [2026-11-30] sources | Papers with Code 폐쇄 확인 → Hugging Face Papers로 대체 등록
+
+사용자 요청 "Papers with Code scan 대상으로 추가". **그 사이트는 이미 문을 닫았다(11-30 실측)** —
+`paperswithcode.com`의 `/`·`/latest`·`/api/v1/papers/`가 전부 302로 `huggingface.co/papers/trending`에
+리다이렉트되고 `www.` 서브도메인은 301로 HF 루트로 간다. 그래서 실질 후속 서비스를 등록했다.
+
+**등록**: Hugging Face Papers API 두 경로 — `?limit=30`(최신 제출), `?sort=trending&limit=20`(화제).
+curl·JSON이라 저비용이고 `ai_summary`·`ai_keywords`·`upvotes`·`publishedAt`이 들어 있어 제목이 애매해도
+추가 fetch 없이 1차 판단이 된다. 논문 URL은 `huggingface.co/papers/<arXiv id>`.
+
+**같이 실측한 것**: `?date=` 파라미터는 0건 반환(동작 안 함, publishedAt으로 거를 것).
+`rss.arxiv.org/rss/cs.AI`는 200이지만 892바이트 빈 응답(item 0)이라 등록하지 않았다.
+alphaXiv는 200(HTML)만 확인, API 미확인이라 보조로만 적었다.
+**trending에는 2023~2024년 고전 논문이 섞여 올라온다**(vLLM PagedAttention·OpenDevin 실측) — publishedAt 확인 필수.
+
+**스크리닝**: 논문을 논문으로 읽지 않는다. 에이전트 구조·권한 설계·평가·비용 절감·컴퓨터 사용·업무 자동화
+벤치마크만 본다. 업보트는 화제성 신호일 뿐 품질 보증이 아니다. **별도 뉴스레터 섹션은 만들지 않고**
+"업무 적용 Case"·"빅 뉴스"에 흡수한다(Udemy 섹션에서 겪은 빈칸 문제 재발 방지).
+CLAUDE.md 토큰 효율 규칙에도 같은 내용을 넣어 iMac 스캔에 자동 반영되게 했다.
