@@ -39,3 +39,5 @@ Anthropic이 11-10 IPO 로드쇼를 시작했다(Nasdaq 티커 **ANT**). 일정(
 - [Simon Willison — Anthropic's IPO roadshow video](https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/)
 - [Latent Space — Anthropic IPO: Whither Now?](https://latent.space/p/ainews-anthropic-ipo-whither-now/)
 - 관련: [[2026-07-15-anthropic-ipo-investor-meetings]]
+
+> 후속: 상장 결과(공모가 $83, $81.3B 조달)는 [[2026-11-19-anthropic-ipo-completed]].

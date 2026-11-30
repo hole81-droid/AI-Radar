@@ -556,6 +556,9 @@ Generate Biomedicines CAR-T 설계 길이 70%↓·수용체 10배. 선천성 근
   [[2026-10-22-anthropic-agent-skills-agentic-ai-foundation]] ·
   [[2026-11-09-anthropic-claude-fable-5-2-mythos-5-2-launch]] ·
   [[2026-11-10-anthropic-ipo-roadshow]] ·
+  [[2026-11-19-anthropic-ipo-completed]] ·
+  [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] ·
+  [[anthropic-claude-black-hole-physics-22-agents]] ·
   [[2026-11-10-anthropic-claude-whiteboards-sheets-data]] ·
   [[2026-10-23-claude-mythos-5-aisi-safety-incident]] ·
   [[2026-10-23-sweden-government-ai-tool-ban]] ·
