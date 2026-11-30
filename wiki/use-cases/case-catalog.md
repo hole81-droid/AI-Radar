@@ -31,6 +31,7 @@ uses: [course, ax]
 
 ## 리서치 (research)
 
+- [[anthropic-claude-black-hole-physics-22-agents]] — Claude(Fable 5.2)로 문제당 에이전트 병렬 운영(subagents)을 활용해 이론물리 미해결 문제 탐색을 수행 → 6주 실행으로 2건 해결·물리학자 검증 (자사 주장, prototype)
 - [[legora-legal-agents-evals-without-customer-data]] — 법률 에이전트(문서 작성·계약 대량 검토)와 고객 데이터 없이 RL 환경으로 평가하는 방식을 활용해 법률 업무를 수행 → ARR $1억+·고객 1,800+ (회사 주장, production; domain: reporting)
 
 - [[ai-radar-daily-scan-pipeline]] — ★실측 벤치마크 케이스. Claude Code로 cron+서브에이전트(sonnet/low)를 활용해 매일 AI 뉴스 스캔·뉴스레터 작성을 무인 수행 → 회당 약 $0.15~0.30·5~9분 (실측 토큰 기반, 이 저장소가 원본)
@@ -54,6 +55,9 @@ uses: [course, ax]
 
 ## 개발 자동화 (dev-automation)
 
+- [[linear-agents-create-half-of-issues]] — Linear가 MCP 서버·에이전트 플랫폼(mcp)을 활용해 이슈 생성·분류를 에이전트에 이관 → 에이전트 생성 이슈 3%→50% 초과, ARR $1억+ (COO 주장, production)
+- [[openai-amd-chip-design-rtl-rewrite]] — OpenAI 모델로 RTL 재작성+시뮬·EDA 검증(cli-pipeline)을 활용해 칩 블록 최적화를 수행 → 셀 면적 10~15%↓, AMD GPU IP PPA 최대 14%↑ (주장, production)
+- [[architect-labs-frostbite-ai-designed-cpu]] — 에이전트 군집+Lean 계약(subagents)으로 CPU 설계 전 과정을 수행 → 성능/전력 4.59배(비교 대상 비공개, 독립 검증 불가, prototype)
 - [[cisco-unlimited-tokens-legacy-code-rewrite]] — AI 코딩 도구로 소규모 팀 무제한 토큰 제공을 활용해 레거시 코드 리팩터링을 수행 → 24개월 내 98% 목표, 성과 수치 미공개 (주장, pilot)
 
 - [[firecrawl-ai-software-factory-pipeline]] — Claude Code·Codex로 5단계 파이프라인(Intake-Isolation-Tools-Verification-Merge Gate)을 활용해 코딩 에이전트의 PR 생성·검증·병합 전 과정을 수행 → Stripe 주당 1,300+PR, Shopify 30일 3,536PR, MS 878PR(에이전트 PR 병합률 67.9% vs 인간 87.1%, 실측·다중 기업 종합)
@@ -593,3 +597,5 @@ MCP 서버로 Altium Designer PCB 설계 전과정 자동화, dev-automation·an
 자동화 사례가 아님.*
 
 *2026-11-16 추가(178→181건, 10-30~11-09 소급): [[cisco-unlimited-tokens-legacy-code-rewrite]](주장·성과 미공개)·[[legora-legal-agents-evals-without-customer-data]]·[[stanford-cs146s-monaco-ai-native-engineering]] 3건 신규. Claude Code VS Code 확장 백도어·Goldman 접근 제한·OpenAI 948 LPE 파이프라인·Weight Space Programming·Inkling 2 Small 등은 보안사고·제품·연구 발표라 update 페이지로 반영.*
+
+*2026-12-01 추가(11-18~11-23 소급): [[anthropic-claude-black-hole-physics-22-agents]]·[[linear-agents-create-half-of-issues]]·[[openai-amd-chip-design-rtl-rewrite]]·[[architect-labs-frostbite-ai-designed-cpu]] 4건 신규.*

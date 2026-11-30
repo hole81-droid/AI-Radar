@@ -3814,10 +3814,15 @@ CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 
 - 논문(paperswithcode.co 1차 + HF daily/trending 보조): PwC trending 30건·HF 최신 30건·HF trending 20건 확인, 채택 2건(OS-Omni, GameAnything, 뉴스레터만·페이지화 없음). PwC trending 30건 중 paper_age_days 14일 이하는 9건뿐, slug에 agent 포함 12건.
 - 실패: Reddit 6개 서브 중 ClaudeAI·LocalLLaMA 빈 응답(266B)·AI_Agents·OpenAI 0바이트(429 추정) — HN Algolia로 대체. McKinsey State of AI류 WebFetch 60초 타임아웃. AX LABS 블로그 RSS 최신 09-29로 정체.
 
-## [2026-11-29] scan | 공백 미소급: 11-18 ~ 11-23
+## [2026-11-29] scan | 공백 미소급: 11-18 ~ 11-23 → 2026-12-01 사용자 지시로 소급 완료.
 
 ## [2026-11-30] scan | 항목 5건, 반영 0건(전부 뉴스레터만, 11-29 소급 항목은 별도)
 - 신규 페이지 없음. Antigravity 쿼터 4배 소모 논란(11-30 철회 확인)·GameAnything 논문·AI Frontier Korea EP125 재게재. Udemy 주간 점검 필요(월요일, 사용자 대화형 세션).
 
 ## [2026-11-30] scan | ⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-11-30 (PR #6)
 - `gh pr merge --auto --squash`가 "Protected branch rules not configured for this branch"로 거부됨(auto-merge 사용 불가). 즉시 머지로 우회하지 않고 PR을 열어 둠.
+
+## [2026-12-01] ingest | 공백 소급 11-18~11-23 (사용자 지시로 7일 상한 해제)
+- 소급 뉴스레터 `newsletter/2026-11-23.md` 1건(항목 약 24건 스크리닝, 위키 반영 8건 = 신규 페이지 8: updates 4(anthropic-ipo-completed·alpoge-riemann-hypothesis-claim·inkling-2-mini-looped-transformers·gpt-6-2-astra-sol-launch), use-cases 4(black-hole-physics-22-agents·linear-agents-create-half-of-issues·openai-amd-chip-design-rtl-rewrite·architect-labs-frostbite-ai-designed-cpu)). 갱신: 11-10 IPO 로드쇼 후속 링크·anthropic 플레이어·codex 허브·timeline·index·case-catalog, raw 7건.
+- 중복 회피: Gemini 4 Neon(11-24 페이지 존재)·젠슨 황 복귀·Perplexity and Intelligence(11-29 뉴스레터)·AFK EP124(11-29)는 신규 페이지 없이 뉴스레터에서 교차 언급.
+- 한계: Reuters·Guardian 원문 열람 불가(제목 수준), GLM-5.4 원문 본문 비어 Simon 글로 대체, Alpöge 건은 Scientific American 직접 미확인(Latent Space 보도 기준, 검증 미완), Udemy 미점검(규칙). Reddit·AX 블로그·L&D RSS는 이번 소급에서 확인하지 않음. GPT-6.2 출시(11-17)는 창 직전이나 위키에 없어 함께 반영.
