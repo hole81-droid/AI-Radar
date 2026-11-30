@@ -14,6 +14,7 @@ uses: [course, ax]
 - [[claude-code-youtube-shorts-automation]] — Claude Code로 서브에이전트 6개 분업 파이프라인을 활용해 유튜브 영상 제작 전 과정을 수행 → 편당 사람 작업 5분·약 5,000원 (주장)
 - [[claude-code-youtube-research-agent]] — Claude Code로 서브에이전트+MCP 3계층을 활용해 유튜브 채널 리서치를 수행 → 월 $15~35 유료 툴 대체, 1회 60초 (일화)
 - [[suki-nondev-claude-code-automation]] — Claude Code(+크롬 확장)로 스킬 3파일 구성을 활용해 비개발자 콘텐츠·문서 업무를 수행 → "밤샘급" 업무 자동 완료, 강의 상품화 (주장)
+- [[jangpm-motion-graphic-agent-claude-code-codex]] — Claude Code·Codex로 에이전트 패키지(skills+prd-driven)를 활용해 레퍼런스 참조 모션그래픽 제작을 수행 → 오픈소스 무료 공개 (주장, 정량 미확인)
 - [[varun-mayya-5-ai-apps-500-person-company]] — AI 사내 앱 5종(vibe-coding)으로 500명 미디어 기업 영상 제작 전 과정을 수행 → 더빙 3배, 월 1,000+ 아바타 영상 (주장)
 - [[youtube-subtitle-automation-claude-codex-whisper]] — Cursor 오케스트레이션 하 Whisper+Claude Code/Codex(cli-pipeline+skills)를 활용해 유튜브 자막(SRT) 제작 전 과정을 수행 → 재사용 가능한 "자막자동화 스킬"로 저장 (일화, 정량 수치 미확인)
 - [[claude-design-workflow-templates]] — Claude(Claude Design, prd-driven)로 DESIGN.md+디자인 시스템+재사용 템플릿 3단계를 활용해 슬라이드·소셜카드·뉴스레터 시각 자료 제작을 수행 → 일관된 온브랜드 결과물 (일화, 정량 미확인)
@@ -48,6 +49,8 @@ uses: [course, ax]
 - [[2026-09-25-anthropic-claude-nine-loop-amplitude]] — Anthropic이 Claude(Fable 5.1, Claude Science)로 기존 부트스트랩·폼팩터 계산 기법(cli-pipeline)을 활용해 이론물리 최전선 문제(9-루프 산란 진폭)를 자율 계산 → 96 CPU 약 1주일, 전문가(Lance Dixon) 독립 검증 통과 (실측, demo)
 - [[vals-ai-opus-magnetic-semiconductor-discovery]] — Vals AI가 Claude Opus 5.5 다중 에이전트(subagents+cli-pipeline)로 문헌리뷰+신소재 설계+DFT 양자계산 스크리닝을 활용해 상온 자성(스핀분리) 반도체 후보 탐색을 수행 → 3일 만에 계산적 후보 2종 도출, GitHub 재현 공개(실험 미검증) (실측, 제3자 독립 수행)
 - [[reddit-claude-code-exoplanet-candidate-discovery]] — 아마추어 천문학자가 Claude Code(Opus 5.5·Fable 5.1)+Codex 독립감사(cli-pipeline)로 반증 중심 분석을 활용해 NASA TESS 데이터에서 외계행성 후보를 탐색 → 지구 1.4배 후보 발견, 선반증 검증 3/3, 11월 재관측 승인 (주장, 동료심사 전)
+
+- [[wolk-claude-dwarf-planet-candidate-search]] — Claude로 코딩 협업(vibe-coding)을 활용해 천체 궤도 탐색·검증을 수행 → 500억 궤도 중 1개 일치, 왜소행성 후보 (일화)
 
 ## 개발 자동화 (dev-automation)
 
@@ -162,6 +165,7 @@ uses: [course, ax]
 
 ## 영업 (sales)
 
+- [[clay-sculptor-gtm-coding-agent]] — Clay로 Pi 하네스 코딩 에이전트(cli-pipeline+skills)를 활용해 GTM 리스트·캠페인 구축을 수행 → 4,000만 기업 분류 약 $1,500, 사용량 절반 외부 하네스 (주장)
 - [[anthropic-bd-team-claude-cowork-sales-automation]] — Anthropic BD팀이 Claude Cowork(skills+cron-routines+mcp)로 세일즈 인바운드 응대·아웃바운드 프로스펙팅·디스커버리콜 평가를 수행 → 인바운드 응답 하루 5시간 수작업→검토만 필요한 초안, 담당자 1인당 계정 100개+ 관리 (주장, 자기 보고)
 - [[federal-contract-leadgen-claude-browser-automation]] — Claude(+Claude in Chrome)로 연방 조달 공개 데이터 API 조회+NAICS 교차필터링+브라우저 담당자 탐색+자체 메일함 아웃리치(browser-agent+cli-pipeline+mcp)를 활용해 건설 하도급 리드 발굴·컨택을 수행 → 필터 통과 12건 중 10건 컨택·8건 회신·3건 계약 성사 (주장, 이메일 벤더 계정이 대신 공유한 고객 사례)
 - [[anthropic-ai-native-revenue-org-cox-communications]] — Claude(prd-driven 3단계 롤아웃)로 영업 조직 전체의 미팅 준비·아웃리치·CRM 데이터 통합을 자동화 → Cox Communications 투자 첫해 7배 수익률·리드검증비용 86%↓(정확도 18%→97%), Cyera 1,500명 중 88% 주간 사용 (실측, 벤더 채널이 전한 고객사 수치)
