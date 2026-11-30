@@ -3831,3 +3831,22 @@ CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 
 - 신규: updates 3(2026-11-30-anthropic-mythos-5-2-govcloud · 2026-11-30-mollick-organizational-ai-gap · 2026-11-30-latent-space-canva-craft-brush-mcp), use-case 1(hardman-ld-four-ai-builds-effect-sizes). 갱신: 2026-11-28-claude-code-task-framing-study(HN 1,017점 후속), claude-code 허브·index·timeline·case-catalog. raw/2026-12/ 4건.
 - 뉴스레터 2026-12-01(공백 없음). 도구 실사용 평가 1건(HN 사보타주 논쟁). Udemy는 데일리 제외 규칙에 따라 미점검(마지막 주간 점검 11-16, 점검 지연).
 - 한계: Harvard Business Impact 403, MIT Sloan 403, Reddit RSS 빈 응답으로 미확인. HBR 슈퍼스타 기업 글은 유료벽(제목 수준). AX LABS RSS에 날짜가 없어 신규 글을 제목으로만 대조(전부 기존 반영분). YouTube 2건은 제목 수준. AI Frontier Korea 오늘 신규 업로드 없음.
+
+## [2026-12-01] ingest | Udemy 주간 점검 (11-16 이후 2주 만) + 제외 필터 보강
+
+11-16 이후 점검이 2주 밀려 있었다(11-18~11-30 스캔 정지 기간과 겹침). 레시피대로 최신순
+쿼리 2개를 받았다 — 한국어 24건 중 16건이 자격증 문제은행이라 제외, 영어권 32건 중 13건 제외.
+**신규 10건 반영**: 13절에 코덱스 하네스 엔지니어링(마소캠퍼스 — 완료조건·승인정책·읽기전용
+리뷰어 설계, 하네스 적용 전후 비교)·클로드/ChatGPT 업무 스킬 설계·AI 트렌드 2027·생성형 AI
+활용 입문(**LG CNS 제작**, 국내 대기업 사내교육 성격)·AI 시대의 스마트팩토리. 6절에 Claude Code
+접근성 테스트·GitHub Copilot 거버넌스, 7절에 Codex 재무 자동화(Google Sheets), 9절에 AI
+Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된 건 LG CNS 강의
+(5.0/후기 1개)뿐이고 나머지는 전부 "신규, 후기 없음"으로 적었다.
+
+**제외 필터 보강**: 11-16에 고친 추출기가 이번엔 띄어쓴 "모의 시험 6회분"(Azure AI-901)과
+"360 scenario-based questions"(Dynamics AB-210) 두 건을 놓쳤다 — 어절 사이가 붙어 있다고
+가정한 정규식 탓이다. `모의\s*(고사|시험)`·`\d{3,}[\w\s-]{0,24}questions` 형태로 느슨하게
+고치고 브라우저에서 네 건(놓친 2건 + 정상 강의 2건)으로 역·순방향 검증했다.
+
+**관찰**: 한국어 최신순 24건 중 16건(67%)이 자격증 문제은행이다. 9-28 실측 당시보다 비중이
+늘었다. 주 1회 점검 주기는 여전히 적절하다.

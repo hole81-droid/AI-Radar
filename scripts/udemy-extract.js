@@ -18,7 +18,9 @@
 // 최신순 신규 강의는 평점·후기·분량이 아예 없는 게 정상이므로 null을 그대로 둔다 — "미확인"으로 적을 것.
 (async () => {
   await new Promise(r => setTimeout(r, 2500));   // 카드 지연 로딩 대기
-  const EXCL = /모의고사|모의시험|실전 시험|문제은행|\d{3,}\s*문항|practice tests?|practice exams?|mock exams?|\bdumps?\b|\d{3,}\s*MCQs?/i;
+  // 2026-12-01 보강: 띄어쓴 "모의 시험"·"연습 시험"과 "360 scenario-based questions"처럼
+  // 숫자와 questions 사이에 수식어가 끼는 형태가 빠져나갔다. 어절 사이를 느슨하게 둔다.
+  const EXCL = /모의\s*(고사|시험)|연습\s*시험|실전\s*시험|문제은행|\d{3,}\s*문항|practice\s*(tests?|exams?)|mock\s*exams?|\bdumps?\b|\d{3,}\s*MCQs?|\d{3,}[\w\s-]{0,24}questions/i;
   const seen = new Set(), out = [], dropped = [];
   document.querySelectorAll('main a[href^="/course/"]').forEach(a => {
     const href = a.getAttribute('href').split('?')[0];
