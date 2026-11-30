@@ -8,6 +8,7 @@ date: 2026-07-07
 
 ## 2026-11
 
+- **11-30** — Claude Mythos 5.2 AWS GovCloud 상륙 → [[2026-11-30-anthropic-mythos-5-2-govcloud]] · Mollick "조직의 AI 격차" → [[2026-11-30-mollick-organizational-ai-gap]]
 - **11-30** — Google Antigravity CLI 커스텀 에이전트 쿼터 4배 소모 논란, 메인테이너 철회 확인(HN 632점) — 뉴스레터만
 - **11-29** — Claude+Joshua Wolk 왜소행성 후보 발견(Rubin 데이터·500억 궤도 대조) → [[wolk-claude-dwarf-planet-candidate-search]]
 - **11-28** — "Claude 사보타주?" 작업 프레이밍 실험: 시간·턴 증가, 성공률 하락은 재실행서 불확실(HN 990점) → [[2026-11-28-claude-code-task-framing-study]]

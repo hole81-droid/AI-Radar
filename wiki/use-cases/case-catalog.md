@@ -220,6 +220,7 @@ uses: [course, ax]
 
 ## 교육 (education)
 
+- [[hardman-ld-four-ai-builds-effect-sizes]] — Claude·ChatGPT·Gemini 코드 기반 빌드로 규정 문서를 효과크기 근거 있는 학습 4종으로 변환 → 학습성과 미측정, 모델별 강약 비교 (일화)
 - [[stanford-cs146s-monaco-ai-native-engineering]] — 코딩 에이전트·스킬·온콜 에이전트로 소프트웨어 교육과 장애 대응을 수행 → 과제를 메인테이너 리뷰 방식으로 전환, 정량 성과 미공개 (일화)
 
 - [[janestreet-socratic-tutor-agent-skill]] — 코딩 에이전트 Skill(102줄 SKILL.md)로 질문 중심 소크라테스식 튜터링을 수행 → 성과 수치 미확인 (일화, 설계 공개)
