@@ -423,19 +423,43 @@ javascript_tool  scripts/udemy-extract.js 의 IIFE 실행
 
 ## 논문·연구 (2026-11-30 추가 — Papers with Code 대체)
 
-사용자 요청은 "Papers with Code 추가"였으나 **그 사이트는 이미 문을 닫았다(2026-11-30 실측).**
-`paperswithcode.com`의 모든 경로(`/`, `/latest`, `/api/v1/papers/`)가 **302로 `huggingface.co/papers/trending`**에
-넘어가고, `www.paperswithcode.com`은 301로 Hugging Face 루트로 간다. 그래서 실질 후속 서비스인
-**Hugging Face Papers**를 등록한다.
+> ⚠️ **상충 — 2026-11-30 같은 날 정정**: 처음에 "Papers with Code는 문을 닫았다"고 적었으나 **틀렸다.**
+> `.com` 도메인이 Hugging Face로 리다이렉트되는 것만 보고 서비스가 죽었다고 단정한 판단 착오였다(사용자가 바로잡음).
+> **서비스는 Hugging Face가 `paperswithcode.co`로 되살려 운영 중이다.** 검증: GitHub 저장소
+> [`huggingface/paperswithcode`](https://github.com/huggingface/paperswithcode)의 소유자가 **검증된 Hugging Face
+> 조직**이고 homepage 필드가 `https://paperswithcode.co`이며 2026-11-30에도 갱신됐다.
+> **교훈: 도메인 리다이렉트는 서비스의 생사가 아니라 그 도메인의 처분만 알려준다.** 후속 서비스가 다른 주소에
+> 있는지 저장소·조직 계정으로 한 번 더 확인할 것.
+
+**Papers with Code(현 `paperswithcode.co`, Hugging Face 운영)를 1차 소스로 등록한다.** 구 `.com`은 여전히
+302로 `huggingface.co/papers/trending`에 넘어간다(그 사실 자체는 맞다) — **구 주소로 접근하지 말고 `.co`를 쓴다.**
 
 | 소스 | 엔드포인트 | 실측(11-30) | 성격 |
 |---|---|---|---|
+| **Papers with Code — 화제 (1차)** | `https://paperswithcode.co/api/v1/papers/trending?limit=30` | 200 · JSON | **우리 관심사 밀도가 가장 높다** — 11-30 실측 20건 중 **10건이 에이전트 계열** |
+| Papers with Code — 목록 | `https://paperswithcode.co/api/v1/papers?limit=N` | 200 · JSON(페이지네이션, count 2,122) | `limit`·`ordering`이 먹지 않고 50건 고정 반환. 보조로만 |
 | **HF Daily Papers — 최신** | `https://huggingface.co/api/daily_papers?limit=30` | 200 · JSON | 최근 제출 순. 업보트 0인 갓 올라온 논문 포함 |
 | **HF Papers — 화제** | `https://huggingface.co/api/daily_papers?sort=trending&limit=20` | 200 · JSON | 업보트 순. **2023~2024년 고전 논문이 섞여 올라온다** (vLLM PagedAttention·OpenDevin 등 실측) — `publishedAt` 확인 필수 |
 | arXiv RSS | `https://rss.arxiv.org/rss/cs.AI` | 200이나 **892바이트 빈 응답, item 0** | 현재 쓸 수 없음. 필요해지면 `export.arxiv.org` 경로를 다시 실측할 것 |
 | alphaXiv | `https://www.alphaxiv.org/` | 200 (HTML) | 보조. API 미확인, 지금은 등록만 |
 
 - **`?date=YYYY-MM-DD`는 동작하지 않는다**(0건 반환, 11-30 실측). 날짜로 자르지 말고 `publishedAt`으로 거를 것.
+### Papers with Code API 사용법 (1차 소스)
+
+```
+curl -s "https://paperswithcode.co/api/v1/papers/trending?limit=30"
+```
+
+- 필드: `title` · `arxiv_id` · `abstract` · `tasks[].name/slug` · `date_published` · **`paper_age_days`** ·
+  `trending` · `repository` · **`has_official_implementation`** · **`code_repository_count`** · `source` · `source_url`.
+- **`task`·`tasks`·`task_slug` 쿼리 파라미터는 동작하지 않는다**(값을 바꿔도 결과 동일, 11-30 실측).
+  받아온 뒤 `tasks[].slug`에 `agent`가 들어가는지로 **클라이언트에서 거른다.**
+- **`paper_age_days`로 신규 여부를 판단한다.** trending에는 오래된 것이 섞인다(11-30 실측 최대 96일).
+- **arXiv 논문만 들어오는 게 아니다.** 벤더 발표 글도 색인된다("Introducing Claude Sonnet 5.5", "GPT-6 Astra" 실측).
+  `source` 필드로 구분하고, 벤더 글은 논문이 아니라 빅 뉴스로 다룬다.
+- **`has_official_implementation`·`code_repository_count`가 이 소스의 값어치다.** 코드가 붙은 논문인지가
+  "재현 가능한 기법인가"의 1차 판단 근거가 된다 — use-case 승격 여부를 여기서 가른다.
+
 - JSON 필드: `paper.title` · `paper.upvotes` · `paper.id`(arXiv ID) · `paper.ai_summary` · `paper.ai_keywords` ·
   `publishedAt` · `numComments`. **AI 요약이 들어 있어 제목만으로 애매할 때 추가 fetch 없이 판단할 수 있다.**
 - 논문 페이지 `https://huggingface.co/papers/<id>`, 원문 `https://arxiv.org/abs/<id>`.
