@@ -12,6 +12,7 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
 - [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] — Anthropic 수학자 Alpöge, Claude와 리만 가설 증명 주장(Lean 코드만 공개, 검증 중) (high)
 - [[2026-11-19-anthropic-ipo-completed]] — Anthropic Nasdaq 상장, 공모가 $83·$81.3B 조달(사상 최대)·첫날 +17%, 이튿날 시장 급락 (high)
 - [[2026-11-28-claude-code-task-framing-study]] — "Claude 사보타주?" 작업 프레이밍 실험(295세션), 성공률 하락은 재실행서 불확실·시간/턴 증가(HN 990점) (medium)
@@ -194,6 +195,8 @@
 - [[2026-06-18-google-antigravity-cli-transition]] — Gemini CLI→Antigravity 전환 반발 (medium)
 
 ### 기타 업계
+- [[2026-11-30-mollick-organizational-ai-gap]] — Mollick "조직의 AI 격차": 개인 생산성은 오르나 조직 우위는 멀티플레이어 조정에서 (medium)
+- [[2026-11-30-latent-space-canva-craft-brush-mcp]] — Canva 자체 이미지 모델 Craft·Brush, 영상은 MCP로 외부 연결 (low)
 - [[2026-11-20-thinking-machines-inkling-2-mini-looped-transformers]] — 오픈 가중치 루프 트랜스포머 등장: Inkling 2 Mini(11-20)·GLM-5.4(11-23) (medium)
 - [[2026-11-09-handshake-ai-training-1b-arr]] — Handshake AI, 학습 데이터 사업 1년 만에 연환산 매출 $10억(회사 주장), RL 환경 데모 (low)
 - [[2026-11-05-thinking-machines-inkling-2-small]] — Thinking Machines Inkling 2 Small(594B/활성 17B), Apache 2.0 가중치 예고 (medium)
@@ -368,6 +371,7 @@
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
 - [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 181건) — 케이스 질의는 여기부터
+- 2026-12-01 신규: [[hardman-ld-four-ai-builds-effect-sizes]]
 - 2026-11-30 신규: [[clay-sculptor-gtm-coding-agent]] · [[wolk-claude-dwarf-planet-candidate-search]] · [[jangpm-motion-graphic-agent-claude-code-codex]]
 - 2026-12-01 신규(11-18~11-23 소급): [[anthropic-claude-black-hole-physics-22-agents]] · [[linear-agents-create-half-of-issues]] · [[openai-amd-chip-design-rtl-rewrite]] · [[architect-labs-frostbite-ai-designed-cpu]]
 - 2026-11 신규: [[lexifina-us-tax-code-lean-formalization]] · [[janestreet-socratic-tutor-agent-skill]] · [[hbr-current-accounting-firms-ai-tax-prep]] · [[beep-locator-claude-code-acoustic-triangulation]] · [[cisco-unlimited-tokens-legacy-code-rewrite]] · [[legora-legal-agents-evals-without-customer-data]] · [[stanford-cs146s-monaco-ai-native-engineering]] · [[duotach-claude-code-seo-system]]

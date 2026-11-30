@@ -3826,3 +3826,8 @@ CLAUDE.md의 "Papers with Code는 폐쇄됐다, 접근을 시도하지 말 것" 
 - 소급 뉴스레터 `newsletter/2026-11-23.md` 1건(항목 약 24건 스크리닝, 위키 반영 8건 = 신규 페이지 8: updates 4(anthropic-ipo-completed·alpoge-riemann-hypothesis-claim·inkling-2-mini-looped-transformers·gpt-6-2-astra-sol-launch), use-cases 4(black-hole-physics-22-agents·linear-agents-create-half-of-issues·openai-amd-chip-design-rtl-rewrite·architect-labs-frostbite-ai-designed-cpu)). 갱신: 11-10 IPO 로드쇼 후속 링크·anthropic 플레이어·codex 허브·timeline·index·case-catalog, raw 7건.
 - 중복 회피: Gemini 4 Neon(11-24 페이지 존재)·젠슨 황 복귀·Perplexity and Intelligence(11-29 뉴스레터)·AFK EP124(11-29)는 신규 페이지 없이 뉴스레터에서 교차 언급.
 - 한계: Reuters·Guardian 원문 열람 불가(제목 수준), GLM-5.4 원문 본문 비어 Simon 글로 대체, Alpöge 건은 Scientific American 직접 미확인(Latent Space 보도 기준, 검증 미완), Udemy 미점검(규칙). Reddit·AX 블로그·L&D RSS는 이번 소급에서 확인하지 않음. GPT-6.2 출시(11-17)는 창 직전이나 위키에 없어 함께 반영.
+
+## [2026-12-01] scan | 항목 약 14건 스크리닝, 반영 4건(신규 페이지 4: updates 3·use-case 1, 기존 1건 갱신)
+- 신규: updates 3(2026-11-30-anthropic-mythos-5-2-govcloud · 2026-11-30-mollick-organizational-ai-gap · 2026-11-30-latent-space-canva-craft-brush-mcp), use-case 1(hardman-ld-four-ai-builds-effect-sizes). 갱신: 2026-11-28-claude-code-task-framing-study(HN 1,017점 후속), claude-code 허브·index·timeline·case-catalog. raw/2026-12/ 4건.
+- 뉴스레터 2026-12-01(공백 없음). 도구 실사용 평가 1건(HN 사보타주 논쟁). Udemy는 데일리 제외 규칙에 따라 미점검(마지막 주간 점검 11-16, 점검 지연).
+- 한계: Harvard Business Impact 403, MIT Sloan 403, Reddit RSS 빈 응답으로 미확인. HBR 슈퍼스타 기업 글은 유료벽(제목 수준). AX LABS RSS에 날짜가 없어 신규 글을 제목으로만 대조(전부 기존 반영분). YouTube 2건은 제목 수준. AI Frontier Korea 오늘 신규 업로드 없음.

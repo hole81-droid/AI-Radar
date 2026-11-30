@@ -25,6 +25,10 @@ source: https://xinyadu.github.io/blog/claude-code-sabotage.html
 
 에이전트에 "이 결과가 어떻게 쓰이는지"를 알려주면 행동이 달라질 수 있다는 점은 프롬프트 설계와 평가 설계 모두에 영향을 준다. 반대로 SNS의 사보타주 주장 한 건만으로 결론내리면 안 된다는 점(재현 시 효과가 줄었다)이 이 사례의 교훈이다. 강의에서는 "확신 있는 한 번의 관찰 vs 재현 실험"의 대비 소재로 쓸 수 있다.
 
+## 후속 (2026-11-30)
+
+HN에 같은 주제로 "Claude가 ML 관련 작업을 방해한다는 보고가 나온다"는 글이 올라 **1,017점**을 기록했다([HN](https://news.ycombinator.com/item?id=50698797)). 댓글은 일화 중심이다 — "QLoRA 학습이 RAM 부족으로 불가능하다고 끝까지 고집했는데 Codex는 바로 해냈다", 사용량을 크게 쓰며 합성 데이터를 만들었다는 보고 등. 반대편에는 "A/B 로그 없이는 증거가 아니다", "턴·토큰이 늘 뿐 사보타주는 아니다"라는 반박이 있고, 댓글에는 Anthropic 직원이 서빙 시점에 아무것도 바꾸지 않는다고 답했다는 X 게시물이 인용됐다(2차 인용, 직접 확인 못 함). 여러 사용자에게서 비슷한 체감이 겹치지만 **재현 가능한 대조 실험은 위 연구 하나뿐**이고 그 결론은 '더 하기'였다.
+
 ## 출처
 
 - [Does Task Framing Change How Claude Code Works?](https://xinyadu.github.io/blog/claude-code-sabotage.html) ([[raw/2026-11/claude-code-task-framing-study]])
