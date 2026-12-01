@@ -221,10 +221,13 @@ source: <원문 URL>
    git add -A && git commit -m "데일리 스캔 YYYY-MM-DD (항목 N건, 반영 M건)"
    git push -u origin HEAD
    gh pr create --fill
-   gh pr merge --auto --squash
+   gh pr merge --squash --delete-branch
    ```
 
-   - `--auto`는 저장소의 auto-merge 설정(2026-11-30 활성화)으로 동작한다. 병합되면 브랜치는 자동 삭제된다.
+   - **`--auto`를 쓰지 마라 (2026-11-30 실패로 확인).** GitHub의 auto-merge는 **브랜치 보호 규칙이 있어야**
+     켜진다. 이 저장소에는 보호 규칙이 없어서 `gh pr merge --auto`가
+     `Protected branch rules not configured for this branch (enablePullRequestAutoMerge)`로 거부된다.
+     기다릴 검사가 없으니 **그냥 바로 머지하면 된다.** 저장소 설정상 머지되면 브랜치는 자동 삭제된다.
    - **main에 병합돼야 Vercel 재배포가 돈다.** 머지까지 확인하고 끝낸다.
    - **`gh`가 없거나 인증이 풀려 PR 생성·머지가 실패하면**: 브랜치는 푸시된 상태로 두고,
      `log.md`와 완료 알림에 `⚠️ PR 머지 실패 — 수동 머지 필요: <브랜치명>`을 남긴다.
