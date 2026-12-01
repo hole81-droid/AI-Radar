@@ -165,8 +165,31 @@ Anthropic이 2026-10-15 METR(비영리 프론티어 AI 평가기관) 연구원 6
 중이라던 대목)가 한 달 만에 실제 발표로 이어진 것이어서, 1단계가 성명 이상의 실행
 단계에 계속 있다는 근거가 하나 더 쌓였다.
 
+## 12-01 후속 — "We Must Pace the Frontier, Part 2": 차세대 모델 6주 지연 + 5원칙 법제화 제안
+
+Amodei가 2026-12-01 개인 도메인에 후속 에세이를 게시, 두 가지를 발표했다.
+
+1. **차세대 모델 사전학습을 최소 6주 지연**(11월 예정 → 1월). 특정 보안 사고가 원인이
+   아니라 "모델 가중치 보안과 정렬 품질을 더 높은 기준으로" 끌어올리기 위한 결정이라고
+   설명 — 프론티어 기업들이 보통 몇 달 차이로 따라붙는 업계 특성상 "매우 상당한" 지연.
+2. **업계 페이싱 법제화 5원칙**: ① 위험 평가·중대사고 공시 의무화 ② 정부/제3자의 강제
+   테스트·출시 차단 권한 ③ 임베디드 평가자에게 직원급 접근권(09-18 Accenture·10-15 METR
+   사례의 제도화) ④ RSI(재귀적 자기개선) 속도 제한 — 신모델을 곧바로 후속 개발에 못 쓰게
+   60~90일 대기기간 ⑤ 능력 임계값을 넘으려면 안전성 개선이 먼저 입증돼야 함.
+
+수치: 자사가 실험 중인 RSI 대기기간 14일, 발견·수정한 보안 취약점 18,000건+, capabilities
+팀에서 안전 업무로 재배치된 인력 100명+.
+
+같은 주(11-30) OpenAI도 독자적으로 "People Must Remain in Control of the Future"
+(Altman·Brockman)를 발표해 초지능 능력 상한·안전 임계값을 제안했다 —
+[[2026-11-30-openai-superintelligence-ceiling-proposal]] 참조. 두 문서는 서로를 언급하지
+않는 개별 발표이며, 09-19 반독점 소송이 문제 삼은 "조율"의 증거는 아니다. 09-12 최초
+선언 이후 "안전 경고 → 반발 → 임베디드 평가자 제도화"로 이어지던 흐름이, 이번엔
+**구체적 법제 언어와 수치화된 자발적 이행**으로 한 단계 더 나간 것이 특징이다.
+
 ## 관련 페이지
 
+- [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
 - [[2026-09-22-openai-third-party-safety-assessments]] — 09-22 후속: OpenAI의 2단계 첫 구체 실행
 - [[2026-09-22-anthropic-claude-opus-5-5-launch]] — 09-22 같은 날: Anthropic 신모델 출시
 - [[2026-09-17-anthropic-claude-self-directed-rd-26-percent]] — 이 발표가 요구한 투명성의 첫 실행
@@ -186,3 +209,4 @@ Anthropic이 2026-10-15 METR(비영리 프론티어 AI 평가기관) 연구원 6
 - 09-19 후속: [CNN — Lawsuit says Anthropic, OpenAI, SpaceXAI and Google made illegal agreement on AI slowdown](https://www.cnn.com/2026/09/19/business/ai-slowdown-lawsuit-antitrust) · [Fortune](https://fortune.com/2026/09/19/lawsuit-anthropic-openai-spacexai-google-antitrust-laws-ai-slowdown-subscription-value/) · [CBS News](https://www.cbsnews.com/news/ai-slowdown-lawsuit-openai-anthropic-google/) · NY Post(2차 확인: ground.news, jingletree) — "OpenAI and Anthropic oversold AI security breaches to pressure feds into protecting turf: insiders"
 - 10-01 후속: [Fortune — AI godfather Yann LeCun says Anthropic CEO Dario Amodei is deluded](https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/) (HN 372점) · [Fortune — AI godfather Yann LeCun: Anthropic CEO deluded, doesn't understand cybersecurity](https://fortune.com/2026/10/01/yann-lecun-anthropic-ceo-dario-amodei-deluded-crazy-cybersecurity/) (HN 24점)
 - 10-15 후속: [TechCrunch — Anthropic is letting METR researchers look under the hood with employee-level access](https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access)
+- 12-01 후속: [darioamodei.com — We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [TechXplore](https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html)

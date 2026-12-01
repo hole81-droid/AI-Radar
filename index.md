@@ -12,6 +12,8 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] — 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자 공격법 발견, 논문 4편(541쪽)·Lean 4 증명. 독립기구 CIRG "수학적으로 유효하나 현행 표준엔 못 미침"(HN 793점), The Block "완전한 nothingburger" (medium)
+- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-01 후속: "We Must Pace the Frontier, Part 2" — 차세대 모델 사전학습 6주 지연(11월→1월) + 업계 페이싱 법제화 5원칙(RSI 60~90일 대기 등) 제안
 - [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
 - [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] — Anthropic 수학자 Alpöge, Claude와 리만 가설 증명 주장(Lean 코드만 공개, 검증 중) (high)
 - [[2026-11-19-anthropic-ipo-completed]] — Anthropic Nasdaq 상장, 공모가 $83·$81.3B 조달(사상 최대)·첫날 +17%, 이튿날 시장 급락 (high)
@@ -106,6 +108,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-11-30-openai-superintelligence-ceiling-proposal]] — "People Must Remain in Control of the Future"(Altman·Brockman), 초지능 능력 상한·안전 임계값 공개 제안, perplexity 기반 공통 지표·monitorability 기준 (high)
 - [[2026-11-17-openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra·Sol 출시, 지능당 비용 우위·사용 평가 엇갈림 (high)
 - [[2026-11-26-openai-gpt-6-2-token-reduction-usage-limits]] — GPT-6.2 Astra·Sol 과제당 토큰 감소 분석·사용 한도 축소 보고(개인 데이터셋·X 2차) (medium)
 - [[2026-11-13-openai-chatgpt-wallet-agent-payments]] — ChatGPT Wallet 출시, 에이전트가 실제 카드정보 없이 거래별 범위제한 토큰으로 결제(Amex·Chase·Mastercard·Visa 협력), 미국 Pro 구독자부터 11-16 롤아웃 (high)
@@ -163,6 +166,7 @@
 - [[2026-06-22-openai-chatgpt-ads-japan-korea]] — ChatGPT 광고 일본·한국 도입 (high)
 
 ### Google / Gemini
+- [[2026-12-01-latent-space-gemini-4-post-training]] — Latent Space 인터뷰, Gemini 4 포스트트레이닝 방법론 공개 — "머지 가능성" 채점 기준, Antigravity 내부 사용자 10만+ 피드백, MoE 라우팅-TPU 토폴로지 정렬 (medium)
 - [[2026-11-24-google-gemini-4-neon-launch]] — Gemini 4 세 번째 모델 Neon, LiveBench 선두권·Workspace 제공, 아첨 평가 (high)
 - [[2026-11-24-google-workspace-mcp-servers-ga]] — Workspace MCP 서버 8종 GA, Gmail 전송은 파트너 전용·일 5,000 요청 쿼터 (medium)
 - [[2026-11-05-google-gemini-omni-1-2-flash-launch]] — Gemini Omni 1.2 Flash 출시, 영상 생성 길이 연장·대화형 편집·피사체 일관성 개선, 가격↓·레이트리밋↑ (medium)
@@ -284,7 +288,7 @@
 - [[mit-sloan-three-approaches-ai-roi]] — CEO 30명+ 인터뷰, 새 공장처럼 재무 잣대로 AI ROI를 따지지 않는 기업들(MIT Sloan 06-23) (medium)
 - [[companies-dont-have-to-slash-entry-level-jobs-winston]] — "AI 때문에 감원"은 선택이지 필연이 아니라는 반론(MIT Sloan 05-19, 오피니언) (medium)
 - [[ai-shopping-agents-resist-persuasion-tactics]] — AI 쇼핑 에이전트엔 카운트다운 타이머가 안 통한다, 4모델×4상품군 시뮬레이션(HBR 05-12) (medium)
-- [[middle-manager-ai-overload-workslop]] — AI가 만든 새 업무("워크슬롭" 판별 등)가 중간관리자에게 쏠린다, 컨설팅사 18인 인터뷰(HBR 06-27, 외부 채널 우회) (medium)
+- [[middle-manager-ai-overload-workslop]] — AI가 만든 새 업무("워크슬롭" 판별 등)가 중간관리자에게 쏠린다, 컨설팅사 18인 인터뷰(HBR 06-27, 외부 채널 우회). 12-01 후속: Wharton, 설문 40%가 워크슬롭 수령 경험 + "Four Whys" 처방 프레임 추가 (medium)
 - [[zao-sanders-ai-in-the-wild-2026]] — "AI in the Wild" 3년차, 치료·동반자 용도 1위 유지와 "자율 에이전트 운영" 첫 톱10 진입(HBR 06-01, 순위 %는 미확인) (medium)
 - [[benartzi-ai-efficiency-vs-growth]] — 기업 AI 활용이 효율화에 쏠려 있다, 성장 레버로 쓰라는 주장(HBR 06-01, 수치 미확인) (medium)
 - [[ai-outsourcing-economics-rewrite]] — AI가 아웃소싱을 인력 기준 과금에서 결과 기준 과금으로 재편(HBR 06-05, AlixPartners) (medium)
@@ -370,7 +374,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 181건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 183건) — 케이스 질의는 여기부터
+- 2026-12-02 신규: [[microsoft-tokeneconomizer-coding-agent-cost-control]] · [[nvidia-nooa-model-self-context-management]] (둘 다 Papers with Code trending 경로, GitHub/오픈소스 구현 있음)
 - 2026-12-01 신규: [[hardman-ld-four-ai-builds-effect-sizes]]
 - 2026-11-30 신규: [[clay-sculptor-gtm-coding-agent]] · [[wolk-claude-dwarf-planet-candidate-search]] · [[jangpm-motion-graphic-agent-claude-code-codex]]
 - 2026-12-01 신규(11-18~11-23 소급): [[anthropic-claude-black-hole-physics-22-agents]] · [[linear-agents-create-half-of-issues]] · [[openai-amd-chip-design-rtl-rewrite]] · [[architect-labs-frostbite-ai-designed-cpu]]

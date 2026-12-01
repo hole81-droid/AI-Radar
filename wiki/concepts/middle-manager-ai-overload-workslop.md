@@ -46,6 +46,23 @@ source: https://hbr.org/2026/06/ai-adoption-is-overloading-your-middle-managers
 이 부담은 이미 존재하던 중간관리자 문제(조직 슬림화, 감원, 관리 범위 확대)
 위에 얹히면서 번아웃을 가중시킨다고 지적한다.
 
+## 12-01 후속 — Wharton: 설문 수치 40%와 "Four Whys" 처방
+
+Knowledge at Wharton(2026-12-01, Dr. Cornelia Walther)이 같은 "워크슬롭" 개념을
+조직 비효율 관점에서 다시 다뤘다. 2025년 설문 인용: **미국 사무직 근로자의 40%가
+최근 한 달 내 AI가 만든 워크슬롭을 받은 적 있다**고 답했고, 수령자는 문제 해결에
+상당한 시간을 썼다. 핵심 진단은 "AI가 '좋은 결과물'로 보이는 표면적 신호는 만들어내지만
+그 밑의 추론이 실제로 이뤄졌음을 보장하진 않는다"는 것 — 미완성 사고가 겉보기엔
+완성된 형태로 전달되는 "하이브리드 위임(hybrid delegation)".
+
+처방으로 **"Four Whys"**를 제안한다: ① AI를 쓸지 ② 건너뛸지 ③ 아예 만들지 말지
+④ 근본 목적이 무엇인지를 순서대로 묻는다. 조직 차원에서는 물량이 아니라
+의사결정·문제해결을 보상하도록 인센티브를 재정렬하라고 권고한다.
+
+이 글은 HBR의 "중간관리자에게 업무가 쏠린다"는 06-27 분석에 **정량 수치(40%)**와
+**처방 프레임**을 더하는 후속 자료다 — 같은 현상을 다른 각도(개인 생산성 vs 조직
+비효율)에서 조명한다.
+
 ## 이 위키의 다른 결과와의 관계
 
 - [[ld-apprenticeship-problem-ai-era]]·[[entry-level-jobs-as-learning-infrastructure]] —
@@ -71,3 +88,4 @@ source: https://hbr.org/2026/06/ai-adoption-is-overloading-your-middle-managers
 
 - 원문(페이월): https://hbr.org/2026/06/ai-adoption-is-overloading-your-middle-managers
 - 재게시 요약: https://www.brianheger.com/ai-adoption-is-overloading-your-middle-managers-harvard-business-review/
+- 12-01 후속: [Knowledge at Wharton — AI Workslop: When Productivity Becomes Someone Else's Problem](https://knowledge.wharton.upenn.edu/article/ai-workslop-when-productivity-becomes-someone-elses-problem/)

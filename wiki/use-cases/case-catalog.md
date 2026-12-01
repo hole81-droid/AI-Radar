@@ -83,6 +83,8 @@ uses: [course, ax]
 - [[onepassword-claude-agents-monolith-refactor]] — 자체 에이전틱 툴체인(코드분석+추출순서+결정론적 실행)으로 수백만 라인 Go 모놀리스 서비스 분해를 수행 → 전체 20~30% 개선, 명세 밖 문제는 표면화만 (실측)
 - [[claude-managed-agents-dreaming-outcomes-orchestration]] — Claude Managed Agents(드리밍+아웃컴즈+오케스트레이션)로 에이전트 팀 자가개선·품질평가·병렬분업 운영을 수행 → 아웃컴즈 문서품질 8~10% 향상 (자체 발표)
 - [[accord-agents-cross-review-workspace]] — Claude Code+Codex로 Accord Agents(subagents 반투명 교차검토 워크스페이스)를 활용해 여러 코딩 에이전트의 계획·PR 상호검증을 수행 → 사람이 에이전트 간 "메신저" 역할에서 이탈 (일화, 수치 미확인)
+- [[microsoft-tokeneconomizer-coding-agent-cost-control]] — Claude Code·Codex·Copilot CLI에 외부 블랙박스 컨트롤러(cli-pipeline, 마이크로스킬 주입+도구 가지치기+실패루프 차단)를 붙여 반복 레포 작업의 토큰 비용 절감을 수행 → 평균 18.4~30.9%↓, 30개 레포 조합 전부에서 5.2~40.1%↓ (실측, GitHub 공개)
+- [[nvidia-nooa-model-self-context-management]] — NVIDIA 오픈소스 하네스 NOOA에 컨텍스트 API(cli-pipeline+hooks)를 붙여 컨텍스트 압축 결정권을 모델에게 이관 → 빡빡한 예산에서 정확도·토큰효율 개선, 효과는 모델별 편차 큼 (실측, 연구)
 - [[crew-worktree-free-multiagent-orchestration]] — Claude Code로 Crew(subagents, worktree 대신 실시간 컨텍스트 공유)를 활용해 동일 저장소 멀티 에이전트 동시 작업 충돌 방지를 수행 → 검증된 성과 수치 없음, 프로토타입 단계 (일화)
 - [[claude-code-hooks-wordswap]] — Claude Code Hooks로 출력 후처리 정규식 치환을 활용해 AI 응답의 특정 말버릇 실시간 교정을 수행 → HN 407~467점 화제성 (일화, 성능지표 없음)
 - [[anthropic-scion-source-control-redesign]] — Anthropic이 Claude(cli-pipeline)의 자율 코드 생성 폭증(일일 머지 2,500→30,000+건)에 대응해 git을 대체하는 사내 VCS "Scion"을 구축 → 인프라 200배 축소·체크아웃 분→초 단위·CI CPU 25% 확보, 7인 팀·5개월 (실측, 공식)
@@ -600,3 +602,5 @@ MCP 서버로 Altium Designer PCB 설계 전과정 자동화, dev-automation·an
 *2026-11-16 추가(178→181건, 10-30~11-09 소급): [[cisco-unlimited-tokens-legacy-code-rewrite]](주장·성과 미공개)·[[legora-legal-agents-evals-without-customer-data]]·[[stanford-cs146s-monaco-ai-native-engineering]] 3건 신규. Claude Code VS Code 확장 백도어·Goldman 접근 제한·OpenAI 948 LPE 파이프라인·Weight Space Programming·Inkling 2 Small 등은 보안사고·제품·연구 발표라 update 페이지로 반영.*
 
 *2026-12-01 추가(11-18~11-23 소급): [[anthropic-claude-black-hole-physics-22-agents]]·[[linear-agents-create-half-of-issues]]·[[openai-amd-chip-design-rtl-rewrite]]·[[architect-labs-frostbite-ai-designed-cpu]] 4건 신규.*
+
+*2026-12-02 추가: [[microsoft-tokeneconomizer-coding-agent-cost-control]](Papers with Code trending, Claude Code 포함 3개 에이전트 실측)·[[nvidia-nooa-model-self-context-management]](NVIDIA 연구, NOOA 하네스) 2건 신규 — 둘 다 논문 경로(Papers with Code trending)로 포착, GitHub/오픈소스 구현이 있어 재현 가능성 기준을 충족.*

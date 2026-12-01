@@ -6,6 +6,15 @@ date: 2026-07-07
 
 주요 이벤트 연대기. Ingest 시 중요도 high 항목을 여기에 추가한다. (05-19 ~ 10-27, 244건 — 09-08 소급 뉴스레터의 09-04·09-08 대형 이벤트는 09-10 후속 ingest로 등재 완료. 09-03·09-05·09-07은 high 등급 별도 사건 없음. 09-11·09-12는 각각 단일 날짜 소급 스캔으로 반영)
 
+## 2026-12
+
+- **12-01** — Anthropic, 차세대 모델 학습 6주 지연 + 업계 페이싱 법제화 5원칙 제안("We Must Pace the
+  Frontier, Part 2") → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-01 후속
+- **12-01** — Anthropic, 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자
+  공격법 발견(독립기구 CIRG 검토, HN 793점) → [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]]
+- **11-30** — OpenAI, "People Must Remain in Control of the Future"(Altman·Brockman) — 초지능 능력
+  상한·안전 임계값 공개 제안 → [[2026-11-30-openai-superintelligence-ceiling-proposal]]
+
 ## 2026-11
 
 - **11-30** — Claude Mythos 5.2 AWS GovCloud 상륙 → [[2026-11-30-anthropic-mythos-5-2-govcloud]] · Mollick "조직의 AI 격차" → [[2026-11-30-mollick-organizational-ai-gap]]

@@ -3867,3 +3867,9 @@ Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된
 
 **PR #6은 이 세션에서 머지했다**(커밋 fd02513). 소급 뉴스레터 2건과 위키 신규 8건이 main에 들어갔고
 공백 미소급 11-18~11-23 기록도 함께 반영됐다.
+
+## [2026-12-02] scan | 항목 약 20건 스크리닝, 반영 7건(신규 페이지 5: updates 3·use-case 2, 기존 2건 갱신)
+
+- 신규: updates 3([[2026-11-30-openai-superintelligence-ceiling-proposal]] · [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] · [[2026-12-01-latent-space-gemini-4-post-training]]), use-case 2([[microsoft-tokeneconomizer-coding-agent-cost-control]] · [[nvidia-nooa-model-self-context-management]], 둘 다 Papers with Code trending 경로). 갱신: [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]](12-01 후속 — 차세대 모델 6주 지연+페이싱 5원칙), [[middle-manager-ai-overload-workslop]](Wharton 40% 설문+Four Whys 후속). index·timeline·case-catalog 갱신. raw/2026-12/ 7건.
+- 뉴스레터 2026-12-02(공백 없음, 전날 12-01 대비 정상 진행). 업무 적용 Case 2건 모두 논문 경로(Papers with Code). 커뮤니티 화제 1건(Anthropic 양자 암호 연구에 대한 CIRG 독립검토+HN 793점). 도구 실사용 평가는 "해당 없음"으로 명시(Reddit 접근 실패로 신규 미확인). Udemy는 정책상 생략(화요일 스캔, 주간 점검 요일 아님).
+- 한계: Reddit RSS가 r/ClaudeAI 등 전 서브에서 404(이전에는 429였음 — 접근 방식이 다시 바뀐 것으로 추정, 원인 미확인·다음 스캔에서 재확인 필요). McKinsey Insights 2건("Agentic supply chain", "Fixing the AI bottleneck") 본문은 WebFetch 60초 타임아웃으로 기존 기록대로 재현, 제목 수준만 남김. Anthropic 격자 암호 연구의 정확한 1차 URL(anthropic.com 내)은 찾지 못해 Al Jazeera·TechXplore·The Block·CIRG 등 2차 보도로 대체 — 출처에 명시.
