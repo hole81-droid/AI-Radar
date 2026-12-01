@@ -12,7 +12,7 @@ source: https://www.udemy.com/courses/search/?q=AI
 Udemy의 AI 관련 강의를 카테고리별로 정리한 목록이다. 사내 과정 설계 시 **외부 강의로 대체·보완할 수 있는 구간**을
 찾고, 시장에서 무엇이 실제로 팔리는지(수강 규모·평점) 읽는 데 쓴다.
 
-> **마지막 수집 2026-11-16** (주 1회 점검). 수집은 대화형 세션에서만 가능하다 — 무인 예약 실행에는
+> **마지막 수집 2026-12-01** (주 1회 점검). 수집은 대화형 세션에서만 가능하다 — 무인 예약 실행에는
 > 브라우저 도구가 없다(`sources.md` Udemy 절의 실측 기록 참조).
 >
 > **범위 (2026-09-28 기준): Udemy에서 "AI" 한 단어만 검색해도 결과가 1만 건을 넘는다. 전수 수록은 불가능하고
@@ -98,11 +98,14 @@ Udemy의 AI 관련 강의를 카테고리별로 정리한 목록이다. 사내 �
 | [Google Antigravity로 시작하는 바이브 코딩](https://www.udemy.com/course/google-antigravity-vibe-coding-korean/) | 미확인 | 미확인 | 전 수준 | KR, N. 10-22 수집 |
 | [Claude AI for Beginners: Prompting, Claude Code & MCP](https://www.udemy.com/course/claude-ai-for-beginners-prompting-claude-code-mcp/) | 신규, 후기 없음 | 미확인 | 초급 | N. 11-16 수집 |
 | [Claude AI for Beginners: Complete 2026 Masterclass](https://www.udemy.com/course/claude-ai-for-beginners/) | 신규, 후기 없음 | 미확인 | 초급 | N. 11-16 수집. Projects·Skills·Artifacts |
+| [AI Accessibility Testing: Playwright, axe-core & Claude Code](https://www.udemy.com/course/ai-accessibility-testing-playwright-axe-core-claude-code/) | 신규, 후기 없음 | 미확인 | 미확인 | N. 12-01 수집. 접근성 테스트 생성·리뷰 |
+| [GitHub Copilot Masterclass: AI Architecture & Governance](https://www.udemy.com/course/github-copilot-masterclass-ai/) | 신규, 후기 없음 | 미확인 | 미확인 | N. 12-01 수집. 엔터프라이즈 거버넌스·콘텐츠 제외 설정 |
 
 ## 7. 업무 자동화 (n8n·노코드)
 
 | 강의 | 평점(후기) | 분량 | 수준 | 비고 |
 |---|---|---|---|---|
+| [AI in finance: Google sheets, AI, Finance with Codex](https://www.udemy.com/course/codex-for-finance-professionals-automate-google-sheets/) | 신규, 후기 없음 | 미확인 | 미확인 | N. 12-01 수집. 재무제표·예산·대사·대시보드 |
 | [n8n - AI Agents, AI Automations & AI Voice Agents (No-code)](https://www.udemy.com/course/n8n-course/) | 4.5 (5,589) | 58.5h | 전 수준 | BS. 최대 분량 |
 | [AI Builder: Create Agents, Voice Agents & Automations in n8n](https://www.udemy.com/course/ai-builder-with-n8n-create-agents-voice-agents/) | 4.8 (4,838) | 14.5h | 초급 | BS. 평점 최고 |
 | [AI Automation: Build LLM Apps & AI-Agents with n8n & APIs](https://www.udemy.com/course/ai-automation-build-llm-apps-ai-agents-with-n8n-apis/) | 4.6 (9,749) | 14.5h | 전 수준 | |
@@ -122,6 +125,7 @@ Udemy의 AI 관련 강의를 카테고리별로 정리한 목록이다. 사내 �
 
 | 강의 | 평점(후기) | 분량 | 수준 | 비고 |
 |---|---|---|---|---|
+| [Certified AI Transformation Strategist](https://www.udemy.com/course/certified-ai-transformation-strategist/) | 신규, 후기 없음 | 미확인 | 미확인 | N. 12-01 수집. AI 전략·거버넌스·변화관리 |
 | [AI Business Strategy for Leaders & Managers: ChatGPT, ML](https://www.udemy.com/course/artificial-intelligence-for-business-managers-chatgpt-to-ai/) | 4.5 (2,335) | 7.5h | 전 수준 | 이 분야 최대 규모 |
 | [AI for Leaders: AI Foundations, AI Skills, and AI Strategies](https://www.udemy.com/course/ai-for-leaders/) | 4.5 (916) | 2h | 전 수준 | 2시간 압축 |
 | [AI Business Strategy: The MBA Executive Masterclass](https://www.udemy.com/course/ai-business-strategy-the-complete-guide-to-modern-business/) | 4.8 (460) | 11.5h | 전 수준 | 평점 최고 |
@@ -150,6 +154,7 @@ Udemy의 AI 관련 강의를 카테고리별로 정리한 목록이다. 사내 �
 
 | 강의 | 평점(후기) | 분량 | 수준 | 비고 |
 |---|---|---|---|---|
+| [Complete AI Red-Teaming Bootcamp](https://www.udemy.com/course/complete-ai-red-teaming-bootcamp/) | 신규, 후기 없음 | 미확인 | 미확인 | N. 12-01 수집 |
 | [AI Security & Governance Masterclass: Build, Attack, Defend](https://www.udemy.com/course/ai-security-governance-masterclass-build-attack-defend/) | 4.6 (9) | 26.5h | 전 수준 | BS |
 | [AI Security & Governance (2026)](https://www.udemy.com/course/ai-security-governance/) | 4.4 (97) | 8.5h | 전 수준 | BS |
 | [AI Ethics 101: AI Ethics & Responsible AI](https://www.udemy.com/course/ai-ethics-for-professionals-ai-ethics-ethical-ai/) | 4.5 (164) | 2h | 전 수준 | 2시간 |
@@ -181,6 +186,11 @@ Udemy의 AI 관련 강의를 카테고리별로 정리한 목록이다. 사내 �
 | [이야기로 배우는 직장인 AI 윤리 - AI 쓰다 사고 나기 전에](https://www.udemy.com/course/ai-ethics-basic-in-workplace/) | 신규, 후기 없음 | 미확인 | N. 11-16 수집. 개인정보·기밀·검증·저작권을 업무 사례로 |
 | [AI 유통 MD 실무 : 매출 분석 · 수요예측 · 발주 판단](https://www.udemy.com/course/ai-retail-analytics-forecasting-inventory-optimization/) | 신규, 후기 없음 | 미확인 | N. 11-16 수집. 도메인 특화 |
 | [AI 에이전트와 함께 전자책 제작, 글로벌 출간 배우기](https://www.udemy.com/course/ai-agent-ebook-global-publishing-ko/) | 신규, 후기 없음 | 미확인 | N. 11-16 수집. 실제 출간 사례 기반 |
+| [코덱스로 시작하는 실전 하네스 엔지니어링](https://www.udemy.com/course/maso-ai-codex-onc160/) | 신규, 후기 없음 | 미확인 | N. 12-01 수집. 완료조건·승인정책·읽기전용 리뷰어 설계, 하네스 적용 전후 비교. 마소캠퍼스 |
+| [내 업무에 맞춰 만드는 클로드·ChatGPT AI 스킬](https://www.udemy.com/course/maso-ai-claude-onc156/) | 신규, 후기 없음 | 미확인 | N. 12-01 수집. 주간보고·거래명세서·회의록 스킬 설계·팀 공유. 마소캠퍼스 |
+| [AI 트렌드 2027](https://www.udemy.com/course/ai-2027-h/) | 신규, 후기 없음 | 미확인 | N. 12-01 수집. 모델 성장·가격·미중 경쟁을 모션그래픽 4막으로 |
+| [생성형 AI 활용 입문](https://www.udemy.com/course/lgcns-introduction-to-generative-ai/) | 5.0 (1) | 0.5h | N. 12-01 수집. **LG CNS 제작** — 국내 대기업 사내교육 성격 |
+| [AI 시대의 스마트팩토리 이해하기(입문편)](https://www.udemy.com/course/ai-ujwsw/) | 신규, 후기 없음 | 15h | N. 12-01 수집. 제조 도메인 |
 
 > **월간 동향 분석**: 최근 한 달 무엇이 새로 올라오고 그중 무엇이 반응을 얻었는지는 [[udemy-ai-course-trends-2026-09]]에 따로 정리했다.
 
