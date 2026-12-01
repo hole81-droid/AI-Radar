@@ -3850,3 +3850,20 @@ Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된
 
 **관찰**: 한국어 최신순 24건 중 16건(67%)이 자격증 문제은행이다. 9-28 실측 당시보다 비중이
 늘었다. 주 1회 점검 주기는 여전히 적절하다.
+## [2026-12-01] ingest | 정정 — 스캔 PR 머지 명령 수정 (`--auto`는 이 저장소에서 작동하지 않는다)
+
+11-30 소급 스캔(PR #6)이 `gh pr merge --auto --squash`에서
+`Protected branch rules not configured for this branch (enablePullRequestAutoMerge)`로 거부됐다.
+스캔 에이전트는 규칙대로 우회하지 않고 브랜치를 남긴 뒤 `⚠️ PR 머지 실패 — 수동 머지 필요`를 기록했다.
+그 판단은 옳았고, 설계를 잘못한 쪽은 CLAUDE.md 5-B를 쓴 나다.
+
+**원인**: GitHub auto-merge는 저장소 설정(`allow_auto_merge`)만으로는 켜지지 않는다. **브랜치 보호 규칙이
+있어야** 쓸 수 있다 — 기다릴 검사가 있어야 "자동으로" 머지할 대상이 생기기 때문이다. 이 저장소에는
+보호 규칙도 룰셋도 없다(11-30 확인). 그래서 `--auto`는 영구히 실패한다.
+
+**조치**: 5-B의 명령을 `gh pr merge --squash --delete-branch`(즉시 머지)로 바꿨다. 서버 측 검사가 없으므로
+대기 없이 머지되고, 결과는 사용자가 고른 3번 안(PR 기록은 남기고 배포 지연은 없음)과 같다.
+`allow_auto_merge`·`delete_branch_on_merge` 설정은 그대로 둔다(후자는 브랜치 정리에 쓰인다).
+
+**PR #6은 이 세션에서 머지했다**(커밋 fd02513). 소급 뉴스레터 2건과 위키 신규 8건이 main에 들어갔고
+공백 미소급 11-18~11-23 기록도 함께 반영됐다.
