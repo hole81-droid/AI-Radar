@@ -17,7 +17,7 @@
 - [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
 - [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] — Anthropic 수학자 Alpöge, Claude와 리만 가설 증명 주장(Lean 코드만 공개, 검증 중) (high)
 - [[2026-11-19-anthropic-ipo-completed]] — Anthropic Nasdaq 상장, 공모가 $83·$81.3B 조달(사상 최대)·첫날 +17%, 이튿날 시장 급락 (high)
-- [[2026-11-28-claude-code-task-framing-study]] — "Claude 사보타주?" 작업 프레이밍 실험(295세션), 성공률 하락은 재실행서 불확실·시간/턴 증가(HN 990점) (medium)
+- [[2026-11-28-claude-code-task-framing-study]] — "Claude 사보타주?" 작업 프레이밍 실험(295세션), 성공률 하락은 재실행서 불확실·시간/턴 증가(HN 990점). 12-02 후속: Anthropic 직원 Edwin Arbus 공식 반박("사보타주 아닌 과잉신중", 11-28, 2차 보도) + Astropulse 실사용 비교 사례(Claude 코드 제거 후 추론 1.6배↑) (medium)
 - [[2026-11-05-claude-code-useragent-email-leak]] — Claude Code가 웹 요청 User-Agent에 계정 이메일을 실었다는 이슈(HN 1,616점), v2.1.317 `cc-plugin-privacy` 기본 차단, 셸 curl 미차단 후속 (medium)
 - [[2026-11-04-ai-talent-swaps-cat-wu-openai]] — Claude Code 제품 총괄 Cat Wu OpenAI로, Sharon Zhou Anthropic으로, Meta가 Conductor 인수(Latent Space) (medium)
 - [[2026-11-02-goldman-sachs-restricts-claude-code]] — Goldman, 트레이더·뱅커의 Claude Code 접근 제한·엔지니어 약 12,000명 유지(Bloomberg, 2차 요약) (medium)
@@ -248,6 +248,7 @@
 - [[2026-06-25-kyndryl-people-readiness-report]] — (09-10 소급) Kyndryl 2026 People Readiness Report, 리더 1,100명 서베이. AI 배포 57%인데 목표 동시 달성 11%·워크포스 준비도 23%(전년比 6%p↓) (high)
 
 ### AI 경영·비즈니스 실증 / AI 교육 트렌드 (신규 소스 09-01 소급 백필 07-15~09-01, 09-02 rule B 재점검으로 top-up)
+- [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]] — McKinsey, 89%가 AI 정기사용하지만 EBIT 5%+ 효과는 6%뿐. 초기 워크플로 재설계 조직은 가치 보고 확률 5.3배(32% vs 6%) — [[2026-11-30-mollick-organizational-ai-gap]]과 같은 주제의 정량 근거 (high)
 - [[2026-10-21-hbr-ai-deployment-failure-survey]] — HBR, 경제학자 3인 — 기업 69%가 AI 적극 사용하지만 그중 90%는 생산성·고용 측정효과 없음(2026년초 설문), McKinsey 88%→39%만 EBIT 영향, AI 파일럿 5%만 수익효과 — "함수 단위 최적화 vs 워크플로 재설계" 배포실패 진단 (medium)
 - [[2026-08-25-mckinsey-state-of-ai-2026-road-to-roi]] — McKinsey 연례 서베이(응답자 1,719명), EBIT 기여 응답 37%·"AI 고성과 기업" 6%뿐·감원 예상 39%(전년 32%)·대기업 에이전트 스케일링 40%(전년 27%) (high)
 - [[2026-08-05-ai-snake-oil-agents-open-ended-research-limits]] — 프린스턴 Narayanan·Kapoor("AI Snake Oil"→"AI as Normal Technology" 개칭), shadow evaluation으로 AI 에이전트의 열린 결말형 연구논문 작성 실측 검증 → 2편 모두 게재 거부, 예산 50% 미만 소진 등 5대 결함 확인 (medium)
@@ -276,6 +277,11 @@
 - [[2026-05-29-h5i-agent-radio-git-collaboration]] — Git 기반 멀티 에이전트 실시간 협업 도구 (low)
 
 ## 개념 (wiki/concepts/)
+
+### 에이전트 하네스·신뢰성 연구 (2026-12 Papers with Code/HF 수집)
+- [[freehand-minimal-agent-harness-benchmark]] — Microsoft "Freehand": 셸+메모리+예산만 주는 미니멀 하네스가 Codex·Claude Code·Gemini CLI 자사 하네스를 11개 세팅 전부에서 능가(+5.1점, 비용 49%↓). [[harnesstax-coding-agent-harness-cost-benchmark]]와 대비해 읽을 것 (high)
+- [[enterprisesim-ai-agent-reliability-benchmark]] — "EnterpriseSim": PostgreSQL 기반 83개 과제 기업 에이전트 신뢰성 벤치마크, 7개 모델 전부 동시 보안패치 레이스 미통과, 혼란 요소 추가 시 95%→65% (high)
+- [[mighty-models-terrible-teammates-multiagent]] — 멀티에이전트 "저정보 제공" 실험, GPT-6.2 Astra 인계 성공률 100%→45.6%(p=0.0005) — 작업 점수만으론 안 보이는 협업 실패 (medium)
 
 ### 경영·교육·L&D 소급 백필 (05-01~07-14, 2026-09-10) — Insight 7·8월호 재료
 

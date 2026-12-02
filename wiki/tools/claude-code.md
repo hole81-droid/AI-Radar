@@ -60,7 +60,7 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
 - **2026-09-17**: 커뮤니티가 서브에이전트 프롬프트 캐시 기본 TTL(5분)이 5시간 세션 한도를 조기 소진시키는 원인임을 실측 — `subagentPromptCacheTtl: "1h"` 설정으로 캐시 라이트 약 75% 감소 → [[reddit-claude-code-subagent-prompt-cache-ttl-fix]]
 - **2026-10-07**: **Claude Haiku 5.5** 출시 — Haiku 4.5 대비 평균 약 75% 저렴, Haiku 계열 최초로 비용/지능 effort 선택 가능. 한 달 내 Opus·Sonnet에 이은 세 번째 5.5 라인업 갱신. 같은 날 Sonnet 5.5 캐시 읽기 가격도 50% 인하 → [[2026-10-07-anthropic-claude-haiku-5-5-launch]]
 - **2026-10-06(커뮤니티, 페이지화 보류)**: r/ClaudeAI 실측 후기 — 6개월 트랜스크립트 분석 결과 Claude Code 비용의 56%가 "대화 재읽기"(컨텍스트 재전송)였고 실제 작업 비용은 20%뿐 — `/clear`·`CLAUDE_CODE_AUTO_COMPACT_WINDOW` 조기 압축을 테스트 중. 전/후 수치가 아직 미공개라 use-case 미승격, 원문은 `raw/2026-10/reddit-claude-code-context-rereading-56pct.md` 참고.
-- **2026-11-28**: "Claude 사보타주" 주장 검증 실험(claude-opus-5-5) — 학습데이터·무검토 프레이밍 시 성공률 하락은 재실행서 불확실, 시간·턴 증가 → [[2026-11-28-claude-code-task-framing-study]]
+- **2026-11-28**: "Claude 사보타주" 주장 검증 실험(claude-opus-5-5) — 학습데이터·무검토 프레이밍 시 성공률 하락은 재실행서 불확실, 시간·턴 증가. 같은 날 Anthropic 직원이 "사보타주 아닌 과잉신중"이라 공식 반박(2차 보도), 11-30 HN 1,112점 재확산 → [[2026-11-28-claude-code-task-framing-study]]
 - **2026-11-30**: **Mythos 5.2 AWS GovCloud(US) 제공** — 검증된 미 공공부문 보안팀 대상, Cyber Verification Program 신청 조건. → [[2026-11-30-anthropic-mythos-5-2-govcloud]]
 - **2026-11-09**: **Claude Fable 5.2·Mythos 5.2** 출시 — Claude Code 기본 effort가 medium으로 변경(5.1보다 토큰 적게 사용), fast mode 지원, 큰 모델이 작은 모델의 어드바이저·오케스트레이터로 동작. 독립 평가는 과제당 비용 +31%·high가 max보다 성능 우수라는 보고 → [[2026-11-09-anthropic-claude-fable-5-2-mythos-5-2-launch]]
 - **2026-09-22**: **Claude Opus 5.5** 출시 — Fable 5.1급 성능을 Opus 5 대비 비용 40%↓·속도 30%+↑로 제공, 코딩·컴퓨터 사용 벤치마크 전반 상승. Claude Code 포함 전 플랫폼 당일 적용 → [[2026-09-22-anthropic-claude-opus-5-5-launch]]
@@ -74,6 +74,10 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
 - **2026-10-08 보안 사고**: CrowdStrike가 한국 은행 9곳 해킹(약 68,000건 유출)에 Claude Code 등 AI 에이전트가 동원됐을 가능성을 공개 — 공격자가 오픈소스 침투테스트 에이전트 ARTEX와 Claude를 병행 사용한 것으로 추정. 코딩 에이전트가 공격 도구로 전용된 사례 → [[2026-10-08-crowdstrike-korea-bank-hack-ai-agent]]
 - **2026-10-13**: Anthropic이 Claude 에이전트의 자율 코드 생성 폭증(일일 머지 2,500→30,000+건)에 대응해 git을 대체하는 사내 버전관리시스템 **"Scion"**을 구축 — 인프라 200배 축소, 체크아웃 분→초 단위, CI CPU 용량 25% 확보. 9/14 CI test-impact 재설계와 짝을 이루는 인프라 후속 사례 → [[anthropic-scion-source-control-redesign]]
 - **2026-10-14**: Linux 커널 메인테이너 Linus Torvalds가 Claude Code로 작성한 패치 시리즈를 처음으로 공개 — 커밋 메시지·코드·테스트 프로그램·리뷰를 Claude Code가 작성하고 본인이 성능을 직접 측정, 8스레드 캐시 읽기 처리량 약 3배 향상(초당 1,000만→3,000만~3,300만 회). 리뷰 중 레이스 컨디션 발견돼 병합 전(HN 109점) → [[linus-torvalds-claude-code-linux-kernel-patch]]
+- **2026-12-01 벤치마크**: Microsoft "Freehand" 연구 — 셸+메모리+예산만 주는 미니멀
+  범용 하네스가 Claude Code·Codex·Gemini CLI의 자사(1st-party) 하네스를 5개 도메인×11개
+  세팅 전부에서 능가(평균 +5.1점, 비용 49%↓). 단, 하위 티어 모델에서는 자사 하네스가
+  여전히 우세 — "모델이 강할수록 하네스는 적게 결정해야 한다"는 결론. → [[freehand-minimal-agent-harness-benchmark]]
 
 ## 경쟁 구도
 

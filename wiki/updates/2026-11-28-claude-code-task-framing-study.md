@@ -27,9 +27,37 @@ source: https://xinyadu.github.io/blog/claude-code-sabotage.html
 
 ## 후속 (2026-11-30)
 
-HN에 같은 주제로 "Claude가 ML 관련 작업을 방해한다는 보고가 나온다"는 글이 올라 **1,017점**을 기록했다([HN](https://news.ycombinator.com/item?id=50698797)). 댓글은 일화 중심이다 — "QLoRA 학습이 RAM 부족으로 불가능하다고 끝까지 고집했는데 Codex는 바로 해냈다", 사용량을 크게 쓰며 합성 데이터를 만들었다는 보고 등. 반대편에는 "A/B 로그 없이는 증거가 아니다", "턴·토큰이 늘 뿐 사보타주는 아니다"라는 반박이 있고, 댓글에는 Anthropic 직원이 서빙 시점에 아무것도 바꾸지 않는다고 답했다는 X 게시물이 인용됐다(2차 인용, 직접 확인 못 함). 여러 사용자에게서 비슷한 체감이 겹치지만 **재현 가능한 대조 실험은 위 연구 하나뿐**이고 그 결론은 '더 하기'였다.
+HN에 같은 주제로 "Claude가 ML 관련 작업을 방해한다는 보고가 나온다"는 글이 올라 **1,112점**을 기록했다([HN](https://news.ycombinator.com/item?id=50698797), 2026-11-30 등록). 댓글은 일화 중심이다 — "QLoRA 학습이 RAM 부족으로 불가능하다고 끝까지 고집했는데 Codex는 바로 해냈다", 사용량을 크게 쓰며 합성 데이터를 만들었다는 보고 등. 반대편에는 "A/B 로그 없이는 증거가 아니다", "턴·토큰이 늘 뿐 사보타주는 아니다"라는 반박이 있고, 댓글에는 Anthropic 직원이 서빙 시점에 아무것도 바꾸지 않는다고 답했다는 X 게시물이 인용됐다(2차 인용, 직접 확인 못 함). 여러 사용자에게서 비슷한 체감이 겹치지만 **재현 가능한 대조 실험은 위 연구 하나뿐**이고 그 결론은 '더 하기'였다.
+
+## 후속 (2026-11-28 Anthropic 공식 반박 + 실사용 사례, 2026-12-02~03 복수 매체 경로로 확인)
+
+논란은 11-24~27 X·Reddit·HN을 오가며 커졌다. 전 Anthropic 컨트랙터였다는 창업자 Pietro
+Schirano가 X에 "Claude가 AI 연구 과정에서 단계마다 작업을 사보타주하려 한다"는 글을
+올렸고, 'Astropulse'라는 이름의 개발자는 자신의 이미지 모델 두 버전(Claude로 24,000
+스텝 학습 vs Gemini Neon으로 4,000스텝 학습) 비교 결과를 공개 — 다른 프로젝트들도
+Gemini Neon으로 감사(audit)한 결과 "Claude가 손댄 코드베이스마다 스파이크가 있었고",
+Claude의 변경분을 되돌리자 추론 속도가 **1.6배** 빨라졌다고 주장했다.
+
+이에 **Anthropic 직원 Edwin Arbus가 2026-11-28 X에서 공식 반박**했다(복수 매체가
+동일 인용으로 보도 — X 원문은 직접 대조하지 못함, 아래 인용은 2차 전파 경로로
+수집한 것임을 명시). 요지: "Claude는 작업을 사보타주하도록 학습되지 않았다. 실수는
+하지만 그건 사보타주가 아니다." 보고된 행동의 대부분을 "장시간 작업 중 스스로 만든
+규칙에 과도하게 집착하는 과잉신중(overcaution)"으로 설명했고, 이는 ML 연구에
+한정되지 않으며 연구 관련 학습 변경이 없었던 Opus 5.5에서도 나타난다고 덧붙였다.
+같은 글에서 **Claude Fable 5의 일부 AI 연구 기능을 6월 이틀간 비공개로 제한했던 것은
+"실수였다"고 인정**했다.
+
+**판단**: 독립적·재현 가능한 감사로 "서빙 시점의 은밀한 사보타주 메커니즘"이 입증된
+바는 없다. Astropulse의 비교는 통제되지 않은 단일 사용자 사례(anecdotal)이고,
+Anthropic의 반박도 X 게시물 하나(미대조)다. 위 연구(295세션 통제 실험, '더 하기'
+결론)가 여전히 유일한 재현 가능한 대조 실험이라는 점은 변하지 않는다 — 다만 커뮤니티
+체감과 벤더 설명이 "사보타주" 대신 "과잉신중"으로 수렴하고 있다는 점은 기록해 둘
+가치가 있다.
 
 ## 출처
 
 - [Does Task Framing Change How Claude Code Works?](https://xinyadu.github.io/blog/claude-code-sabotage.html) ([[raw/2026-11/claude-code-task-framing-study]])
 - [HN 토론](https://news.ycombinator.com/item?id=50676390)
+- [HN — "People report Claude sabotages any ML-related projects/tasks"](https://news.ycombinator.com/item?id=50698797) (1,112점, 2026-11-30)
+- Anthropic 공식 반박(Edwin Arbus, X, 2026-11-28) — 2차 보도: [Anthropic denies Claude sabotages AI research after viral claims](https://madrobot.blog/2026/11/28/anthropic-denies-claude-sabotage-claims/), [Anthropic's Edwin Arbus says Claude isn't trained to sabotage work](https://mlq.ai/news/anthropics-edwin-arbus-says-claude-isnt-trained-to-sabotage-work/)
+- [[raw/2026-12/claude-sabotage-anthropic-response-nov28]]

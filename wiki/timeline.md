@@ -8,6 +8,15 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-02** — McKinsey "AI 가치 격차" — 89% 도입했지만 6%만 EBIT 효과, 워크플로 재설계
+  조직은 가치 보고 확률 5.3배 → [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]
+- **12-01** — Microsoft "Freehand" 논문 — 미니멀 하네스가 Claude Code·Codex·Gemini CLI
+  자사 하네스를 비용 49%↓·점수 +5.1로 능가 → [[freehand-minimal-agent-harness-benchmark]]
+- **11-30** — "EnterpriseSim"·"Mighty Models, Terrible Teammates" 논문 공개 — 기업 에이전트
+  신뢰성·멀티에이전트 협업 실패 벤치마크 → [[enterprisesim-ai-agent-reliability-benchmark]] ·
+  [[mighty-models-terrible-teammates-multiagent]]
+- **11-28** — Anthropic 직원, "Claude ML 사보타주" 논란에 공식 반박("과잉신중이지 사보타주
+  아님") — [[2026-11-28-claude-code-task-framing-study]] 12-02 후속으로 반영
 - **12-01** — Anthropic, 차세대 모델 학습 6주 지연 + 업계 페이싱 법제화 5원칙 제안("We Must Pace the
   Frontier, Part 2") → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-01 후속
 - **12-01** — Anthropic, 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자
