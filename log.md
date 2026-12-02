@@ -3882,3 +3882,13 @@ Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된
 - 뉴스레터 2026-12-03(공백 없음). 업무 적용 Case 3건(Clay·Freehand 신규 상세 서술, Canva 참고 재게재) — 가장 비중 높게 배치. 빅 뉴스 3건(McKinsey·EnterpriseSim·Mighty Models). 커뮤니티 화제·도구 실사용 평가 1건("Claude ML 사보타주" 논란 + Anthropic 반박, Astropulse 실사용 비교 포함). YouTube 픽 2건(조코딩) + 노정석 채널 신규 업로드 없음(최신 EP125 11-29, 3일 경과) 명시. Udemy는 정책상 생략(수요일 스캔, 월요일 아님).
 - **구루·실무자 1차 채널**: Simon Willison(최신 12-01, 신규 특이사항 없음)·Addy Osmani(최신 09-14, 신규 없음)·Lilian Weng(최신 07-04, 신규 없음)·Latent Space(RSS 301 리다이렉트 확인, 팔로우 후 정상) 전부 확인, HN Algolia karpathy·"Andrew Ng" 쿼리(points>50)도 전부 과거 게시물만 재노출(신규 없음). **Karpathy 개인 블로그(bearblog.dev/feed/) RSS가 빈 응답** — 과거에도 월 1회 미만으로 드물었던 것과 일관, 별도 조치 불필요. AX LABS 블로그도 최신글이 09-29로 정체(2개월 이상 신규 없음, 특이사항으로 기록).
 - **한계**: Reddit RSS가 r/ClaudeAI·r/AI_Agents 전부 HTTP 429(25초·40초 간격 재시도 모두 실패) — 12-01(Not Found)·12-02(404)·12-03(429) 사흘 연속 증상이 계속 달라짐, 접근 방식이 바뀌는 것으로 추정되나 원인 미확인. 대체 경로로 HN Algolia 날짜범위 쿼리를 사용해 "Claude ML 사보타주" 논란(HN 1,112점)을 커뮤니티 화제로 확보했다. McKinsey Insights 개별 기사 WebFetch는 과거처럼 60초 타임아웃 재현되어 RSS description + WebSearch 2차 요약으로 대체(미확인 항목은 페이지에 "미확인"으로 명시). HBR RSS(`<ns6:entry>`)는 이번 스캔에서 건너뜀 — 다음 스캔에서 재확인 필요.
+- ⚠️ **PR 머지 실패 — 수동 머지 필요: scan/2026-12-03**. 이 세션도 `gh`(pr create/list/auth status 전부)가
+  샌드박스 권한 거부로 막혀 PR 생성·머지를 못 했다. 단 이번엔 `git checkout -b`가 허용되어(2026-12-02와
+  차이점 — `git switch -c`는 막히고 `git checkout -b`는 허용됨) 로컬 main을 건드리지 않고 정상적으로
+  `scan/2026-12-03` 브랜치에서 커밋·푸시했다. **이 브랜치는 아직 머지되지 않은 `scan/2026-12-02`(2026-12-02
+  스캔분, PR 미생성)의 커밋 2개를 베이스에 그대로 포함한다** — `scan/2026-12-03` 브랜치 하나를 main에
+  머지하면 12-02·12-03 스캔이 한 번에 반영된다. **다음 단계(수동)**: GitHub UI 또는 `gh pr create --fill
+  --head scan/2026-12-03 --base main` 후 `gh pr merge --squash --delete-branch`. 머지 후 원격의
+  `scan/2026-12-02` 브랜치는 내용이 이미 `scan/2026-12-03`에 포함되므로 별도 PR 없이 삭제하면 된다.
+  로컬 main은 origin/main보다 2커밋 앞선 상태(77354a3, 2026-12-02분)로 남아있으니 머지 후
+  `git fetch && git reset --hard origin/main`으로 정리할 것.
