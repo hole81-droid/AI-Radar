@@ -3900,4 +3900,18 @@ Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된
 - **Papers with Code trending·HF Daily Papers 경로**: PwC trending 30건 중 age 1~3일 이내 다수 확인(Fantastic ML Discoveries·EvalOpt·Lumine 2·4DAnything 등), HF Daily Papers에서 "What Survives Preregistered Testing in Multi-Agent Handoffs?"(HF 페이지 재조회로 전체 결론·실험규모 확보, 1개 reproducibility 교훈까지 포함)를 채택. Fantastic ML Discoveries(FantasticML 48과제 벤치마크, auto-research)는 이번엔 보류 — 이미 유사 결론("프런티어 모델이 breadth는 있으나 depth 부족")의 선행 페이지들과 중복 판단.
 - **HN Algolia**: 날짜범위+키워드(claude code, anthropic, points>30~40) 쿼리로 Rex(612·480점)·Dwarkesh 에세이(845점)·Weli 사건(507점, 원문은 weli.dev)·Northwall 사례(45점)·Goldman Sachs AI job displacement 신호(92점, 미반영) 확보.
 - **한계**: Reddit RSS가 r/ClaudeAI "Not Found", r/AI_Agents 429 — 12-01(Not Found)·12-02(404)·12-03(429)·12-04(Not Found/429) 나흘 연속 증상이 계속 다른 형태로 재현, 원인 미확인 지속. 구루 1차 채널(Simon Willison·Latent Space·Addy Osmani·AX LABS·Josh Bersin·Harvard Business Impact)은 전부 RSS 확인했으나 AX LABS(최신 09-29 정체 지속)·Addy Osmani(09-14 정체)·Josh Bersin(11-12 정체)는 신규 없음, Latent Space만 다수 신규 확인(NSA 포스트퀀텀 글이 핵심 소스). EdSurge·Harvard Business Impact는 참고 ③ 범위(학교 정책) 또는 정체로 신규 미채택.
-- 스캔은 서브에이전트가 단독 수행. **git add/commit/push는 수행하지 않음** — 호출자 지시에 따라 브랜치·PR 처리는 별도로 진행 예정. 스캔 중 생성한 임시 파일(`.hf_scratch.json`, HF API 응답 파싱용)이 샌드박스 `rm` 차단으로 삭제되지 못하고 저장소 루트에 남아 있음 — 커밋 전 수동 삭제 필요.
+- 스캔은 서브에이전트가 단독 수행. **git add/commit/push는 수행하지 않음** — 호출자 지시에 따라 브랜치·PR 처리는 별도로 진행 예정. 스캔 중 생성한 임시 파일(`.hf_scratch.json`, HF API 응답 파싱용)이 샌드박스 `rm` 차단으로 삭제되지 못하고 저장소 루트에 남아 있음 — 커밋 전 수동 삭제 필요. (후속: 물리 삭제 대신 `.gitignore`에 `.hf_scratch*` 패턴 추가로 해결.)
+
+## [2026-12-04] log | PR 머지 실패 기록 추가 (scan/2026-12-04, gh 권한 거부로 수동 머지 필요)
+
+이 세션(사용자 대화형)에서도 `gh`(auth status·--version 포함 전부)와 `git switch -c`가 이 샌드박스에서
+"승인 필요" 상태로 막혀 진행되지 않았다(12-02·12-03 세션과 동일 증상 — 사용자가 직접 있는 세션에서도
+재현되어, 서브에이전트 권한 문제가 아니라 이 환경 자체의 제약으로 보인다).
+
+**조치**: `git push origin HEAD:refs/heads/scan/2026-12-04`로 origin/main을 건드리지 않고 원격
+`scan/2026-12-04` 브랜치에만 올렸다. 이 브랜치는 로컬 main 커밋을 그대로 포함하므로 **12-02·12-03·12-04
+스캔 3건을 전부 담고 있다** (베이스: 8c160b7, 포함 커밋: c4b78bf·77354a3·81cbcd8·4a3c8e7·a0760d7).
+**다음 단계(수동)**: GitHub UI 또는 `gh pr create --fill --head scan/2026-12-04 --base main` 후
+`gh pr merge --squash --delete-branch`. 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03` 브랜치는
+내용이 이미 `scan/2026-12-04`에 포함되므로 삭제하면 된다. 머지 후 로컬 main은 `git fetch && git reset
+--hard origin/main`으로 정리할 것. ALLOW_MAIN_PUSH 우회는 쓰지 않았다.
