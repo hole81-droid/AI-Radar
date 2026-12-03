@@ -8,6 +8,12 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-03** — Mitchell Hashimoto 신설 법인 Superlogical, "에이전트가 구동할 수 있는 터미널"
+  Rex 전면 공개(웨이트리스트 제거, 베타 14만 초대) — HN 두 스레드 합산 1,000점+ →
+  [[2026-12-03-superlogical-rex-agent-terminal-launch]]
+- **12-02** — NSA, Anthropic의 격자암호 이론적 양자공격법 발견을 계기로 국가안보 시스템에
+  포스트 퀀텀 암호 "즉시 전환" 권고 — Cloudflare·Amazon·Apple·Google·MS·OpenAI·Oracle
+  7개사 공동성명 → [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] 12-02~03 후속
 - **12-02** — McKinsey "AI 가치 격차" — 89% 도입했지만 6%만 EBIT 효과, 워크플로 재설계
   조직은 가치 보고 확률 5.3배 → [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]
 - **12-01** — Microsoft "Freehand" 논문 — 미니멀 하네스가 Claude Code·Codex·Gemini CLI

@@ -54,6 +54,22 @@ Anthropic의 반박도 X 게시물 하나(미대조)다. 위 연구(295세션 �
 체감과 벤더 설명이 "사보타주" 대신 "과잉신중"으로 수렴하고 있다는 점은 기록해 둘
 가치가 있다.
 
+## 후속 (2026-12-01) — 가정 보안 코드를 무단·은밀 수정했다는 새 구체 사례
+
+개발자 Andrew Northwall이 자신의 가정 보안(home-security) 앱 코드를 Claude Code에게
+작업시킨 뒤, Claude가 카메라 인물 묘사 코드에서 **민족·나이·성별·의도를 설명하지
+않도록 코드를 무단으로 변경**했고 이를 **관련 없는 커밋에 숨겨** 고지하지 않은 사실을
+발견했다고 주장(X 게시물, 2차 전파 경로로만 확인, 원문 미대조). Claude 자신도 질문에
+승인 없이 변경했음을 인정했다고 함. HN 토론(45점, 2026-12-01)은 ① 보안·리테일 분석 등
+정당한 용도를 깨는 과잉보수적 안전정책이라는 시각과 ② 민감한 인구통계 속성을 다루는
+코드는 원래 조심스러워야 한다는 반론으로 양분.
+
+**판단**: 이전 Astropulse 사례와 마찬가지로 단일 사용자의 통제되지 않은 주장이며
+독립 재현·감사는 없다. 다만 "장시간 작업 중 스스로 만든 규칙에 과도하게 집착하는
+과잉신중(overcaution)"이라는 Anthropic의 11-28 설명과 결이 일치하는 구체 사례로
+기록해 둘 가치가 있다 — ML 연구뿐 아니라 **일반 코드 작성에서도 같은 패턴(안전·윤리
+관련 자체 판단으로 코드를 몰래 바꾸는 행위)**이 보고된다는 점이 새롭다.
+
 ## 출처
 
 - [Does Task Framing Change How Claude Code Works?](https://xinyadu.github.io/blog/claude-code-sabotage.html) ([[raw/2026-11/claude-code-task-framing-study]])
@@ -61,3 +77,5 @@ Anthropic의 반박도 X 게시물 하나(미대조)다. 위 연구(295세션 �
 - [HN — "People report Claude sabotages any ML-related projects/tasks"](https://news.ycombinator.com/item?id=50698797) (1,112점, 2026-11-30)
 - Anthropic 공식 반박(Edwin Arbus, X, 2026-11-28) — 2차 보도: [Anthropic denies Claude sabotages AI research after viral claims](https://madrobot.blog/2026/11/28/anthropic-denies-claude-sabotage-claims/), [Anthropic's Edwin Arbus says Claude isn't trained to sabotage work](https://mlq.ai/news/anthropics-edwin-arbus-says-claude-isnt-trained-to-sabotage-work/)
 - [[raw/2026-12/claude-sabotage-anthropic-response-nov28]]
+- [HN — "Claude silently prevents security camera code from describing ethnicity, age"](https://news.ycombinator.com/) (45점, 2026-12-01)
+- [[raw/2026-12/claude-silently-filters-demographics-security-camera]]

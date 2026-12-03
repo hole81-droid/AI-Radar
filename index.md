@@ -12,7 +12,7 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
-- [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] — 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자 공격법 발견, 논문 4편(541쪽)·Lean 4 증명. 독립기구 CIRG "수학적으로 유효하나 현행 표준엔 못 미침"(HN 793점), The Block "완전한 nothingburger" (medium)
+- [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] — 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자 공격법 발견, 논문 4편(541쪽)·Lean 4 증명. 독립기구 CIRG "수학적으로 유효하나 현행 표준엔 못 미침"(HN 793점), The Block "완전한 nothingburger". 12-02~03 후속: NSA가 국가안보 시스템에 포스트 퀀텀 "즉시 전환" 권고, Cloudflare·Amazon·Apple·Google·MS·OpenAI·Oracle 7개사 공동성명 (high)
 - [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-01 후속: "We Must Pace the Frontier, Part 2" — 차세대 모델 사전학습 6주 지연(11월→1월) + 업계 페이싱 법제화 5원칙(RSI 60~90일 대기 등) 제안
 - [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
 - [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] — Anthropic 수학자 Alpöge, Claude와 리만 가설 증명 주장(Lean 코드만 공개, 검증 중) (high)
@@ -199,6 +199,7 @@
 - [[2026-06-18-google-antigravity-cli-transition]] — Gemini CLI→Antigravity 전환 반발 (medium)
 
 ### 기타 업계
+- [[2026-12-03-superlogical-rex-agent-terminal-launch]] — Mitchell Hashimoto 신설 법인 Superlogical, 터미널 앱 Rex("에이전트가 구동할 수 있는 터미널") 웨이트리스트 없이 전면 공개. 베타 14만 초대, HN 두 스레드 합산 1,000점+ (medium)
 - [[2026-11-30-mollick-organizational-ai-gap]] — Mollick "조직의 AI 격차": 개인 생산성은 오르나 조직 우위는 멀티플레이어 조정에서 (medium)
 - [[2026-11-30-latent-space-canva-craft-brush-mcp]] — Canva 자체 이미지 모델 Craft·Brush, 영상은 MCP로 외부 연결 (low)
 - [[2026-11-20-thinking-machines-inkling-2-mini-looped-transformers]] — 오픈 가중치 루프 트랜스포머 등장: Inkling 2 Mini(11-20)·GLM-5.4(11-23) (medium)
@@ -248,6 +249,7 @@
 - [[2026-06-25-kyndryl-people-readiness-report]] — (09-10 소급) Kyndryl 2026 People Readiness Report, 리더 1,100명 서베이. AI 배포 57%인데 목표 동시 달성 11%·워크포스 준비도 23%(전년比 6%p↓) (high)
 
 ### AI 경영·비즈니스 실증 / AI 교육 트렌드 (신규 소스 09-01 소급 백필 07-15~09-01, 09-02 rule B 재점검으로 top-up)
+- [[2026-12-03-mckinsey-agentic-commerce-cmo-readiness]] — McKinsey, 소비자 56% 최근3개월 AI챗/검색으로 쇼핑·27% 리테일러 AI어시스턴트 사용, 에이전틱 커머스 2030년 $3~5조 전망(모델링) — [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]과 같은 시리즈 (medium)
 - [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]] — McKinsey, 89%가 AI 정기사용하지만 EBIT 5%+ 효과는 6%뿐. 초기 워크플로 재설계 조직은 가치 보고 확률 5.3배(32% vs 6%) — [[2026-11-30-mollick-organizational-ai-gap]]과 같은 주제의 정량 근거 (high)
 - [[2026-10-21-hbr-ai-deployment-failure-survey]] — HBR, 경제학자 3인 — 기업 69%가 AI 적극 사용하지만 그중 90%는 생산성·고용 측정효과 없음(2026년초 설문), McKinsey 88%→39%만 EBIT 영향, AI 파일럿 5%만 수익효과 — "함수 단위 최적화 vs 워크플로 재설계" 배포실패 진단 (medium)
 - [[2026-08-25-mckinsey-state-of-ai-2026-road-to-roi]] — McKinsey 연례 서베이(응답자 1,719명), EBIT 기여 응답 37%·"AI 고성과 기업" 6%뿐·감원 예상 39%(전년 32%)·대기업 에이전트 스케일링 40%(전년 27%) (high)
@@ -279,6 +281,7 @@
 ## 개념 (wiki/concepts/)
 
 ### 에이전트 하네스·신뢰성 연구 (2026-12 Papers with Code/HF 수집)
+- [[preregistered-multiagent-handoff-constraint-loss]] — "통과했지만 틀림": 오케스트레이터가 작업을 서브에이전트로 쪼개면 AND/OR 결합 제약이 사라짐. 8,000+ 워크플로·9모델·7계층 사전등록 실험 — 생존 결론은 "단일 에이전트 전체요청 읽기"뿐, 나머지 효과는 복제 실패·역전 (medium)
 - [[freehand-minimal-agent-harness-benchmark]] — Microsoft "Freehand": 셸+메모리+예산만 주는 미니멀 하네스가 Codex·Claude Code·Gemini CLI 자사 하네스를 11개 세팅 전부에서 능가(+5.1점, 비용 49%↓). [[harnesstax-coding-agent-harness-cost-benchmark]]와 대비해 읽을 것 (high)
 - [[enterprisesim-ai-agent-reliability-benchmark]] — "EnterpriseSim": PostgreSQL 기반 83개 과제 기업 에이전트 신뢰성 벤치마크, 7개 모델 전부 동시 보안패치 레이스 미통과, 혼란 요소 추가 시 95%→65% (high)
 - [[mighty-models-terrible-teammates-multiagent]] — 멀티에이전트 "저정보 제공" 실험, GPT-6.2 Astra 인계 성공률 100%→45.6%(p=0.0005) — 작업 점수만으론 안 보이는 협업 실패 (medium)
@@ -380,7 +383,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 183건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 185건) — 케이스 질의는 여기부터
+- 2026-12-04 신규: [[weli-anthropic-suspension-multiprovider-fallback]] · [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]]
 - 2026-12-02 신규: [[microsoft-tokeneconomizer-coding-agent-cost-control]] · [[nvidia-nooa-model-self-context-management]] (둘 다 Papers with Code trending 경로, GitHub/오픈소스 구현 있음)
 - 2026-12-01 신규: [[hardman-ld-four-ai-builds-effect-sizes]]
 - 2026-11-30 신규: [[clay-sculptor-gtm-coding-agent]] · [[wolk-claude-dwarf-planet-candidate-search]] · [[jangpm-motion-graphic-agent-claude-code-codex]]

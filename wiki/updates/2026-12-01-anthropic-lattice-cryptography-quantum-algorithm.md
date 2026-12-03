@@ -2,7 +2,7 @@
 type: update
 date: 2026-12-01
 tools: [claude]
-importance: medium
+importance: high
 uses: [ax]
 source: https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc
 ---
@@ -42,6 +42,30 @@ GitHub 공개 — 주요 정리 132개·중간 정리 190개)으로 구성되며
 - 포스트 퀀텀 전환을 이미 진행 중인 조직에는 "하이브리드 암호 방식 채택"이라는 CIRG
   권고가 실무 체크포인트로 바로 쓸 수 있다.
 
+## 후속 (2026-12-02~03) — NSA가 "즉시 전환" 경보로 격상, 7개 대기업 공동성명
+
+이 발견 직후 **NSA가 2026-12-02 미국 국가안보 시스템 소유자·공급업체에 포스트 퀀텀
+암호화로 "즉시(immediately)" 전환하라고 권고**했다 — Anthropic의 비공개 사전 공유가
+계기였다. NSA·CISA·백악관은 별도 성명에서 "즉각적이고 광범위한 위협"은 아니라고
+평가하되 "빠른 진화"에 대비하라고 촉구했다.
+
+- **Cloudflare·Amazon·Anthropic·Apple·Google·Microsoft·OpenAI·Oracle**이 NIST
+  포스트 퀀텀 표준의 "빠른 채택"을 공동 지지하는 성명 발표.
+- 금지 대상: AES-256 미만, SHA-384/512 미만 알고리즘. 권장 대안: ML-KEM·ML-DSA.
+  Cloudflare 자체 보고 "트래픽의 73%가 이미 포스트 퀀텀 암호화 사용 중".
+- Cloudflare CEO **Matthew Prince**는 X에서 "양자컴퓨터와는 무관하다"고 선을 그었다
+  (Simon Willison이 같은 날 블로그에 인용).
+- 보안연구자 Filippo Valsorda는 경고가 널리 쓰이는 256비트 타원곡선에 대한 것일
+  가능성을 제기(구체적 확인은 안 됨).
+- 커뮤니티 반응: "Mozilla is accelerating its post-quantum transition after NSA
+  advisory"(HN 49점), "Post-quantum key exchange in Tailscale v1.106"(HN 203점).
+
+**판단**: CIRG의 "현행 표준엔 못 미침" 평가와 NSA의 "즉시 전환" 권고가 동시에 존재하는
+것은 모순이 아니다 — CIRG는 "지금 당장의 위협"이 아니라고 봤고, NSA는 "미래의 더 큰
+양자컴퓨터·더 오래 보관되는 데이터"를 전제로 선제 대응을 권고한 것이다. 다만 이번
+사례는 AI가 찾은 이론적 취약점 하나가 **산업 전반의 암호 전환 일정을 실제로 앞당긴**
+구체적 선례로 기록할 가치가 있다.
+
 ## 관련 페이지
 
 - [[2026-07-28-claude-mythos-post-quantum-crypto-break]] — 같은 계열의 선행 연구(HAWK·AES)
@@ -53,4 +77,7 @@ GitHub 공개 — 주요 정리 132개·중간 정리 190개)으로 구성되며
 - [TechXplore](https://techxplore.com/news/2026-12-anthropic-theoretical-encryption-internet.html)
 - [The Block — "A complete nothingburger"](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
 - [CIRG 독립 검토 성명](https://cirg.org/statements/1/) (HN 793점)
+- [Latent Space [AINews] — NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/) (12-02~03 후속)
+- [Simon Willison — Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)
 - raw/2026-12/anthropic-lattice-cryptography-quantum-algorithm.md
+- [[raw/2026-12/latent-space-nsa-post-quantum-alert]]

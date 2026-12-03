@@ -134,9 +134,11 @@ uses: [course, ax]
 - [[anthropic-claude-attack-surface-reduction]] — Claude(Frontier Red Team)로 재사용형 Skill(3-패스, 매 패스 빈 컨텍스트)을 활용해 오픈소스 코드베이스 공격표면 자동 분석·축소를 수행 → 25개 프로젝트·500만+줄 분석, 493건 이슈 발견(OpenSSH 사전인증 코드 16% 제거) (실측, Anthropic 공식)
 - [[opus-qwen-fusion-cost-time-tradeoff]] — Atomic Agent Fusion 모드로 Claude Opus 5.5(플래닝·리뷰)+로컬 Qwen 3.8 27B(코드작성, subagents+cli-pipeline) 분업을 활용해 동일 게임을 두 번 빌드해 비용·시간 비교 → 클라우드비용 75%↓($2.52→$0.62), 빌드시간 2.6배↑(16분→42분) (실측, 1회 실행)
 - [[salitronic-claude-code-altium-pcb-design]] — Claude Code로 자체 MCP 서버(eda-agent, mcp)를 활용해 Altium Designer에서 4층 PCB 전체 설계(스키매틱·배치·배선·DRC·제조파일)를 수행 → 사양 문서 1개로 61개 LED·USB 차동쌍 보드를 1회 실행 완성 (일화, 저자 1인 시연)
+- [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]] — Claude Code로 subagents+cli-pipeline+cron-routines 10~11개 에이전트 플릿을 활용해 인디 게임 개발 전 과정(기능·리뷰·테스트·버그추적)을 수행 → 하룻밤 처리 기능 2~3개→7~8개, 일일 PR 7~8개 병합 (anecdotal, 개인 프로젝트)
 
 ## 고객 지원 (customer-support)
 
+- [[weli-anthropic-suspension-multiprovider-fallback]] — Claude(Opus 5.5)로 cli-pipeline 방식 이커머스 고객지원 에이전트를 활용해 주문·반품·환불 문의 자동응대를 수행 → 성수기 중 계정 정지에도 멀티 프로바이더 폴백으로 머천트는 장애 미체감 (claimed)
 - [[hotkv-semantic-cache-claude-cost-reduction]] — Claude Code(mcp+cli-pipeline)로 구축한 시맨틱 캐시(HotKV)를 활용해 반복되는 고객 지원 질문의 Claude 호출을 캐싱 → 호출·토큰·비용 약 70% 감소(3,000건 벤치마크, Claude 4개 모델 공통), 응답속도 1.4~2.9초→약 127ms (실측, 품질 트레이드오프도 함께 계측)
 
 ## 보안·운영 (ops)
