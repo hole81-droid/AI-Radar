@@ -8,6 +8,16 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-04** — OpenAI, 모금 목표 $90B→$20B로 축소하고도 벅차함 + 분기 영업손실 $13.5B
+  (Anthropic 역대 누적 손실 초과) → [[2026-12-04-openai-funding-crisis-revenue-miss]]
+- **12-04** — Claude "Personal Finance"(개인금융) 출시 — 미국 Pro/Max/Ultra 대상, 읽기전용
+  계좌 연결·지출 분석 → [[2026-12-04-claude-personal-finance-launch]]
+- **12-04** — IEEE Spectrum, "Claude는 여전히 옛 탈옥 공격에 취약" — Anthropic IPO 2주 뒤
+  보안 비판(HN 211점) → [[2026-12-04-claude-jailbreak-critique-ieee-spectrum]]
+- **12-04** — Anthropic CSO Jared Kaplan, 손실값 단독 대신 다중 지표(ECI 등) 능력측정
+  방법론 제안 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-04 후속
+- **12-03** — Cognition(Devin) $78B·Baseten $30B로 밸류 급등, 코딩 에이전트 붐이 추론
+  인프라 수요 견인 → [[2026-12-03-cognition-baseten-coding-agent-valuations]]
 - **12-03** — Mitchell Hashimoto 신설 법인 Superlogical, "에이전트가 구동할 수 있는 터미널"
   Rex 전면 공개(웨이트리스트 제거, 베타 14만 초대) — HN 두 스레드 합산 1,000점+ →
   [[2026-12-03-superlogical-rex-agent-terminal-launch]]

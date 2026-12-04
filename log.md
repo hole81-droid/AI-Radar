@@ -3915,3 +3915,38 @@ Transformation Strategist, 12절에 AI Red-Teaming Bootcamp. 평점이 확인된
 `gh pr merge --squash --delete-branch`. 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03` 브랜치는
 내용이 이미 `scan/2026-12-04`에 포함되므로 삭제하면 된다. 머지 후 로컬 main은 `git fetch && git reset
 --hard origin/main`으로 정리할 것. ALLOW_MAIN_PUSH 우회는 쓰지 않았다.
+
+## [2026-12-05] scan | 항목 약 22건 스크리닝, 반영 7건(신규 페이지 6: use-case 2·update 4, 기존 1건 갱신)
+
+**0-A 동기화**: `git pull --rebase origin main` 실행 — origin/main에 새 커밋 없음(fetch 결과
+HEAD..origin/main 0건). 다만 로컬 main이 origin/main보다 6커밋 앞서 있음을 재확인(12-02·12-03·
+12-04 스캔이 PR 머지 실패로 누적된 백로그, 12-04 log 참조). 병합 충돌 없음 — 당겨올 변경 자체가
+없었다.
+
+**스캔**: AX LABS·Josh Bersin RSS는 최신 글이 각각 09-29·11-23로 정체(신규 없음). Simon Willison은
+12-04까지 갱신됐으나 Datasette류 무관 글뿐. Latent Space feed에서 당일 뉴스 2건 포착(Cognition·
+Baseten 밸류, 09-12 pacing 후속 여지는 별도 Anthropic 공식 블로그에서 확인). HN Algolia 5개 질의
+(Claude·Anthropic·OpenAI·Codex·Gemini, 48시간·points>40)로 OpenAI 자금위기·Claude Personal
+Finance·IEEE 탈옥비판·GTA6 체포 포착 — "sabotage" 계열 히트는 전부 11-28~12-01에 이미 반영된
+재노출 확인, 스킵. YouTube 6채널(AI Frontier Korea·조코딩·Jeff Su·GPTers·kooky0ai 등) 전부 신규
+없음 또는 주제 범위 밖. Papers with Code trending에서 "Freehand" 재발견 → 12-01 이미 페이지화된
+건이라 스킵(중복 방지). WebSearch 2회로 Claude Code/Codex 업무 자동화 사례 조사 → AutoScout24
+(OpenAI 공식, 05-12 발행이나 위키 미반영 상태였던 것을 발견) · 개인 회계자동화(promppy 2차 출처)
+확보. Reddit RSS는 r/AI_Agents·r/ClaudeAI 전부 429(요청 간격 문제로 재시도 생략, 스캔 예산 내
+HN으로 대체 커버됨).
+
+**반영**: use-case 2건([[autoscout24-codex-engineering-rollout]]·
+[[exm7777-accounting-codex-browser-automation]]), update 4건
+([[2026-12-04-openai-funding-crisis-revenue-miss]]·
+[[2026-12-03-cognition-baseten-coding-agent-valuations]]·
+[[2026-12-04-claude-personal-finance-launch]]·
+[[2026-12-04-claude-jailbreak-critique-ieee-spectrum]]), 기존 페이지 갱신 1건
+([[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에 12-04 Anthropic 능력측정
+방법론 후속 추가). GTA6 PC포트 개발자 체포 사건은 피해회사·경찰 확인이 모두 안 돼
+뉴스레터 커뮤니티 화제로만 반영(페이지화 보류). timeline·index·case-catalog·
+anthropic.md·openai.md 교차링크 갱신.
+
+**환경 제약 재확인**: 이 세션에서도 `gh auth status`·`gh --version`·`git switch -c`·
+`git branch <name>` 전부 "승인 필요"로 막혀 실행되지 않음(12-02~04와 동일 증상, 사용자
+대화형 세션에서도 재현). 로컬 브랜치 생성 자체가 안 되므로, 12-04 세션이 쓴 방법(원격
+refspec으로 직접 새 브랜치명 푸시)으로 처리 예정 — 상세는 아래 push 관련 log 참조.

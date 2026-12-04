@@ -187,6 +187,21 @@ Amodei가 2026-12-01 개인 도메인에 후속 에세이를 게시, 두 가지�
 선언 이후 "안전 경고 → 반발 → 임베디드 평가자 제도화"로 이어지던 흐름이, 이번엔
 **구체적 법제 언어와 수치화된 자발적 이행**으로 한 단계 더 나간 것이 특징이다.
 
+## 후속 (2026-12-04 추가) — "손실값만으론 안 된다" 능력 측정 방법론 제안
+
+Anthropic 최고과학책임자 Jared Kaplan이 "Measuring model capabilities for pacing the
+frontier"를 공개했다. OpenAI Jakub Pachocki가 제안한 **사전학습 손실값(pretraining
+loss) 단독 기준**의 한계 3가지를 지적한다 — ① RL(강화학습) 단계의 성능 향상을
+반영하지 못함 ② 모델을 약화하지 않고도 손실값을 조작적으로 "나쁘게" 보이게 할 수
+있음 ③ 손실값만 제한하면 오히려 더 위험한 RL 방향으로 개발이 몰릴 수 있음.
+
+실측 사례로 GPT-4o·o1·o3가 거의 동일한 손실값(0.902~0.904)을 가졌지만 Epoch
+Capabilities Index(ECI) 점수는 127→142.5→149로 크게 달랐고, Claude 3.5/3.6/3.7
+Sonnet도 손실값은 같은데 AECI가 130→133→140으로 달랐다고 제시했다. 대안으로 ECI
+전체능력지수, 감시 회피 능력 내부평가, AI 자체 가속화 정도 추적을 제안한다. 09-12
+선언 이후 "안전 서한 → 법제화 제안(12-01 Part 2)"으로 이어지던 흐름에서, 이번엔
+**측정 방법론 자체의 경쟁/보완**이라는 새 층위가 열린 것이 특징이다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -210,3 +225,4 @@ Amodei가 2026-12-01 개인 도메인에 후속 에세이를 게시, 두 가지�
 - 10-01 후속: [Fortune — AI godfather Yann LeCun says Anthropic CEO Dario Amodei is deluded](https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/) (HN 372점) · [Fortune — AI godfather Yann LeCun: Anthropic CEO deluded, doesn't understand cybersecurity](https://fortune.com/2026/10/01/yann-lecun-anthropic-ceo-dario-amodei-deluded-crazy-cybersecurity/) (HN 24점)
 - 10-15 후속: [TechCrunch — Anthropic is letting METR researchers look under the hood with employee-level access](https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access)
 - 12-01 후속: [darioamodei.com — We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [TechXplore](https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html)
+- 12-04 후속: [Anthropic — Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)

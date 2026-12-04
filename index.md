@@ -12,6 +12,9 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-12-04-claude-personal-finance-launch]] — Claude "Personal Finance" 출시, 미국 Pro/Max/Ultra 대상 읽기전용 계좌 연결·지출 분석(Plaid 연동) (medium)
+- [[2026-12-04-claude-jailbreak-critique-ieee-spectrum]] — IEEE Spectrum, "Claude는 여전히 옛 탈옥 공격에 취약"(Kuszmar 연구자, Inception·Time Bandit 공격, HN 211점). Anthropic IPO 2주 뒤 보안 비판 (medium)
+- [[2026-12-03-cognition-baseten-coding-agent-valuations]] — Cognition(Devin) $78B·Baseten $30B로 밸류 급등, 코딩 에이전트 붐이 추론 인프라 수요 견인(Latent Space) (medium)
 - [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] — 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자 공격법 발견, 논문 4편(541쪽)·Lean 4 증명. 독립기구 CIRG "수학적으로 유효하나 현행 표준엔 못 미침"(HN 793점), The Block "완전한 nothingburger". 12-02~03 후속: NSA가 국가안보 시스템에 포스트 퀀텀 "즉시 전환" 권고, Cloudflare·Amazon·Apple·Google·MS·OpenAI·Oracle 7개사 공동성명 (high)
 - [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-01 후속: "We Must Pace the Frontier, Part 2" — 차세대 모델 사전학습 6주 지연(11월→1월) + 업계 페이싱 법제화 5원칙(RSI 60~90일 대기 등) 제안
 - [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
@@ -108,6 +111,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-04-openai-funding-crisis-revenue-miss]] — 모금 목표 $90B→$20B 축소도 벅참, 분기 영업손실 $13.5B(Anthropic 역대 누적손실 초과), "AI 버블 공기 빠졌다"는 투자자 반응 (high)
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — "People Must Remain in Control of the Future"(Altman·Brockman), 초지능 능력 상한·안전 임계값 공개 제안, perplexity 기반 공통 지표·monitorability 기준 (high)
 - [[2026-11-17-openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra·Sol 출시, 지능당 비용 우위·사용 평가 엇갈림 (high)
 - [[2026-11-26-openai-gpt-6-2-token-reduction-usage-limits]] — GPT-6.2 Astra·Sol 과제당 토큰 감소 분석·사용 한도 축소 보고(개인 데이터셋·X 2차) (medium)
@@ -383,7 +387,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 185건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 187건) — 케이스 질의는 여기부터
+- 2026-12-05 신규: [[autoscout24-codex-engineering-rollout]] · [[exm7777-accounting-codex-browser-automation]]
 - 2026-12-04 신규: [[weli-anthropic-suspension-multiprovider-fallback]] · [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]]
 - 2026-12-02 신규: [[microsoft-tokeneconomizer-coding-agent-cost-control]] · [[nvidia-nooa-model-self-context-management]] (둘 다 Papers with Code trending 경로, GitHub/오픈소스 구현 있음)
 - 2026-12-01 신규: [[hardman-ld-four-ai-builds-effect-sizes]]

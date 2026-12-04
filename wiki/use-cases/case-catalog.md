@@ -135,6 +135,7 @@ uses: [course, ax]
 - [[opus-qwen-fusion-cost-time-tradeoff]] — Atomic Agent Fusion 모드로 Claude Opus 5.5(플래닝·리뷰)+로컬 Qwen 3.8 27B(코드작성, subagents+cli-pipeline) 분업을 활용해 동일 게임을 두 번 빌드해 비용·시간 비교 → 클라우드비용 75%↓($2.52→$0.62), 빌드시간 2.6배↑(16분→42분) (실측, 1회 실행)
 - [[salitronic-claude-code-altium-pcb-design]] — Claude Code로 자체 MCP 서버(eda-agent, mcp)를 활용해 Altium Designer에서 4층 PCB 전체 설계(스키매틱·배치·배선·DRC·제조파일)를 수행 → 사양 문서 1개로 61개 LED·USB 차동쌍 보드를 1회 실행 완성 (일화, 저자 1인 시연)
 - [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]] — Claude Code로 subagents+cli-pipeline+cron-routines 10~11개 에이전트 플릿을 활용해 인디 게임 개발 전 과정(기능·리뷰·테스트·버그추적)을 수행 → 하룻밤 처리 기능 2~3개→7~8개, 일일 PR 7~8개 병합 (anecdotal, 개인 프로젝트)
+- [[autoscout24-codex-engineering-rollout]] — OpenAI Codex로 cli-pipeline(PR 자동 리뷰·리팩토링·문서화·장애분석)을 활용해 엔지니어링·데이터 조직 업무를 수행 → 선정 프로젝트 개발 사이클 2~3주→2~3일(약 10배) (measured, 2,000명 전사 배포 공식 사례)
 
 ## 고객 지원 (customer-support)
 
@@ -189,6 +190,7 @@ uses: [course, ax]
 - [[theaxlabs-claude-financial-advisors-korea-securities]] — Claude(자산관리 어드바이저 전용 커넥터 11종·스킬 8종, skills+mcp)로 국내 증권사 어드바이저 비대면 업무 자동화 90일 도입 플랜을 제시 → 3단계 리스크 사다리 프레임워크(실측 성과는 미확인) (주장)
 - [[liamottley-kylon-accounting-firm-automation]] — Kylon(노코드 AI 에이전트 플랫폼, vibe-coding)으로 영국 회계법인의 working paper(전표) 수작성을 4일 만에 자동화 → 회계사 25명 주당 20시간+ 절감 목표(사람 최종 서명 유지, 자체 홍보 영상·미검증) (주장)
 - [[capital-one-ai-audit-fraud-customer-service]] — Capital One이 자체 데이터 인프라(Databolt 토큰화+지식그래프, mcp)를 활용해 사기 탐지·고객상담 요약·감사 리스크 컴플라이언스를 수행 → 통화요약 오류 85%↓, 감사 업무 5시간→3분(30명·수개월간 5,000시간 절감) (실측)
+- [[exm7777-accounting-codex-browser-automation]] — Codex+agent-desktop+browser-use로 cli-pipeline+browser-agent를 활용해 월말 영수증 다운로드·송장 대조를 수행 → 처리시간 3시간↑→1시간 이내 (claimed, 개인 1인·2차 출처)
 
 ## 개인 생산성 (personal-productivity)
 
@@ -604,5 +606,16 @@ MCP 서버로 Altium Designer PCB 설계 전과정 자동화, dev-automation·an
 *2026-11-16 추가(178→181건, 10-30~11-09 소급): [[cisco-unlimited-tokens-legacy-code-rewrite]](주장·성과 미공개)·[[legora-legal-agents-evals-without-customer-data]]·[[stanford-cs146s-monaco-ai-native-engineering]] 3건 신규. Claude Code VS Code 확장 백도어·Goldman 접근 제한·OpenAI 948 LPE 파이프라인·Weight Space Programming·Inkling 2 Small 등은 보안사고·제품·연구 발표라 update 페이지로 반영.*
 
 *2026-12-01 추가(11-18~11-23 소급): [[anthropic-claude-black-hole-physics-22-agents]]·[[linear-agents-create-half-of-issues]]·[[openai-amd-chip-design-rtl-rewrite]]·[[architect-labs-frostbite-ai-designed-cpu]] 4건 신규.*
+
+*2026-12-05 추가: [[autoscout24-codex-engineering-rollout]](dev-automation, OpenAI 공식 고객
+사례 — 발행은 05-12이나 위키 미반영 상태였던 것을 이번 스캔에서 발견해 반영, 개발 사이클
+10배 단축 실측)·[[exm7777-accounting-codex-browser-automation]](finance, Codex+agent-desktop
++browser-use 조합으로 월말 회계 3배속, 2차 출처라 claimed) 2건 신규. Cognition $78B·Baseten
+$30B 밸류에이션 급등과 OpenAI 모금목표 축소($90B→$20B)+분기손실 $13.5B는 특정 업무
+자동화 사례가 아니라 투자·재무 뉴스라 각각 update 페이지로 반영. Claude Personal Finance
+출시·IEEE Spectrum의 Claude 탈옥 취약점 비판도 제품 출시·보안 비판 기사라 use-case가
+아닌 update 페이지로 반영. GTA6 비공식 PC 포트 개발자가 "Claude Opus 5.5 취약점을
+악용"했다는 혐의로 체포된 사건은 피해 회사·경찰 확인이 모두 안 돼 뉴스레터 커뮤니티
+화제로만 반영(위키 페이지화 보류).*
 
 *2026-12-02 추가: [[microsoft-tokeneconomizer-coding-agent-cost-control]](Papers with Code trending, Claude Code 포함 3개 에이전트 실측)·[[nvidia-nooa-model-self-context-management]](NVIDIA 연구, NOOA 하네스) 2건 신규 — 둘 다 논문 경로(Papers with Code trending)로 포착, GitHub/오픈소스 구현이 있어 재현 가능성 기준을 충족.*
