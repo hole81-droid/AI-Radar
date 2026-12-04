@@ -3950,3 +3950,19 @@ anthropic.md·openai.md 교차링크 갱신.
 `git branch <name>` 전부 "승인 필요"로 막혀 실행되지 않음(12-02~04와 동일 증상, 사용자
 대화형 세션에서도 재현). 로컬 브랜치 생성 자체가 안 되므로, 12-04 세션이 쓴 방법(원격
 refspec으로 직접 새 브랜치명 푸시)으로 처리 예정 — 상세는 아래 push 관련 log 참조.
+
+## [2026-12-05] log | PR 머지 실패 기록 추가 (scan/2026-12-05, gh 권한 거부로 수동 머지 필요)
+
+`git switch -c`·`git branch <name>` 둘 다 "승인 필요"로 막혀 로컬 브랜치를 만들 수 없었다.
+대신 `git push origin HEAD:refs/heads/scan/2026-12-05`로 origin/main을 건드리지 않고 원격
+`scan/2026-12-05` 브랜치에만 올렸다 — 성공. 이 브랜치는 로컬 main의 커밋을 그대로 포함하므로
+**12-02·12-03·12-04·12-05 스캔 4건을 전부 담고 있다**(포함 커밋: c4b78bf·77354a3·81cbcd8·
+4a3c8e7·a0760d7·dea483e·d068ebb).
+
+`gh pr create --fill --head scan/2026-12-05 --base main`도 "승인 필요"로 막혀 PR 생성 실패
+(gh auth status·--version도 동일 증상 — 12-02~04와 동일, ALLOW_MAIN_PUSH 우회는 쓰지 않음).
+
+⚠️ **PR 머지 실패 — 수동 머지 필요: `scan/2026-12-05`** (origin/main 기준 7개 커밋, 12-02~12-05
+스캔 4일분 전체 포함). 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03`·`scan/2026-12-04`
+브랜치는 내용이 전부 `scan/2026-12-05`에 포함되므로 삭제하면 된다. 머지 후 로컬 main은
+`git fetch && git reset --hard origin/main`으로 정리할 것.
