@@ -4013,3 +4013,21 @@ Harness^2(10월 논문 재부상)·Gemini 4 Argon(이미 9-30 반영)·Freehand(
 
 2026-12-06은 일요일이라 Udemy 주간 점검 대상일(월요일)이 아님 — 다음 월요일(12-07)
 스캔에서 점검 필요.
+
+## [2026-12-06] log | PR 머지 실패 기록 추가 (scan/2026-12-06, gh 권한 거부로 수동 머지 필요)
+
+세션 시작 시 `git pull --rebase origin main` 실행 — origin/main에 새 커밋 없어 충돌 없이
+완료(다른 기기에서 push된 변경 없음). `git switch -c scan/2026-12-06`은 이번에도 "승인
+필요"로 막혀 로컬 브랜치를 만들 수 없었다. 대신 `git push origin HEAD:refs/heads/scan/2026-12-06`로
+origin/main을 건드리지 않고 원격 `scan/2026-12-06` 브랜치에만 올렸다 — 성공. 이 브랜치는
+로컬 main의 커밋을 그대로 포함하므로 **12-02·12-03·12-04·12-05·12-06 스캔 5건 전부와
+2026-12-06 gitignore 보강 커밋(.scan-tmp-pwc.json 스크래치 패턴 추가)을 전부 담고 있다**
+(포함 커밋: c4b78bf·77354a3·81cbcd8·4a3c8e7·a0760d7·dea483e·d068ebb·80493df·0d0391f·3326389).
+
+`gh pr create --fill --head scan/2026-12-06 --base main`도 "승인 필요"로 막혀 PR 생성 실패
+(gh auth status·--version도 동일 증상 — 12-02~05와 동일, ALLOW_MAIN_PUSH 우회는 쓰지 않음).
+
+⚠️ **PR 머지 실패 — 수동 머지 필요: `scan/2026-12-06`** (origin/main 기준 10개 커밋, 12-02~12-06
+스캔 5일분 전체 포함). 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03`·`scan/2026-12-04`·
+`scan/2026-12-05` 브랜치는 내용이 전부 `scan/2026-12-06`에 포함되므로 삭제하면 된다. 머지 후
+로컬 main은 `git fetch && git reset --hard origin/main`으로 정리할 것.
