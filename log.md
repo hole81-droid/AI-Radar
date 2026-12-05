@@ -3966,3 +3966,50 @@ refspec으로 직접 새 브랜치명 푸시)으로 처리 예정 — 상세는 
 스캔 4일분 전체 포함). 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03`·`scan/2026-12-04`
 브랜치는 내용이 전부 `scan/2026-12-05`에 포함되므로 삭제하면 된다. 머지 후 로컬 main은
 `git fetch && git reset --hard origin/main`으로 정리할 것.
+
+## [2026-12-06] scan | 항목 약 16건 스크리닝, 반영 4건(신규 페이지 2: use-case 1·update 1, 기존 1건 갱신)
+
+**스캔 범위**: 공식 소스(Anthropic/OpenAI 뉴스룸)는 WebSearch로 스크리닝, 구루 1차 채널
+(Simon Willison·Latent Space·Addy Osmani·Lilian Weng), 국내 AX LABS 블로그(최신 09-29
+그대로 정체, 변화 없음), 기업 L&D(Josh Bersin·HBI·McKinsey Insights), 경영/교육 실증
+(HBR·Sloan·Wharton·EdSurge·Class Central·One Useful Thing·Exponential View), 논문
+(Papers with Code trending 30건·HF Daily Papers 30건), HN Algolia(구루 인물쿼리 2회+
+48시간 points>40 전체쿼리+키워드쿼리 3회), YouTube 9채널(AI Frontier Korea 등, UA 포함
+curl)을 전부 확인. Reddit은 r/ClaudeAI 요청이 429로 막혀 생략, HN으로 대체했다. 이 작업은
+git 작업(브랜치·커밋·PR) 없이 파일 반영만 수행하라는 호출자 지시에 따라 git pull·커밋·
+푸시를 전부 생략했다 — 사용자가 직접 git을 처리할 예정.
+
+**반영**:
+- [[ode-anthropic-claude-code-services-automation]] — Anthropic·Blackstone·H&F가 $1.5B를
+  투자한 AI서비스사 Ode, "엔지니어 2명 포드"가 Claude Code 위임으로 고객사 규정준수·
+  의료청구·문서처리를 자동화(Latent Space 인터뷰, claimed). [[case-catalog]]·
+  [[claude-code]] 허브·[[timeline]]·index.md 갱신.
+- [[2026-12-05-mistral-vibe-launch]] — Mistral이 Le Chat을 코딩 에이전트 "Vibe"로
+  리브랜딩해 Claude Code·Codex 시장에 정면 진입(HN 252점). [[mistral]] 플레이어 페이지·
+  [[timeline]]·index.md에 교차링크.
+- [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] 갱신 — 12-05 OpenAI·
+  Anthropic 공동성명(각자 별도 발견한 암호 취약점, 격자암호 연구와는 무관) 후속 절 추가,
+  PQC 전환 목표 2027 상반기로 앞당김(HN 670점+89점). [[timeline]]·index.md 동기화.
+- 뉴스레터에만 기록(페이지화 보류): DrawSolve "AI로 5개월 솔로 창업" 후기(HN 867점,
+  어떤 코딩 에이전트인지 특정 안 됨 — 도구 불명확으로 구조화 케이스 대신 커뮤니티
+  섹션에 기록) · LessWrong "Anthropic이 자신의 이상에 부합 못함"(139점) · Reddit
+  "Claude가 Dario Amodei 아내 정보 거부"(152점).
+
+**의도적 보류**: HBR "Research: How Companies Are Organizing Work Around Agents"(12-03)는
+저자 전원이 OpenAI 경제연구팀+학계로 외부 채널 판별 기준(저자/기관 WebSearch) 충족해
+원 working paper "The Shift to Agentic AI: Evidence from Codex"(openai.com 공식 블로그,
+2026-06-25 발행)를 확보했으나 **6개월 이상 지난 자료라 신선도 기준 미달로 페이지화하지
+않음** — HBR의 뒤늦은 재소개가 유일한 트리거였고 새로운 사실이 아니었음. HBI "No Stable
+Ground"는 웨비나 등록 페이지뿐이라 실질 내용 확인 실패, Wharton "Faculty Prediction
+Series: AI, Layoffs..." 글은 URL 404로 확인 실패 — 둘 다 보류. McKinsey RSS의 "Bridging
+the AI value gap"(12-04)·"AI is changing the way consumers shop"(12-03)은 기존
+[[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]·기존 agentic-commerce 페이지와
+동일 기사의 RSS 재노출로 판단해 중복 미반영. Papers with Code trending 30건 중
+Harness^2(10월 논문 재부상)·Gemini 4 Argon(이미 9-30 반영)·Freehand(이미 12-01
+반영)·Mollick "Organizational AI Gap"(이미 11-30 반영)는 전부 기존 페이지와 중복
+확인 후 스킵, AgentDoG2·AutoMaster·Persistent Recursive Worlds는 연구 성격이 강해
+재현 가능한 업무 자동화 기법으로 보기 어려워 제외. YouTube 9채널·노정석 채널 모두
+최근 1~3일 내 관련 신규 업로드 없음.
+
+2026-12-06은 일요일이라 Udemy 주간 점검 대상일(월요일)이 아님 — 다음 월요일(12-07)
+스캔에서 점검 필요.

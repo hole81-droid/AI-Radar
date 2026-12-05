@@ -66,6 +66,25 @@ GitHub 공개 — 주요 정리 132개·중간 정리 190개)으로 구성되며
 사례는 AI가 찾은 이론적 취약점 하나가 **산업 전반의 암호 전환 일정을 실제로 앞당긴**
 구체적 선례로 기록할 가치가 있다.
 
+## 후속 (2026-12-05) — OpenAI·Anthropic 공동성명, 별개의 암호학 취약점 추가 발견
+
+2026-12-05 OpenAI·Anthropic이 공동성명을 발표했다 — 양사가 **각자 별도로**(공동 프로젝트
+아님) 미공개 모델로 테스트하던 중 인터넷 암호화 일부에서 수학적 약점을 추가로 발견했다고
+밝혔다. 양사는 이번 발견이 **위에서 다룬 격자(lattice) 암호 연구와는 무관한 별개**라고
+명시했다 — 혼동하지 말 것.
+
+- 핵심 문구: "취약점은 근본 수학 자체에 있으며 원래부터 존재해왔다" — AI가 새 결함을
+  만든 게 아니라 기존 결함을 찾아낸 것이라는 설명.
+- 구체적 알고리즘·시스템명(RSA·타원곡선 등)은 공개하지 않았고 발견 시점도 "최근 몇
+  달"로만 언급. 가장 강력한 모델들에 대한 보안 통제를 강화한다고 밝힘.
+- 즉각적 공개 위협은 아니라고 선을 그었으나, **포스트 퀀텀 전환 완료 목표를 "몇 년
+  뒤"에서 2027년 상반기로 앞당긴다**고 발표 — 12-02 NSA "즉시 전환" 권고와 같은 흐름.
+  HN 반응 Anthropic 공지 670점·OpenAI 공지 89점.
+- 같은 날 HN에서 "Yes, P-256 is probably cooked"(130점)·"Google rushed to swap Chrome
+  P-256 key 11 days before NSA AI crypto warning"(49점) 등 타원곡선(P-256) 관련 추측이
+  동반됐으나, 공동성명 자체는 어떤 곡선·알고리즘인지 특정하지 않았다 — 추측과 공식
+  확인을 구분해서 읽을 것.
+
 ## 관련 페이지
 
 - [[2026-07-28-claude-mythos-post-quantum-crypto-break]] — 같은 계열의 선행 연구(HAWK·AES)
@@ -79,5 +98,9 @@ GitHub 공개 — 주요 정리 132개·중간 정리 190개)으로 구성되며
 - [CIRG 독립 검토 성명](https://cirg.org/statements/1/) (HN 793점)
 - [Latent Space [AINews] — NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/) (12-02~03 후속)
 - [Simon Willison — Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)
+- [Anthropic — Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (12-05 후속, HN 670점)
+- [OpenAI — 동일 공동성명](https://openai.com/index/joint-statement-recent-advances-cryptography/) (HN 89점)
+- [Simon Willison — Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - raw/2026-12/anthropic-lattice-cryptography-quantum-algorithm.md
 - [[raw/2026-12/latent-space-nsa-post-quantum-alert]]
+- raw/2026-12/openai-anthropic-joint-statement-cryptography.md

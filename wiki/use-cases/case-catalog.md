@@ -164,6 +164,8 @@ uses: [course, ax]
 - [[caterpillar-helios-ceo-led-data-platform]] — Caterpillar가 CEO 직속으로 엔터프라이즈 데이터 플랫폼 Helios를 구축해 예측정비 등 데이터 기반 서비스의 토대를 마련 → 서비스 매출 $14B(2016)→$24B(2024) (주장, MIT Sloan 사례 연구가 전달)
 - [[claude-code-sky-camera-meteor-detection]] — Claude Code로 MCP 서버+전용 Skills(서버측 가드레일 강제)를 활용해 4K 천체 카메라의 야간 유성 탐지→분류→재학습 운영 전 과정을 수행 → 오탐율(별→비행체 오인) 약 50%→7%↓, 유성 포착율 90% 유지, 완전 무인 운영(2024년부터) (주장, 개인 프로젝트 자체 집계)
 
+- [[ode-anthropic-claude-code-services-automation]] — Anthropic 투자 AI서비스사 Ode가 Claude Code(vibe-coding)로 2인 포드를 활용해 고객사 규정준수·청구·문서처리 업무를 수행 → 벤더 온보딩 수개월→30분, 병원 청구 정확도 개선으로 수십억달러 매출 증가 (주장)
+
 ## 마케팅 (marketing)
 
 - [[ploy-opus-to-gpt-5-6-migration]] — ★실측 벤치마크 케이스. 자체 에이전트 하네스(cli-pipeline)로 도구 스키마 재설계+워크스페이스 프롬프트 캐싱을 활용해 Opus 4.8→GPT-5.6 Sol 모델 마이그레이션을 수행 → 완료시간 2.2배 단축·비용 27%↓·출력토큰 48%↓ (실측)

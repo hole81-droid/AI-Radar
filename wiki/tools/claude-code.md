@@ -220,6 +220,10 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
 - 커뮤니티 패턴: Claude Code로 만든 Mac 메뉴바 회의녹음 앱(Overheard)이 자체 MCP
   서버로 Claude Code/Desktop에서 회의록을 검색하게 함 — 로컬 우선 설계로 프라이버시
   확보. → [[overheard-claude-code-meeting-recorder-mcp]]
+- **AI 서비스 비즈니스 모델 사례(2026-12-04)**: Anthropic·Blackstone·H&F가 $1.5B를
+  투자한 서비스 회사 Ode가 "엔지니어 2명 포드"로 전통 컨설팅 규모의 고객사 자동화
+  업무(규정준수·청구·문서처리)를 수행 — "Claude Code가 없었다면 이 모델 자체가
+  불가능했다"(공동창업자 발언). → [[ode-anthropic-claude-code-services-automation]]
 
 ## 출처
 

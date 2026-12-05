@@ -8,6 +8,13 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-05** — OpenAI·Anthropic 공동성명, 인터넷 암호화 일부에서 각자 별도 발견한
+  수학적 약점 공개(격자암호 연구와는 무관) — PQC 전환 목표를 2027년 상반기로 앞당김
+  (HN 670점+89점) → [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] 12-05 후속
+- **12-05** — Mistral, Le Chat을 코딩 에이전트 "Vibe"로 리브랜딩 — Claude Code·Codex와
+  정면 경쟁 진입(HN 252점) → [[2026-12-05-mistral-vibe-launch]]
+- **12-04** — Anthropic 투자 AI서비스사 Ode($1.5B, Blackstone·H&F 공동) — "엔지니어 2명
+  포드"로 전통 컨설팅급 고객사 자동화 수행 → [[ode-anthropic-claude-code-services-automation]]
 - **12-04** — OpenAI, 모금 목표 $90B→$20B로 축소하고도 벅차함 + 분기 영업손실 $13.5B
   (Anthropic 역대 누적 손실 초과) → [[2026-12-04-openai-funding-crisis-revenue-miss]]
 - **12-04** — Claude "Personal Finance"(개인금융) 출시 — 미국 Pro/Max/Ultra 대상, 읽기전용
