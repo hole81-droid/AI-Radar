@@ -4031,3 +4031,25 @@ origin/main을 건드리지 않고 원격 `scan/2026-12-06` 브랜치에만 올�
 스캔 5일분 전체 포함). 머지 후 원격의 `scan/2026-12-02`·`scan/2026-12-03`·`scan/2026-12-04`·
 `scan/2026-12-05` 브랜치는 내용이 전부 `scan/2026-12-06`에 포함되므로 삭제하면 된다. 머지 후
 로컬 main은 `git fetch && git reset --hard origin/main`으로 정리할 것.
+
+## [2026-12-07] scan | 항목 약 24건 스크리닝, 반영 5건(신규 페이지 3: use-case 1·update 1·concept 1, 기존 2건 갱신)
+
+구루 1차 채널(Simon Willison·Latent Space·Addy Osmani)·국내 AX 블로그(AX LABS, 09-29
+이후 신규 없음 확인)·HN 인물쿼리(Karpathy·Andrew Ng, 신규 히트 없음)·Karpathy GitHub·
+Papers with Code trending/HF daily papers·L&D 3종(Josh Bersin·Harvard Business
+Impact·McKinsey Insights)·경영 실증 6종(HBR·Sloan·Wharton·McKinsey·One Useful
+Thing·Exponential View·AI as Normal Technology)·교육 트렌드 2종(EdSurge·Class
+Central)·YouTube 9채널·HN front_page·키워드 쿼리(claude code·codex·anthropic) 스크리닝.
+신규 반영: [[benai-claude-video-editing-remotion-higgsfield]](Claude Skill+Remotion/
+Whisper/HyperFrames/Higgsfield 체인 영상편집 6단계 자동화)·
+[[2026-12-05-google-gemini-api-mid-conversation-instructions]](Gemini API 대화중
+시스템명령어 갱신, Claude도 동등기능 보유 교차확인)·
+[[ai-systems-engineering-constraint-theory]](swyx/Latent Space, 제약이론 기반 AI
+도입 진단 프레임). 기존 페이지 갱신: [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]]에
+12-06 커뮤니티 추측 지속(ecdlp.live, AI Frontier Korea — 새 사실 없음) 후속 추가,
+[[2026-12-05-mistral-vibe-launch]]에 HN 개발자 평가(복잡한 코딩은 Opus 우위, 하네스
+품질 불만) 후속 추가. Papers with Code trending 1위 "Freehand"는 이미 반영된 페이지라
+중복 제외. McKinsey "Bridging the AI value gap"은 WebFetch 60초 타임아웃 재현(기존
+기록과 동일 패턴)으로 확인 실패, 보류. Reddit 6개 서브는 429(레이트리밋)로 확인 실패 —
+HN으로 대체 커버. Liam Ottley 신규 영상은 WebFetch로 설명란 확인 불가해 보류.
+Udemy는 금주 아직 점검 전(월요일 점검 대상, 오늘 수요일 아님 — 데일리 스캔 대상 아님).

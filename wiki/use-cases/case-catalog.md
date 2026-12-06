@@ -11,6 +11,7 @@ uses: [course, ax]
 
 ## 콘텐츠 제작 (content-creation)
 
+- [[benai-claude-video-editing-remotion-higgsfield]] — Claude Skill(Remotion·Whisper·HyperFrames·Higgsfield 체인)을 활용해 화면녹화 원본을 모션그래픽 완성 영상으로 편집하는 작업을 수행 → 6단계 파이프라인을 재사용 Skill로 패키징 (일화, 정량 미확인)
 - [[claude-code-youtube-shorts-automation]] — Claude Code로 서브에이전트 6개 분업 파이프라인을 활용해 유튜브 영상 제작 전 과정을 수행 → 편당 사람 작업 5분·약 5,000원 (주장)
 - [[claude-code-youtube-research-agent]] — Claude Code로 서브에이전트+MCP 3계층을 활용해 유튜브 채널 리서치를 수행 → 월 $15~35 유료 툴 대체, 1회 60초 (일화)
 - [[suki-nondev-claude-code-automation]] — Claude Code(+크롬 확장)로 스킬 3파일 구성을 활용해 비개발자 콘텐츠·문서 업무를 수행 → "밤샘급" 업무 자동 완료, 강의 상품화 (주장)
@@ -621,3 +622,12 @@ $30B 밸류에이션 급등과 OpenAI 모금목표 축소($90B→$20B)+분기손
 화제로만 반영(위키 페이지화 보류).*
 
 *2026-12-02 추가: [[microsoft-tokeneconomizer-coding-agent-cost-control]](Papers with Code trending, Claude Code 포함 3개 에이전트 실측)·[[nvidia-nooa-model-self-context-management]](NVIDIA 연구, NOOA 하네스) 2건 신규 — 둘 다 논문 경로(Papers with Code trending)로 포착, GitHub/오픈소스 구현이 있어 재현 가능성 기준을 충족.*
+
+*2026-12-07 추가: [[benai-claude-video-editing-remotion-higgsfield]](Ben AI, Claude Skill+
+Remotion/Whisper/HyperFrames/Higgsfield 체인으로 영상편집 6단계 자동화, anecdotal) 1건
+신규. Papers with Code trending 1위 "Freehand"(Microsoft, Codex·Claude Code·Gemini CLI
+하네스 능가)는 이미 [[freehand-minimal-agent-harness-benchmark]]로 반영된 상태라 중복
+제외. Gemini API 대화중 시스템명령어 갱신·swyx의 "AI Systems Engineering" 제약이론
+에세이는 특정 업무자동화 사례가 아니라 각각 update·concept 페이지로 반영. Mistral Vibe
+HN 평가(복잡한 코딩은 Opus가 우위, 하네스 품질 불만)와 암호학 공동성명 후속 커뮤니티
+추측(ecdlp.live 등)은 기존 update 페이지에 후속 절로만 추가.*
