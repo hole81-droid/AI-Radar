@@ -8,6 +8,13 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-07** — Claude Code가 8월부터 기본값으로 사용자 토큰을 써 자체 버그 리포트
+  초안을 작성해온 사실이 뒤늦게 화제(HN 569점) — 로컬 저장·수동 전송 구조 확인,
+  끄는 설정 공개 → [[2026-12-07-claude-code-feedback-drafts-token-usage]]
+- **12-06·12-03** — Freehand("하네스 통제를 줄여라") 후속으로 반대·같은 방향 연구
+  각 1건 추가 화제(HN 691점·300점) — "에이전트 메모리는 압축 말고 원본 로그 그대로
+  SQL 조회", "실행 규칙은 eBPF처럼 수학적으로 검증된 것만 허용" →
+  [[freehand-minimal-agent-harness-benchmark]] 12-08 후속
 - **12-05** — OpenAI·Anthropic 공동성명, 인터넷 암호화 일부에서 각자 별도 발견한
   수학적 약점 공개(격자암호 연구와는 무관) — PQC 전환 목표를 2027년 상반기로 앞당김
   (HN 670점+89점) → [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] 12-05 후속

@@ -4063,3 +4063,27 @@ PR 없이 남았다. 다만 이번 세션에서는 `git push origin main`이 차
 쌓여 있던 12-02~12-06 스캔 기록(그동안 push되지 않고 누적된 12개 커밋)과 `scan/2026-12-07`
 브랜치 내용을 로컬에서 merge해 origin/main에 정상 push로 반영했다. 원격 `scan/2026-12-02`~
 `scan/2026-12-07` 브랜치는 이제 전부 main에 포함되므로 삭제 가능.
+
+## [2026-12-08] scan | 항목 약 30건 스크리닝, 반영 3건(신규 페이지 1: update 1, 기존 1건 갱신 — 2개 사실 통합)
+
+구루 1차 채널(Simon Willison·Latent Space·Addy Osmani·Lilian Weng, Karpathy 블로그는
+장기 미해결로 재시도 생략)·국내 AX 블로그(AX LABS, 09-29 이후 신규 없음 재확인)·HN
+인물쿼리(Karpathy·Andrew Ng, 신규 히트 없음)·Papers with Code trending/HF daily
+papers·L&D 3종(Josh Bersin·Harvard Business Impact·McKinsey Insights)·경영 실증
+6종(HBR·Sloan·Wharton·McKinsey·One Useful Thing·Exponential View·AI as Normal
+Technology)·교육 트렌드 2종(EdSurge·Class Central·Hardman)·YouTube 9채널·HN
+front_page·키워드 쿼리(Claude Code·Codex·Anthropic·Gemini·agent) 스크리닝. 대부분의
+HN 상위 화제(크립토 공동성명·Claude 사보타주 논란·Mistral Vibe·Jared Kaplan pacing
+the frontier·Jensen Huang 상원 증언·HBR 에이전트 조직재설계 연구 등)는 12-01~12-07
+스캔에서 이미 페이지화·의도적 보류 처리된 것으로 확인돼 중복 반영하지 않음(로그
+12-06·12-07 기록과 대조 완료). 신규 반영 3건:
+[[2026-12-07-claude-code-feedback-drafts-token-usage]](Claude Code가 8월부터 기본값
+으로 사용자 토큰 써 자체 버그 리포트 작성, 끄는 법 공개, HN 569점) 신규 update 페이지,
+[[freehand-minimal-agent-harness-benchmark]]에 반대·같은 방향 하네스 연구 2건("에이전트
+메모리는 원본 로그 그대로 SQL 조회"·"실행 규칙은 eBPF처럼 검증된 것만 허용", 각각 HN
+691점·300점) 통합 후속 절 추가. [[claude-code]] 허브·[[timeline]]·index.md 동기화.
+Reddit 6개 서브는 이번에도 HTTP 429(레이트리밋)로 확인 실패 — HN으로 대체 커버(12-05·
+12-07과 동일 패턴). YouTube 9채널 중 조코딩·Jeff Su·Dan Martell만 최근 1~3일 내 관련
+신규 업로드 확인, 노정석 채널은 12-06 EP126 이후 신규 없음(이미 12-07 반영). Udemy는
+금주 월요일(12-07)에 점검 대상이었고 오늘(화요일)은 점검일이 아님 — 데일리 스캔
+대상에서 제외(2026-10-22 정책).

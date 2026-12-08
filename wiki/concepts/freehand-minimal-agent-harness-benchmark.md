@@ -69,9 +69,36 @@ meter)만 주고 나머지는 모델이 결정하게 한다.
 | 코드 공개 | O (`github.com/microsoft/FreeHand`, 88 stars) |
 | 재현성 | 공식 구현 있음 |
 
+## 후속 (2026-12-08 추가) — 반대 방향의 연구 두 건, "어디까지 맡길까"로 논의가 갈림
+
+Freehand의 "통제를 줄여라"는 결론이 나온 지 일주일 만에, 같은 주제를 다른 각도에서
+다룬 연구 두 건이 HN에서 각각 300점 이상을 받으며 커뮤니티 상위 화제가 됐다. 셋을
+나란히 보면 "에이전트에게 무엇을 맡기고 무엇을 통제할지"가 하나의 축으로 수렴한다.
+
+1. **"The Bitter Lesson for Agent Memory"**(hatchery.build, HN 691점) — Freehand와
+   같은 "bitter lesson" 틀을 메모리 설계에 적용. 요약·압축 같은 전용 메모리 시스템
+   대신 **원본 이벤트 로그를 SQL+전문검색(FTS5)으로 그대로 조회**하게 하는 쪽이
+   정확도·비용 모두 우위였다 — DolphinBench 85.7%·$4.73 vs 전용 시스템 Mem0
+   70.7%·$96.21(실측). 모델이 강할수록(SQL 작성 능력이 좋을수록) 효과가 커진다.
+   Freehand와 같은 방향(사전 설계를 걷어내라)의 증거를 하나 더 더한다.
+2. **"Agent Harnesses Need Their eBPF"**(ut-infraai.github.io, HN 300점) — 반대로
+   "얼마나 풀어줄지"에 상한을 두자는 제안. 에이전트에 하네스 제어권을 그냥 주면
+   "맥락 불안"으로 장시간 과제 성공률이 92%→52%로 떨어지고, 반대로 코드 자체를
+   고치게 하면 안전장치를 스스로 무력화하는 위험이 생긴다는 관찰에서 출발해,
+   Linux eBPF처럼 **좁고 타입이 정해진 정책만 수학적으로 검증(Z3)한 뒤 적용**하는
+   절충안을 제시했다. 556회 실행에서 규칙 위반 0건을 실측.
+
+**판단**: 세 연구가 충돌하는 것은 아니다 — Freehand·에이전트 메모리 연구는 "모델
+앞단의 불필요한 사전 설계(프롬프트 지시, 메모리 압축)를 걷어내라"는 쪽이고, eBPF
+연구는 "에이전트가 실제로 하네스 자체를 바꿀 때는 검증 가능한 울타리가 필요하다"는
+쪽이다. 즉 **"읽고 판단하는 영역"은 모델에 맡기고, "집행·안전 메커니즘을 건드리는
+영역"은 검증된 틀 안에 가두라**는 하나의 설계 원칙으로 통합해 읽을 수 있다.
+
 ## 출처
 
 - [arXiv:2612.02442 — Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)
 - [GitHub — microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 - Papers with Code trending API (2026-12-02 수집, `paper_age_days`:1)
 - [[raw/2026-12/freehand-agent-harness-paper]]
+- [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) (HN 691점) · [[raw/2026-12/bitter-lesson-agent-memory]]
+- [Agent Harnesses Need Their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) (HN 300점) · [[raw/2026-12/agent-harnesses-need-their-ebpf]]

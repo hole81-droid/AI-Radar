@@ -78,7 +78,15 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
 - **2026-12-01 벤치마크**: Microsoft "Freehand" 연구 — 셸+메모리+예산만 주는 미니멀
   범용 하네스가 Claude Code·Codex·Gemini CLI의 자사(1st-party) 하네스를 5개 도메인×11개
   세팅 전부에서 능가(평균 +5.1점, 비용 49%↓). 단, 하위 티어 모델에서는 자사 하네스가
-  여전히 우세 — "모델이 강할수록 하네스는 적게 결정해야 한다"는 결론. → [[freehand-minimal-agent-harness-benchmark]]
+  여전히 우세 — "모델이 강할수록 하네스는 적게 결정해야 한다"는 결론. 12-08 후속:
+  같은 방향("원본 로그 그대로 SQL로 조회"가 전용 메모리 시스템보다 우수, HN 691점)과
+  반대 방향("실행 규칙은 eBPF처럼 수학적으로 검증된 것만 허용", HN 300점) 연구가
+  각각 추가되며 "에이전트에게 무엇을 맡기고 무엇을 통제할지"로 논의가 수렴 →
+  [[freehand-minimal-agent-harness-benchmark]]
+- **2026-12-07**: Claude Code가 2026년 8월(v2.1.238)부터 기본값으로 사용자 토큰을
+  써 자체 버그 리포트 초안을 작성해온 사실이 뒤늦게 화제(HN 569점) — 로컬 저장·수동
+  전송 구조 확인, `feedbackDrafts: off` 또는 `CLAUDE_CODE_SEND_FEEDBACK=0`으로 끌 수
+  있음 → [[2026-12-07-claude-code-feedback-drafts-token-usage]]
 
 ## 경쟁 구도
 
