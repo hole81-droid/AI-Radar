@@ -113,6 +113,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-10-31-openai-chatgpt-codex-shared-usage]] — ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰 풀로 통합(Plus/Pro/Business 대상), 실질 가용량 재점검 필요 (medium)
 - [[2026-12-04-openai-funding-crisis-revenue-miss]] — 모금 목표 $90B→$20B 축소도 벅참, 분기 영업손실 $13.5B(Anthropic 역대 누적손실 초과), "AI 버블 공기 빠졌다"는 투자자 반응 (high)
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — "People Must Remain in Control of the Future"(Altman·Brockman), 초지능 능력 상한·안전 임계값 공개 제안, perplexity 기반 공통 지표·monitorability 기준 (high)
 - [[2026-11-17-openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra·Sol 출시, 지능당 비용 우위·사용 평가 엇갈림 (high)
@@ -172,6 +173,7 @@
 - [[2026-06-22-openai-chatgpt-ads-japan-korea]] — ChatGPT 광고 일본·한국 도입 (high)
 
 ### Google / Gemini
+- [[2026-12-08-google-nano-banana-3-launch]] — Nano Banana 3 출시, 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는 편집 중심 이미지 모델. Gemini 3.6 Flash 기반, Adobe·Figma·Comfy 서드파티 연동 (medium)
 - [[2026-12-01-latent-space-gemini-4-post-training]] — Latent Space 인터뷰, Gemini 4 포스트트레이닝 방법론 공개 — "머지 가능성" 채점 기준, Antigravity 내부 사용자 10만+ 피드백, MoE 라우팅-TPU 토폴로지 정렬 (medium)
 - [[2026-11-24-google-gemini-4-neon-launch]] — Gemini 4 세 번째 모델 Neon, LiveBench 선두권·Workspace 제공, 아첨 평가 (high)
 - [[2026-11-24-google-workspace-mcp-servers-ga]] — Workspace MCP 서버 8종 GA, Gmail 전송은 파트너 전용·일 5,000 요청 쿼터 (medium)
@@ -393,7 +395,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 189건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 191건) — 케이스 질의는 여기부터
+- 2026-12-09 신규: [[bairong-ai-agent-workforce-raas]] (HBR, 인간 1,200명+AI 에이전트 20만여 개 RaaS 조직, claimed) · [[nanolize-coding-agent-token-reduction]] (논문, 코딩 에이전트 3역할 분업 저장소 재작성, 토큰 45.3%↓, 실측)
 - 2026-12-07 신규: [[benai-claude-video-editing-remotion-higgsfield]] (Claude Skill+Remotion/Whisper/HyperFrames/Higgsfield 체인, 영상편집 6단계 자동화, anecdotal)
 - 2026-12-06 신규: [[ode-anthropic-claude-code-services-automation]] (Anthropic 투자 AI서비스사 Ode, "엔지니어 2명 포드"로 Claude Code 위임, $1.5B 투자)
 - 2026-12-05 신규: [[autoscout24-codex-engineering-rollout]] · [[exm7777-accounting-codex-browser-automation]]

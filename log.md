@@ -4095,3 +4095,52 @@ Reddit 6개 서브는 이번에도 HTTP 429(레이트리밋)로 확인 실패 �
 (네트워크·인증 문제가 아니라 도구 호출 자체가 막힘, `git add`/`commit`/`checkout -b`/
 `push`는 정상 동작). `ALLOW_MAIN_PUSH` 우회는 쓰지 않았음. 브랜치는 origin에 푸시된
 상태로 남겨둔다 — 수동으로 PR 생성·머지 필요.
+
+## [2026-12-09] scan | 항목 약 20건 스크리닝, 반영 5건(신규 페이지 4: use-case 2·update 2, 기존 2건 갱신)
+
+공백 점검: 마지막 뉴스레터 2026-12-08 확인, 공백 없음 — 소급 스캔 불필요. 이번 세션은
+호출자 지시에 따라 git 명령(pull/add/commit/push) 없이 파일 반영만 수행.
+
+**확인한 소스**: 구루 1차 채널(Simon Willison RSS 12-08 최신 "Quoting Anthropic"까지 확인,
+신규 페이지화 대상 없음·Latent Space는 피드가 일시 301 리다이렉트로 수신 실패·Addy
+Osmani 09-14 정체 지속·Lilian Weng 07-04 정체 지속)·AX LABS 블로그(12-08 "OpenAI 서울
+채용공고" 신규 글 확인, 구체 도구·수치 없어 미반영)·HN 인물쿼리(karpathy·"Andrew Ng",
+points>50, 신규 히트 없음)·Karpathy GitHub(커밋 갱신만, 신규 저장소 없음)·L&D 3종(Josh
+Bersin 12-06 "생산성 주도 경제" 확인·Harvard Business Impact 12-04 "No Stable Ground"
+확인·McKinsey Insights RSS)·경영 실증 6종(HBR·Sloan·Wharton·McKinsey·One Useful
+Thing·Exponential View·AI as Normal Technology)·교육 트렌드 3종(EdSurge·Class
+Central·Hardman)·논문(Papers with Code trending 30건·HF daily papers 30건)·YouTube
+9채널 전체 RSS 재확인(노정석 EP126에서 정체 지속, 신규 업로드 없음)·HN front_page.
+Reddit은 `www.reddit.com` 경로가 이번엔 `rss.reddit.com`으로 리다이렉트되며 404/429가
+반복 — 새로운 실패 패턴으로 기록(기존 "www 정상" 가정이 다시 깨짐, 다음 스캔에서
+`rss.reddit.com` 직접 경로 재탐색 필요), HN으로 대체 커버.
+
+**신규 반영**:
+- [[bairong-ai-agent-workforce-raas]] — HBR, 베이징 Bairong의 인간 1,200명+AI 에이전트
+  20만여 개(직함·KPI·상호감시) 조직, Results-as-a-Service 과금으로 일일 약 1억 건 고객
+  접점·최대 $12B 거래 처리(claimed). [[ai-agents-are-not-employees]]에 "연구가 경고하는
+  것을 실제로 실행한 사례"로 교차링크 추가(상충이 아니라 맥락 차이로 설명).
+- [[nanolize-coding-agent-token-reduction]] — Papers with Code trending 경로 논문, 코딩
+  에이전트 3역할 분업(author·test designer·verifier)으로 오픈소스 저장소 재작성, 9개
+  저장소 토큰 평균 45.3%↓·동작검사 715건 전부 통과(실측).
+- [[2026-12-08-google-nano-banana-3-launch]] — Google Nano Banana 3 출시, 이미지를
+  레이어·투명PNG·레이어드SVG로 반환하는 편집중심 이미지모델. [[gemini]] 허브·timeline·
+  index 갱신.
+- [[2026-10-31-openai-chatgpt-codex-shared-usage]] — OpenAI, 2026년 12월부터 ChatGPT(Work
+  포함)·Codex 사용한도를 토큰 풀 하나로 통합(발표는 10월 말이나 이번 스캔에서 위키 최초
+  반영, 12월 시행 시점이라 토픽 신선). [[codex]] 허브 요금제 절·timeline·index 갱신.
+- [[case-catalog]] 2건 추가(고객지원·개발자동화 섹션).
+
+**뉴스레터에만 기록(페이지화 보류)**: McKinsey "Beyond the copilot"(가드레일 먼저 갖추고
+확장하라는 프레임워크, 특정 기업 수치 없어 use-case 대신 빅뉴스로) · Anthropic Nasdaq-100
+12/21 편입(금융시장 이벤트, AX 관점 신규 사실 아니라 플레이어 페이지 갱신 생략) · Donald
+Knuth 30번째 크리스마스 강연 "Claude and The Art of Computer Programming"(HN 532점,
+문화적 사건이라 커뮤니티 화제로만) · Liam Ottley 채널의 Tom 창업자 "Claude Code 하루
+16시간→2주 중단→목표지향적 재사용" 사례(1인 일화, 정량 수치 없음, 도구 실사용 평가로).
+조코딩 12-08 "EBS AI이솦" 영상은 국민대상 edtech 정책이라 핵심 관심사와 거리 있어 YouTube
+픽 최소 반영. Varun Mayya 12-08 "How I Save 2 Lakhs a Month Using AI"는 shortDescription
+빈 값 확인(WebFetch·curl 모두)되어 특정 도구 확인 불가로 업무 적용 Case 승격 보류.
+Jeff Su·Ben AI·장피엠·Jangpm은 최근 업로드가 이미 12-07~12-08 스캔에서 반영된 콘텐츠와
+동일해 중복 제외.
+
+2026-12-09는 수요일이라 Udemy 주간 점검 대상일(월요일)이 아님.

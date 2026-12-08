@@ -8,6 +8,15 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-08** — Google, Nano Banana 3 출시 — 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는
+  편집 중심 이미지 모델, Adobe·Figma·Comfy 등 서드파티 연동 → [[2026-12-08-google-nano-banana-3-launch]]
+- **12-08** — HBR, Bairong(베이징 엔터프라이즈 AI 기업) 인터뷰 게재 — 인간 1,200명+AI
+  에이전트 20만여 개(직함·KPI·상호감시) 조직, Results-as-a-Service 과금으로 일일 약 1억 건
+  고객 접점·최대 $12B 거래 처리(claimed) → [[bairong-ai-agent-workforce-raas]]
+- **12-03** — Donald Knuth, 30번째 크리스마스 강연 제목을 "Claude and The Art of Computer
+  Programming"으로 — Claude가 자신의 미해결 연구 문제에 답한 사례들을 소개(HN 532점)
+- **10-31** — OpenAI, ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰
+  풀로 통합 공지(Plus/Pro/Business 대상) → [[2026-10-31-openai-chatgpt-codex-shared-usage]]
 - **12-07** — Claude Code가 8월부터 기본값으로 사용자 토큰을 써 자체 버그 리포트
   초안을 작성해온 사실이 뒤늦게 화제(HN 569점) — 로컬 저장·수동 전송 구조 확인,
   끄는 설정 공개 → [[2026-12-07-claude-code-feedback-drafts-token-usage]]

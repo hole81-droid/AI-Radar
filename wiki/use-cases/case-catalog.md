@@ -137,8 +137,11 @@ uses: [course, ax]
 - [[salitronic-claude-code-altium-pcb-design]] — Claude Code로 자체 MCP 서버(eda-agent, mcp)를 활용해 Altium Designer에서 4층 PCB 전체 설계(스키매틱·배치·배선·DRC·제조파일)를 수행 → 사양 문서 1개로 61개 LED·USB 차동쌍 보드를 1회 실행 완성 (일화, 저자 1인 시연)
 - [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]] — Claude Code로 subagents+cli-pipeline+cron-routines 10~11개 에이전트 플릿을 활용해 인디 게임 개발 전 과정(기능·리뷰·테스트·버그추적)을 수행 → 하룻밤 처리 기능 2~3개→7~8개, 일일 PR 7~8개 병합 (anecdotal, 개인 프로젝트)
 - [[autoscout24-codex-engineering-rollout]] — OpenAI Codex로 cli-pipeline(PR 자동 리뷰·리팩토링·문서화·장애분석)을 활용해 엔지니어링·데이터 조직 업무를 수행 → 선정 프로젝트 개발 사이클 2~3주→2~3일(약 10배) (measured, 2,000명 전사 배포 공식 사례)
+- [[nanolize-coding-agent-token-reduction]] — 코딩 에이전트 3역할 분업(author·test designer·verifier, subagents+cli-pipeline)으로 오픈소스 저장소를 동작 보존 재작성해 토큰 비용 절감을 수행 → 9개 저장소 토큰 기준 코드 크기 평균 45.3%↓, 동작 검사 715건 전부 통과 (실측, demo)
 
 ## 고객 지원 (customer-support)
+
+- [[bairong-ai-agent-workforce-raas]] — AI 에이전트 20만여 개(subagents, 직함·KPI·상호감시 체계)를 활용해 고객서비스·영업·신용결정·채용·청구처리를 수행 → 인간 1,200명+에이전트 20만여 개로 일일 약 1억 건 고객 접점·최대 $12B 거래 처리(RaaS 성과연동 과금) (claimed, production)
 
 - [[weli-anthropic-suspension-multiprovider-fallback]] — Claude(Opus 5.5)로 cli-pipeline 방식 이커머스 고객지원 에이전트를 활용해 주문·반품·환불 문의 자동응대를 수행 → 성수기 중 계정 정지에도 멀티 프로바이더 폴백으로 머천트는 장애 미체감 (claimed)
 - [[hotkv-semantic-cache-claude-cost-reduction]] — Claude Code(mcp+cli-pipeline)로 구축한 시맨틱 캐시(HotKV)를 활용해 반복되는 고객 지원 질문의 Claude 호출을 캐싱 → 호출·토큰·비용 약 70% 감소(3,000건 벤치마크, Claude 4개 모델 공통), 응답속도 1.4~2.9초→약 127ms (실측, 품질 트레이드오프도 함께 계측)

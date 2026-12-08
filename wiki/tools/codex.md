@@ -63,6 +63,7 @@ OpenAI의 AI 코딩 에이전트. 코드 작성·리뷰·디버깅·자동화를
   8배, $500/월 "Pro 500" 플랜 포함). → [[2026-09-29-openai-devday-2026-dots-gpt-6-1-sol]]
 - **2026-11-17**: GPT-6.2 Astra·Sol 출시(Astra $8/$40, Sol $2/$10 per 1M, 1M 컨텍스트), 지능당 비용 우위·평가 엇갈림 → [[2026-11-17-openai-gpt-6-2-astra-sol-launch]]
 - **2026-11-26**: GPT-6.2 Astra·Sol이 과제당 토큰을 덜 쓰고 한도가 더 빨리 닳는다는 분석·보고(개인 데이터셋, 한도 수치는 X 2차 인용) → [[2026-11-26-openai-gpt-6-2-token-reduction-usage-limits]]
+- **2026-10-31**: ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰 풀로 통합(Plus/Pro/Business 대상, Free·Go·Enterprise·Edu 제외) 공지 → [[2026-10-31-openai-chatgpt-codex-shared-usage]]
 - **2026-11-03**: Codex "Improve the model for everyone" 토글이 다시 켜졌다는 사용자 보고(HN 536점, OpenAI 미확인) → [[2026-11-03-codex-training-toggle-reenabled-reports]]
 - **2026-11-03**: OpenAI 자율 보안 파이프라인, Linux 커널 권한상승 취약점 948건 검증(약 $1.2M) → [[2026-11-03-openai-autonomous-pipeline-948-linux-lpe]]
 - **2026-10-26**: **GPT-6.1 Terra** 출시, Codex·ChatGPT Work·API 동시 적용. GPT-6 Astra
