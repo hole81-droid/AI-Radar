@@ -60,6 +60,7 @@ uses: [course, ax]
 - [[openai-amd-chip-design-rtl-rewrite]] — OpenAI 모델로 RTL 재작성+시뮬·EDA 검증(cli-pipeline)을 활용해 칩 블록 최적화를 수행 → 셀 면적 10~15%↓, AMD GPU IP PPA 최대 14%↑ (주장, production)
 - [[architect-labs-frostbite-ai-designed-cpu]] — 에이전트 군집+Lean 계약(subagents)으로 CPU 설계 전 과정을 수행 → 성능/전력 4.59배(비교 대상 비공개, 독립 검증 불가, prototype)
 - [[cisco-unlimited-tokens-legacy-code-rewrite]] — AI 코딩 도구로 소규모 팀 무제한 토큰 제공을 활용해 레거시 코드 리팩터링을 수행 → 24개월 내 98% 목표, 성과 수치 미공개 (주장, pilot)
+- [[armil-verifiable-recursive-self-improvement]] — 논문. 자가 호스팅 옵티마이저(cli-pipeline)가 독립 검증기 Aritheia의 승인을 거쳐 자기 실행 스택을 재귀 개선하는 구조(Armil)를 활용해 LLM 서빙·학습 인프라 자율 최적화를 수행 → DeepSeek V4.1 Flash 서빙 처리량 10.17배↑, Claude Fable 5.1 TPU 학습 1.61~1.64배↑ (실측, prototype)
 
 - [[firecrawl-ai-software-factory-pipeline]] — Claude Code·Codex로 5단계 파이프라인(Intake-Isolation-Tools-Verification-Merge Gate)을 활용해 코딩 에이전트의 PR 생성·검증·병합 전 과정을 수행 → Stripe 주당 1,300+PR, Shopify 30일 3,536PR, MS 878PR(에이전트 PR 병합률 67.9% vs 인간 87.1%, 실측·다중 기업 종합)
 - [[databricks-ai-gateway-coding-cost-management]] — Claude Code·Codex·Cursor로 자체 AI Gateway(cli-pipeline, 모델 라우팅+예산추적+하네스/캐싱 튜닝)를 활용해 사내 AI 코딩 에이전트 비용 관리를 수행 → 스마트 라우팅 평균비용 30%+↓, 토큰/캐싱 튜닝 약 50%↓ (실측, 단 HN 제목의 "70%"는 원문 미확인 수치)
@@ -169,6 +170,7 @@ uses: [course, ax]
 - [[claude-code-sky-camera-meteor-detection]] — Claude Code로 MCP 서버+전용 Skills(서버측 가드레일 강제)를 활용해 4K 천체 카메라의 야간 유성 탐지→분류→재학습 운영 전 과정을 수행 → 오탐율(별→비행체 오인) 약 50%→7%↓, 유성 포착율 90% 유지, 완전 무인 운영(2024년부터) (주장, 개인 프로젝트 자체 집계)
 
 - [[ode-anthropic-claude-code-services-automation]] — Anthropic 투자 AI서비스사 Ode가 Claude Code(vibe-coding)로 2인 포드를 활용해 고객사 규정준수·청구·문서처리 업무를 수행 → 벤더 온보딩 수개월→30분, 병원 청구 정확도 개선으로 수십억달러 매출 증가 (주장)
+- [[openai-codex-nemesiis-vulnerability-response]] — OpenAI가 Codex(cli-pipeline)로 바이너리 분석·대응 파이프라인을 활용해 치명적 .NET 취약점(NemesIIS, CVSS 9.8)의 공격 경로 분석과 패치 전 임시 방어책 설계·테스트를 수행 → Cloudflare·Akamai와 방어책 공유, 발견-패치 간 시차 단축을 목표로 명시 (주장)
 
 ## 마케팅 (marketing)
 

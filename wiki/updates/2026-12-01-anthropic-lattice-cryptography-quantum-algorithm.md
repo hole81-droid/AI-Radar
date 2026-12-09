@@ -95,6 +95,31 @@ AI Frontier Korea(노정석)도 EP126에서 "RSA가 뚫린다면?"을 주제로 
 정보 이상의 구체적 확인은 여전히 없고, 커뮤니티가 "어떤 암호체계일까"를 계속 추측하는
 단계다. 공식 확인이 나오면 이 절을 갱신할 것.
 
+## 후속 (2026-12-09) — Anthropic, Claude의 암호 공격 연구 자체를 정책으로 금지
+
+Anthropic이 Claude의 사용정책을 개정해 **"널리 쓰이는 암호를 깨는 새로운 방법을 찾는
+연구"** 자체를 금지했다. 현행 표준 알고리즘 공격, 포스트 퀀텀 대체 알고리즘 공격,
+보안 통신 프로토콜 설계 연구를 포괄하며, Opus 5.5·Fable 5.2·Mythos 5.2 세 모델
+전체에 적용된다. Cyber Verification Program(보안 전문가 대상 확장 권한 프로그램)
+가입자도 예외 없이 적용 대상이다.
+
+- **계기**: 12-02 NSA의 "즉시 전환" 권고(위 후속 참조)가 **"AI 기업들의 암호 취약점
+  공개"를 근거로 들었다는 보도**가 나온 뒤, Anthropic·Google·OpenAI가 NSA 요청에
+  따라 AI를 통한 암호학 연구를 일시 중단했다는 사실이 확인됐다.
+- Anthropic 공동창업자·Responsible Scaling Officer **Sam McCandlish**: "AI의 수학·
+  암호학 역량이 빠르게 향상되고 있어 안전장치도 그 속도를 따라가야 한다."
+- 영향 범위는 작다 — Opus 세션의 0.006% 미만으로 추정(Anthropic 자체 추산). 암호
+  추가·구식 암호 설정 갱신 같은 **방어적 활용은 계속 허용**되나, 선의의 암호학
+  연구도 함께 걸릴 수 있다는 우려가 제기됨.
+- 양사의 포스트 퀀텀 전환 완료 목표(2027년 상반기, 12-05 후속 참조)는 그대로 유지.
+
+**판단**: 이 저장소에 기록된 "AI가 찾은 암호학 취약점" 계열 사건(이번 lattice 연구,
+07-28 HAWK·AES 선행 연구, 12-05 공동성명)이 결국 **발견 공개 → 업계 전환 가속
+(NSA 권고) → 발견 능력 자체의 정책적 억제**라는 3단계로 이어진 사례로 정리된다.
+AI 역량이 보안 연구개발(공격·방어 양쪽)에 미치는 영향을 다루는 조직은 "발견했을
+때의 공개 절차"뿐 아니라 "그 역량 자체를 어떻게 제한할 것인가"도 거버넌스 설계에
+포함해야 한다는 시사점.
+
 ## 관련 페이지
 
 - [[2026-07-28-claude-mythos-post-quantum-crypto-break]] — 같은 계열의 선행 연구(HAWK·AES)
@@ -111,6 +136,8 @@ AI Frontier Korea(노정석)도 EP126에서 "RSA가 뚫린다면?"을 주제로 
 - [Anthropic — Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (12-05 후속, HN 670점)
 - [OpenAI — 동일 공동성명](https://openai.com/index/joint-statement-recent-advances-cryptography/) (HN 89점)
 - [Simon Willison — Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
+- [CoinDesk — Anthropic's Claude can no longer be used to break widely used encryption](https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption) (12-09 후속)
+- [Dataconomy — Anthropic Bans Claude From Helping Break Encryption](https://dataconomy.com/2026/12/09/anthropic-bans-claude-from-helping-break-encryption/) (12-09 후속)
 - raw/2026-12/anthropic-lattice-cryptography-quantum-algorithm.md
 - [[raw/2026-12/latent-space-nsa-post-quantum-alert]]
 - raw/2026-12/openai-anthropic-joint-statement-cryptography.md

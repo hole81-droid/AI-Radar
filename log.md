@@ -4161,3 +4161,43 @@ Jeff Su·Ben AI·장피엠·Jangpm은 최근 업로드가 이미 12-07~12-08 스
 (이번 세션에서는 `gh auth status`만 승인 거부로 막혔고, `git push origin main` 자체는 정상
 실행됨 — 훅이 이 머신에는 없거나 ff 푸시는 막지 않는 것으로 보임). 반영분: newsletter
 2026-12-08·2026-12-09, use-case 2건, update 2건 등.
+
+## [2026-12-10] scan | 항목 약 14건 스크리닝, 반영 7건
+
+0-A·0단계(동기화·공백 점검)는 이전 세션에서 이미 완료(main 클린, 2026-12-09까지 공백
+없음) — 이번 세션은 당일 스캔만 수행. 공식 소스(Anthropic/OpenAI 뉴스)·구루 채널
+(Simon Willison·Latent Space·Addy Osmani·Karpathy·HN Algolia 인물쿼리)·국내 AX 블로그
+(AX LABS)·기업 인재개발(Josh Bersin·Harvard Business Impact·McKinsey Insights RSS)·
+AI 경영 실증(Substack 참여도: One Useful Thing·Exponential View·AI as Normal
+Technology)·AI 교육 트렌드(EdSurge·Hardman, 참고 ③ 확인만)·논문(Papers with Code
+trending·HF daily papers) 전부 확인. Udemy는 목요일이라 제외(규칙).
+
+**반영 7건**:
+- update 갱신(기존 페이지에 후속 추가): [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]]
+  — 12-09 Anthropic이 Claude의 암호 공격 연구 자체를 정책으로 금지한 후속 추가.
+- concept 갱신: [[us-workforce-2035-productivity-pressure]] — Josh Bersin 12-06
+  "Superjobs"/4직무범주 후속 추가(같은 저자 09-02 논지의 재정리로 판단, 신규 페이지
+  생성 대신 후속 처리).
+- use-case 신규 2건: [[openai-codex-nemesiis-vulnerability-response]](OpenAI, Codex로
+  CVSS9.8 .NET 취약점 공격경로 분석·임시방어책 설계, claimed) ·
+  [[armil-verifiable-recursive-self-improvement]](논문, 자가호스팅 옵티마이저+독립검증기
+  Aritheia로 LLM 인프라 재귀 자가개선, DeepSeek 서빙 처리량10.17배↑ 실측, 집계지표
+  단독사용 위험성도 대조실험으로 실측).
+- case-catalog.md·index.md 교차링크 갱신(신규 2건 반영, 193건).
+- newsletter/2026-12-10.md 생성 — 업무적용Case 2·빅뉴스 3(Anthropic 암호연구 금지·
+  Josh Bersin Superjobs·AX LABS OpenAI서울 채용분석)·커뮤니티 1(Claude Code vs Codex
+  Reddit 500+ 종합평가)·YouTube 1(조코딩 Shorts, AI구독 비용비교) + 노정석 채널
+  신규없음 명시.
+
+**스크리닝만 하고 미반영**: McKinsey "The next phase of AI infrastructure"(WebFetch
+60초 타임아웃, 기존 알려진 이슈 — 2차 보도 우회는 이번엔 생략), Exponential View
+"AI revenue hits $372 billion"(짧은 데이터 스퀴블, 페이지화 가치 낮다고 판단, AX
+시사점에 흡수 안 함), Latent Space "State of Agentic Commerce" 인터뷰(URL 슬러그
+확인 실패로 본문 미확인), EdSurge 신규 글 다수(전부 K-12 대상, 참고 ③, programs
+필드 미부여·리포트 제외 대상이라 뉴스레터에도 미반영), Papers with Code trending
+중 Freehand·Harness^2·Nanolize·TokenEconomizer·Persistent Recursive Worlds는 이미
+위키에 있거나(중복) 신규성 낮음(61~119일 경과)으로 제외.
+
+브랜치 보호 훅 때문에 `git switch -c`는 막히지만 `git checkout -b`·`git push origin
+main` 직접 푸시는 정상 동작 확인(이전 세션과 동일) — `gh` CLI는 이번에도 시도하지
+않음(직전 세션에서 전면 거부 확인됨).

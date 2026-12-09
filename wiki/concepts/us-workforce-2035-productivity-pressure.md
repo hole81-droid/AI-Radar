@@ -53,8 +53,29 @@ source: https://joshbersin.com/2026/09/us-workforce-in-2035-a-few-more-workers-a
   더 가파른 노동력 감소**를 겪고 있어 논지의 방향은 더 강해진다 — 인용 시 국내 통계로 대체하거나
   "미국 사례"임을 명시할 것. 61%·13%는 저자 회사 분석으로 검증 불가.
 
+## 후속 (2026-12-06) — "Superjobs" 프레임과 4개 직무 범주로 재정리
+
+같은 저자가 **"The New, Productivity-Led Economy: Jobs, Wages, GDP Growth, and More"**에서
+같은 논지를 더 다듬은 수치와 함께 재정리했다. 핵심 숫자는 이번에도 노동력 증가(3.5%)와
+목표 GDP 성장(2~3%) 사이의 간극이지만, 필요 생산성 증가치를 **"10년간 35%"**로 더
+구체화했다(09-02판의 "연 약 2%"와 같은 방향, 복리 환산 시 유사한 규모).
+
+- **최근 노동시장 실측(2015년 이후 평균)**: GDP 성장 2.6%, 고용 성장 1.58%, 실질임금
+  성장 2.9%. 현재 실업률 4%("완전고용"), **직무 제목(job title)의 90%에서 임금·생산성
+  동시 상승** 관찰. 20~24세 학위 소지자 실업률도 8.9%→5.3%로 하락.
+- **4개 직무 범주 프레임(신규)**: 반복업무(routine, 유일하게 축소) · 휴먼터치(human-touch)
+  · 휴먼센트릭(human-centric) · 판단중심(judgment-heavy) — 뒤의 셋은 AI 도입에도 보상·
+  범위가 함께 늘어난다고 주장.
+- **결론 문구**: "AI가 대량실업이 아니라 'Superjobs'를 만든다" — 노동자 생산성 향상이
+  일자리 대체가 아니라 임금 상승의 동력이라는 09-02판 논지를 그대로 유지·강화.
+
+**판단**: 새로운 1차 통계(BLS)는 추가되지 않았고, 저자 자신의 프레임(Superjobs·4범주)을
+다듬은 재서술에 가깝다 — 별도 페이지화 대신 이 페이지에 후속으로 기록한다. "90% 직무에서
+임금·생산성 동시 상승"은 저자의 자체 집계로 보이며 방법론 공개 여부는 미확인.
+
 ## 출처
 
 - 원문: https://joshbersin.com/2026/09/us-workforce-in-2035-a-few-more-workers-a-lot-more-output/
+- 후속(12-06): https://joshbersin.com/2026/12/the-new-productivity-led-economy-jobs-wages-gdp-growth-and-more/
 - 1차 근거: 미국 노동통계국(BLS) Employment Projections 2025–2035
 - 관련: [[hr-jobs-growing-despite-ai]] · [[ai-transformation-redesign-work-not-cutting-roles]] · [[2026-08-25-mckinsey-state-of-ai-2026-road-to-roi]]
