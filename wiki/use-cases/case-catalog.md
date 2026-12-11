@@ -75,6 +75,7 @@ uses: [course, ax]
 - [[liao-agents-documentation-not-memory]] — Claude Code·Codex 등 코딩 에이전트에 second-brain 방식 구조화 마크다운 문서 워크플로(Operator Memory, 오픈소스)를 붙여 세션 간 지식 유지를 수행 → RAG 기반 메모리 플러그인의 5가지 구조적 결함을 문서화 체계로 대체 (정량 비교 미실측, anecdotal)
 - [[openai-mazda-astra-automotive-design]] — Codex 위 GPT-6 Astra(subagents+cli-pipeline)로 Siemens NX·HyperMesh·OpenFOAM CAD/CFD 툴체인을 직접 조작해 자동차 부품 설계·공기역학 최적화를 수행 → 크래시 캔 에너지흡수 약 2배, 멀티에이전트 4팀 전차량 항력 9.3%↓ (OpenAI 실측, 시뮬레이션 기준, pilot)
 - [[claude-codex-mailbox-review-workflow]] — Claude Code(작성)·Codex(읽기전용 리뷰, cli-pipeline+subagents)로 로컬 메일박스 핸드오프를 활용해 1인 개발 작성-리뷰 분리를 수행 → 재작업 사이클 토큰의 약 60% 낭비 문제를 조기 발견으로 완화 (1인 실측, prototype)
+- [[robimoller-atlas-claude-code-codebase-visualization]] — Claude Code 플러그인(skills+cli-pipeline)으로 코드베이스를 C4 모델 기반 컨테이너·관계 그래프로 시각화해 코드 이해·리뷰 보조를 수행 → HN 358점·GitHub 557 stars, 단 깊은 구조 질문엔 한계(저자 직접 보고, anecdotal·prototype)
 - [[sphinx-ai-code-understanding-hook]] — Claude Code·Codex 등 코딩 에이전트에 pre-push git hook(hooks+cli-pipeline)을 붙여 AI가 쓴 코드에 대한 머지 전 이해도 검증(diff 기반 질문)을 수행 → 1분 설치, 정량 성과 미확인(demo 단계) (anecdotal)
 - [[claude-code-goal-routines-nightly-quality]] — Claude Code로 /goal+cron을 활용해 야간 코드 품질 점검·보고서 작성을 수행 → 완전 무인 정기 실행 (수치 미확인)
 - [[codex-automations-scheduled-maintenance]] — Codex Automations로 예약 실행+워크트리 격리를 활용해 정기 유지보수 업무를 수행 → 무인 반복 실행 (수치 미확인)
@@ -650,3 +651,12 @@ Code 동급 품질 57% 적은 토큰)·Anthropic 자체 "Unhobbling Agent Harnes
 동일 연구([[harnesstax-coding-agent-harness-cost-benchmark]])의 재상정으로 판단해 중복
 제외. "Nanolize Code with Agents"·"Introducing Theta"는 우리 관심사(에이전트 업무
 자동화) 대비 신규성·적합도가 낮아 스크리닝만 하고 미반영.*
+
+*2026-12-12 추가(195→196건): [[robimoller-atlas-claude-code-codebase-visualization]]
+(개인 개발자, Claude Code 플러그인으로 코드베이스를 C4모델 컨테이너 그래프로 시각화,
+HN front page #4·358점, 저자가 "깊이 한계" 직접 보고, anecdotal) 1건 신규. Papers
+with Code trending의 "Can Coding Agents Build Search Engines?"(벤치마크 논문)·
+"REMORY"(신경망 메모리 압축, 학습 필요)는 재현 가능한 업무 자동화 사례가 아니라
+미승격. Hardman의 "심층 협업" 연구(84%·45%·23% 효과크기)는 특정 도구의 업무자동화
+사례가 아니라 협업 방법론이라 [[ld-deep-collaboration-vs-cycling-framework]] concept
+페이지로 반영(use-case 미승격).

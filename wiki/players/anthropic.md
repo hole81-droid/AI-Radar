@@ -567,7 +567,8 @@ Generate Biomedicines CAR-T 설계 길이 70%↓·수용체 10배. 선천성 근
   [[anthropic-claude-drug-development]] ·
   [[2026-12-04-claude-personal-finance-launch]] ·
   [[2026-12-04-claude-jailbreak-critique-ieee-spectrum]] ·
-  [[2026-12-03-cognition-baseten-coding-agent-valuations]]
+  [[2026-12-03-cognition-baseten-coding-agent-valuations]] ·
+  [[2026-12-10-anthropic-risk-report-update]]
 
 ## 출처
 

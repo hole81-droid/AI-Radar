@@ -8,6 +8,15 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-10** — Anthropic, 8월 Risk Report 갱신 — 오정렬 파국적 리스크 "매우낮음→낮음"
+  상향, AI R&D 자동화 리스크는 "불확실"로 재분류(Model 7 역량 증가 반영) →
+  [[2026-12-10-anthropic-risk-report-update]]
+- **12-10** — Claude Duet 대기자명단 해제, 150개국 이상 글로벌 롤아웃(Pro/Max/Ultra/
+  Team) + Stripe 통합(구매대행·재무관리·법인설립·비즈니스뱅킹) → 같은 날 두 겹 확장,
+  [[2026-10-21-anthropic-claude-duet-launch]] 후속
+- **12-09/10** — Google, Gemini 업무 에이전트 전 세계 비즈니스로 확대 + coworker
+  agent "Minis" 공개(자체 Workspace 계정), OpenAI 모델 12-14주 프리뷰 예고(Claude는
+  이미 지원) → [[2026-10-08-google-gemini-universal-agent-launch]] 후속
 - **12-08** — Google, Nano Banana 3 출시 — 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는
   편집 중심 이미지 모델, Adobe·Figma·Comfy 등 서드파티 연동 → [[2026-12-08-google-nano-banana-3-launch]]
 - **12-08** — HBR, Bairong(베이징 엔터프라이즈 AI 기업) 인터뷰 게재 — 인간 1,200명+AI

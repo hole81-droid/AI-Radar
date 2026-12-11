@@ -28,6 +28,10 @@ Google의 플래그십 AI 모델 패밀리이자 이를 기반으로 한 소비�
 - **Workspace 통합**: Docs의 "Help me create"(Drive·Gmail·Chat·웹 데이터 기반 초안 생성), "Match writing style" 등 Workspace Intelligence 기반 기능. ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html))
 
 ## 최근 주요 업데이트 (2026-04 ~ 2026-07)
+- **2026-12-09/10** — Gemini 업무 에이전트 **전 세계 비즈니스로 확대**(Business
+  Standard/Plus 우선) + coworker agent **"Minis"** 공개(자체 Workspace 계정, 기본
+  비공개 권한). OpenAI 모델도 12-14 주부터 프리뷰 예고(Claude는 이미 지원) →
+  [[2026-10-08-google-gemini-universal-agent-launch]] 후속
 - **2026-12-08** — **Nano Banana 3** 출시 — 이미지를 레이어로 분리·투명 PNG·레이어드 SVG 반환, 오브젝트 단위 편집. Gemini 3.6 Flash 기반+Gemini 4 Hydrogen 확장 능력, Adobe·Figma·Comfy 등 서드파티 연동 → [[2026-12-08-google-nano-banana-3-launch]]
 - **2026-12-05** — Gemini API, 대화 중간 시스템 명령어·도구 변경 시에도 프롬프트 캐시 유지(Claude도 동등 기능 보유) → [[2026-12-05-google-gemini-api-mid-conversation-instructions]]
 - **2026-11-05** — **Gemini Omni 1.2 Flash** 출시 — 영상 생성 길이 연장, 대화형 편집, 피사체 일관성 개선, 가격↓·레이트리밋↑ → [[2026-11-05-google-gemini-omni-1-2-flash-launch]]

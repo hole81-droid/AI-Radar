@@ -74,11 +74,27 @@ Stripe가 Claude Duet에 자사 도구 일체를 통합했다고 공개(2026-12-
 통합으로 **지출·법인설립처럼 되돌리기 어려운 작업까지 에이전트가 집행**하게 됐다 —
 승인 체크포인트가 실질적인 안전판 역할을 하는지가 다음 관찰 포인트.
 
+## 후속 (2026-12-10 추가) — 대기자 명단 해제, 150개국 이상 글로벌 롤아웃
+
+같은 날(2026-12-10) Anthropic이 Claude Duet의 **대기자 명단(waitlist)을 해제**하고
+**150개국 이상**으로 서비스를 확대했다(Stripe 통합 발표와 같은 날).
+
+- **대상 요금제**: Pro·Max·Ultra·Team 구독자(출시 당시는 미국 Pro·Max 대기자 한정).
+- **미포함 지역**: EEA(유럽경제지역)·영국·스위스는 아직 롤아웃 진행 중.
+- **지원 플랫폼**: iPhone·Android·Mac·웹.
+- 기존 메모리·스킬을 그대로 상속하며, 가상머신 기반 클라우드 브라우저에서 작업을
+  계속한다는 기본 동작은 10-21 출시 당시와 동일.
+
+**판단**: 출시 2달 만에 "미국 한정 리서치 프리뷰"에서 "150개국 상시 제공"으로 전환된
+속도가 빠르다 — 같은 날 공개된 Stripe 통합(위 절)과 함께 보면, Anthropic이 Duet을
+대기 명단형 실험 제품에서 **상시 유료 구독 혜택**으로 빠르게 승격시켰다는 뜻이다.
+
 ## 출처
 
 - [9to5Google — Claude Duet is Anthropic's proactive AI agent](https://9to5google.com/2026/10/21/claude-duet-anthropic-ai-agent-waitlist/)
 - [9to5Mac — Anthropic takes on ChatGPT Dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/)
 - [Stripe Newsroom — Stripe and Anthropic help entrepreneurs run their business inside Claude Duet](https://stripe.com/en-sg/newsroom/news/anthropic-and-stripe) (2026-12-10)
+- [The Rundown AI — Anthropic opens Claude Duet to more than 150 countries (2026-12-10)](https://www.therundown.ai/news/claude-duet-global-rollout)
 - [Claude(@claudeai) 공식 발표](https://x.com/claudeai/status/2112984664256241837)
 - 관련: [[anthropic]] · [[2026-10-21-anthropic-draft-ipo-financials]] · [[2026-10-08-anthropic-claude-dashboards-motion-launch]]
-- raw: [[raw/2026-10/anthropic-claude-duet-launch]]
+- raw: [[raw/2026-10/anthropic-claude-duet-launch]] · [[raw/2026-12/claude-duet-global-rollout]]

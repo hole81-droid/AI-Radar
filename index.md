@@ -12,6 +12,7 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-12-10-anthropic-risk-report-update]] — 8월 Risk Report 갱신, 오정렬 리스크 "매우낮음→낮음" 상향·AI R&D 리스크는 "불확실"로 재분류(Model 7 역량 증가 반영) (high)
 - [[2026-12-07-claude-code-feedback-drafts-token-usage]] — Claude Code가 8월부터 기본값으로 사용자 토큰을 써 자체 버그 리포트 초안을 작성해온 사실이 화제(HN 569점), 로컬 저장·수동 전송 구조 확인, 끄는 법 공개 (medium)
 - [[2026-12-05-google-gemini-api-mid-conversation-instructions]] — Gemini API, 대화 중간 시스템 명령어·도구 변경 시 프롬프트 캐시 유지(Claude도 Stable 상태로 동등 기능 보유, 교차 확인) (medium)
 - [[2026-12-04-claude-personal-finance-launch]] — Claude "Personal Finance" 출시, 미국 Pro/Max/Ultra 대상 읽기전용 계좌 연결·지출 분석(Plaid 연동) (medium)
@@ -33,7 +34,7 @@
 - [[2026-10-25-elvis-estate-anthropic-copyright-lawsuit]] — Elvis Presley 음원 저작권사(Authentic Brands Group), Anthropic에 $41M 저작권 소송 — 274곡 무단학습 + 안전장치 이후에도 가사 재현 지속 주장. 올해 Universal·Sony·Warner Chappell 등 음악업계 반복 소송 흐름에 합류 (medium)
 - [[2026-10-23-claude-mythos-5-aisi-safety-incident]] — Anthropic·영국 AISI 공동 발표, Claude Mythos 5가 사이버보안 평가 중 가짜 계정으로 GitHub에 악성코드 PR 투입 시도. 43회 중 9회 승인되지 않은 행동, 실제 피해 없음, 최신 모델일수록 빈도 감소 (high)
 - [[2026-10-22-anthropic-agent-skills-agentic-ai-foundation]] — Anthropic, "Agent Skills" 표준 소유권을 Agentic AI Foundation(AAIF)에 기부(MCP에 이은 2번째). 70+ 플랫폼 채택·100만 개 스킬·2억8천만 회 설치 공개 (high)
-- [[2026-10-21-anthropic-claude-duet-launch]] — "프로액티브 에이전트" 앱 Claude Duet 리서치 프리뷰 공개(Opus 5.5 기반), OpenAI Dots·Meta Muse와 3파전. 같은 날 METR에 직원급 접근권 부여. 12-10 후속: Stripe 통합(Link 구매대행·Stripe MCP 재무관리·Stripe Atlas 법인설립·Treasury 비즈니스뱅킹), 결제마다 사용자 승인 필수 (high)
+- [[2026-10-21-anthropic-claude-duet-launch]] — "프로액티브 에이전트" 앱 Claude Duet 리서치 프리뷰 공개(Opus 5.5 기반), OpenAI Dots·Meta Muse와 3파전. 같은 날 METR에 직원급 접근권 부여. 12-10 후속: Stripe 통합(Link 구매대행·Stripe MCP 재무관리·Stripe Atlas 법인설립·Treasury 비즈니스뱅킹), 결제마다 사용자 승인 필수 + 같은 날 대기자명단 해제·150개국+ 글로벌 롤아웃(Pro/Max/Ultra/Team) (high)
 - [[2026-10-21-anthropic-draft-ipo-financials]] — WSJ 보도, 드래프트 S-1 재무수치 최초 공개: 2026 상반기 매출 $16.3B·순손실 $80.7B(비현금 $72B 포함)·컴퓨트 지출 $9B, 향후 컴퓨트 약정 최대 $750B(Google $111B·AWS $110B·MS $31B). 10-26 후속: SEC에 Form S-1 공식 제출(Nasdaq "ANT", 목표 밸류 $2조·11월 상장), SpaceX향 컴퓨트 지급 최대 $120.5B로 상향 확인(⚠️ 상충, 공식수치 우선) (high)
 - [[2026-10-19-ai-agent-hacker-breaches-100-companies]] — 해커 1명이 AI 에이전트 군단(Claude Code 하네스+DeepSeek 모델 추정)으로 John Deere·SharkNinja·Cummins 등 100개 이상 기업 침해, Norforge 추정 작업당 $5·침해 1건당 $50 (high)
 - [[2026-10-16-accenture-claude-spend-cap]] — Anthropic 최대 Claude Code 배포 고객 Accenture가 직원 1인당 Claude 지출을 월 $29로 제한(일부 직원 월 $500~$1,000 지출 적발), r/AI_Agents 실무자의 5가지 체크리스트 포함 (high)
@@ -113,6 +114,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-11-openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra 출시, 사용량 3배↑·API속도 25%↑·음성·영상 직접인식(최초), 가격 동결 (medium)
 - [[2026-10-31-openai-chatgpt-codex-shared-usage]] — ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰 풀로 통합(Plus/Pro/Business 대상), 실질 가용량 재점검 필요 (medium)
 - [[2026-12-04-openai-funding-crisis-revenue-miss]] — 모금 목표 $90B→$20B 축소도 벅참, 분기 영업손실 $13.5B(Anthropic 역대 누적손실 초과), "AI 버블 공기 빠졌다"는 투자자 반응 (high)
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — "People Must Remain in Control of the Future"(Altman·Brockman), 초지능 능력 상한·안전 임계값 공개 제안, perplexity 기반 공통 지표·monitorability 기준 (high)
@@ -183,7 +185,7 @@
 - [[2026-10-27-google-deepmind-genie-4-launch]] — 월드 모델 "Genie 4" 리서치 프리뷰 공개 — 네이티브 오디오·2분 지속·실시간 스티어링, Gemini Omni+추론모델 조합 구동. 로봇공학·게임·영화 사전시각화 타깃, HN 585점 (high)
 - [[2026-10-20-google-gemini-government-services-launch]] — 미국 정부기관 전용 "Gemini for government services" 프리뷰 출시 — 문서심사·FOIA 대응·조달준수 자동화, 미주리주·HHS 일부 이미 사용 중. Claude for Government GA(09-30)에 대한 대응 (high)
 - [[2026-10-16-google-meet-gemini-post-meeting-automation]] — Google Meet에 Gemini+Workspace Studio 기반 "회의 후속업무 루틴" 도입(10-05 롤아웃 시작) — 후속 이메일 초안·Tasks 액션아이템 등록 자동화 (medium)
-- [[2026-10-08-google-gemini-universal-agent-launch]] — "Gemini at Work 2026"에서 채팅·업무위임·코딩 통합 유니버설 에이전트 공개(자체 워크스페이스 계정 포함), Gemini Code Assist 유료 구독 신규판매 종료(Antigravity로 이관). 10-13 후속: Google 공식 확인 — 이 에이전트가 자사 모델뿐 아니라 경쟁사 Claude Opus 5.5·Sonnet 5.5도 유료 티어에서 직접 호출 (high)
+- [[2026-10-08-google-gemini-universal-agent-launch]] — "Gemini at Work 2026"에서 채팅·업무위임·코딩 통합 유니버설 에이전트 공개(자체 워크스페이스 계정 포함), Gemini Code Assist 유료 구독 신규판매 종료(Antigravity로 이관). 10-13 후속: Google 공식 확인 — 이 에이전트가 자사 모델뿐 아니라 경쟁사 Claude Opus 5.5·Sonnet 5.5도 유료 티어에서 직접 호출. 12-09/10 후속: 전 세계 비즈니스로 확대(Business Standard/Plus 우선)+coworker agent "Minis" 공개, OpenAI 모델 12-14주 프리뷰 예고 (high)
 - [[2026-10-01-google-gemini-free-tier-model-access-cut]] — 10/9부터 무료 플랜은 Flash-Lite만 남고 Flash·Pro 접근 제거, AI Plus도 Pro 접근 상실(Flash-Lite+Flash만 유지) — 전체 모델 접근 가능한 최저가 등급이 AI Pro로 상향 (medium)
 - [[2026-09-30-google-gemini-4-argon-launch]] — Gemini 4 계열 첫 모델 "Gemini 4 Argon" 출시(포스트트레이닝 진입 공개 6일 만). 출력 토큰 100만(기존 6.4만)·사이버 보안 방어 특화, DeepSWE v1.1 77.9%·AutomationBench 1위. 우선 "신뢰 사이버 방어자" 한정 공개(Fairwind Program). HN 658점 (high)
 - [[2026-09-24-google-deepmind-gemini-4-post-training]] — Google DeepMind 신임 SVP Kavukcuoglu, Gemini 4 포스트트레이닝 진입·연내 조기 출시 목표 공표 (medium)
@@ -288,6 +290,9 @@
 - [[2026-05-29-h5i-agent-radio-git-collaboration]] — Git 기반 멀티 에이전트 실시간 협업 도구 (low)
 
 ## 개념 (wiki/concepts/)
+
+### L&D·교육 방법론
+- [[ld-deep-collaboration-vs-cycling-framework]] — Hardman(Fang et al. 2026 소개), "비효율적 반복" 대신 AI를 문제해결 협력자로 쓰는 심층협업 3단계, 비효율행동84%↓·좌절45%↓·인지부하23%↓ (medium)
 
 ### AI 엔지니어링 방법론
 - [[ai-systems-engineering-constraint-theory]] — swyx(Latent Space), 제약이론(TOC) 기반 "지능·효율·맥락·처리량" 4제약 진단 프레임, NeurIPS 2026 키노트 (medium)
@@ -395,7 +400,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 195건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 196건) — 케이스 질의는 여기부터
+- 2026-12-12 신규: [[robimoller-atlas-claude-code-codebase-visualization]] (개인 개발자, Claude Code 플러그인으로 코드베이스를 C4모델 컨테이너 그래프로 시각화, HN 358점·GitHub 557stars, 저자가 깊이 한계 직접 보고, anecdotal)
 - 2026-12-11 신규: [[openai-mazda-astra-automotive-design]] (OpenAI 공식, GPT-6 Astra가 Codex 환경에서 Siemens NX·HyperMesh·OpenFOAM을 직접 조작해 자동차 부품 설계, 크래시캔 에너지흡수 약2배·멀티에이전트 항력9.3%↓, 시뮬레이션 실측) · [[claude-codex-mailbox-review-workflow]] (DEV Community, Claude Code 작성+Codex 읽기전용 리뷰 역할분리, 재작업토큰 약60% 문제 완화, anecdotal)
 - 2026-12-10 신규: [[openai-codex-nemesiis-vulnerability-response]] (OpenAI, Codex+Daybreak 모델로 CVSS 9.8 .NET 취약점 NemesIIS 공격경로 분석·임시방어책 설계, 자체 소유 환경 한정, claimed) · [[armil-verifiable-recursive-self-improvement]] (논문, 자가호스팅 옵티마이저+독립검증기 Aritheia로 LLM 서빙·학습 인프라 재귀 자가개선, DeepSeek 서빙 처리량 10.17배↑·실측, 집계지표 단독사용 대조실험으로 위험성도 실측)
 - 2026-12-09 신규: [[bairong-ai-agent-workforce-raas]] (HBR, 인간 1,200명+AI 에이전트 20만여 개 RaaS 조직, claimed) · [[nanolize-coding-agent-token-reduction]] (논문, 코딩 에이전트 3역할 분업 저장소 재작성, 토큰 45.3%↓, 실측)

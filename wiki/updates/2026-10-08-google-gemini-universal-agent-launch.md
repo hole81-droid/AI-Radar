@@ -60,6 +60,30 @@ and the model underneath it is a separate choice" — 즉 "어떤 에이전트�
 에이전트 플랫폼을 고를 때 "이 플랫폼이 어떤 모델까지 품을 수 있는가"가 구매 기준에
 추가될 수 있다.
 
+## 후속 (2026-12-09/10 추가) — 전 세계 비즈니스로 확대 + "Minis" coworker agent 공개
+
+Google Cloud가 2026-12-09 Gemini 업무 에이전트를 **전 세계 비즈니스**로 확대한다고
+발표했다.
+
+- **대상 고객(Workspace 플랜)**: 1차 — Business Standard·Business Plus 신규 가입자
+  (Workspace 및 독립형 앱). 2차 — Business Starter(독립형 앱만). 이후 몇 주 내
+  기존 적격 Business·Enterprise 고객까지 확대. **미포함**: Enterprise Starter·
+  Workspace for Education·개인 Google One 계정.
+- **Anthropic Claude 지원**: 관리자가 이미 활성화 가능(10-13 확인 사실 유지).
+- **OpenAI 지원 예고**: 2026-12-14 주부터 프리뷰 시작 — 정확한 날짜·모델·대상 고객은
+  아직 미정. 실현되면 하나의 에이전트 플랫폼에서 Google·Anthropic·OpenAI 3사 모델을
+  전부 선택할 수 있게 된다.
+- **신기능 "Minis"(전문화 AI 동료)**: 개인용은 개별 워크플로우를 지원하고, 팀용은
+  **자체 Workspace 계정**을 가진 coworker agent로 "온보딩·파이프라인 보고·출시 준비"
+  같은 반복 업무를 처리한다. 보안 기본값은 비공개(이메일·채팅·파일 접근 불가)이며
+  사용자가 필요한 자료만 선택적으로 공유한다 — 10-08 당시 공개한 "자체 이메일 주소를
+  가진 동료" 설계를 구체적인 제품 기능으로 구현한 것.
+
+**판단**: 2달 만에 "발표"에서 "전 세계 비즈니스 단계적 제공"으로 넘어간 속도가 빠르다.
+특히 "경쟁사 OpenAI 모델까지 같은 플랫폼에서 미리보기로 품겠다"는 예고는 10-13 기록한
+"에이전트(제품)와 모델(엔진)의 벤더 록인을 분리한다"는 전략을 한 단계 더 밀어붙인
+것이다.
+
 ## 출처
 
 - [TechCrunch — Google brings agentic AI to Gemini, starting with businesses (10-08)](https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/)
@@ -67,4 +91,7 @@ and the model underneath it is a separate choice" — 즉 "어떤 에이전트�
 - [Bloomberg — Google Launches 'Universal' Gemini AI Agent for Workplace (10-08)](https://bloomberg.com/news/articles/2026-10-08/google-launches-universal-gemini-ai-agent-for-workplace)
 - [aiweekly.co — Google Ends Gemini Code Assist Sales, Points Buyers to Antigravity](https://aiweekly.co/alerts/google-ends-gemini-code-assist-sales-points-buyers-to-antigravity)
 - [Futurum — Google Collapses Enterprise AI Into a Single Gemini Agent at Gemini at Work 2026](https://futurumgroup.com/insights/google-collapses-enterprise-ai-into-a-single-gemini-agent-at-gemini-at-work-2026/)
+- [The Rundown AI — Google expands Gemini work agent and previews Minis for teams (2026-12-09)](https://therundown.ai/news/google-gemini-work-agent-minis-workspace-expansion)
+- [betanews — Google opens Gemini agent to every business, adds minis (2026-12-10)](https://betanews.com/article/google-gemini-agent-every-business-minis/)
 - 관련: [[2026-10-09-anthropic-claude-managed-agents-dynamic-workflows]]
+- raw: [[raw/2026-12/google-gemini-agent-global-expansion-minis]]

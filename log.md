@@ -4252,3 +4252,75 @@ use-case와 중복 가능성 판단, 본문 미확인), ChatGPT/Codex Web 12-10 
 `gh pr create`·`gh auth status` 모두 이번 세션에서 승인 요구로 차단되어 실행 자체가 거부됨
 (권한 거부 패턴, 12-05~12-10 연속 반복). 브랜치 `scan/2026-12-11`은 origin에 푸시된 상태로
 남겨둠 — main에는 아직 병합되지 않음. ⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-12-11
+
+## [2026-12-12] scan | 항목 약 22건 스크리닝, 반영 7건
+
+공백 점검: 마지막 뉴스레터 2026-12-11 확인, 공백 없음. 호출자 지시에 따라 이번 세션은
+git 명령(pull/add/commit/push/PR) 없이 파일 반영만 수행 — 커밋·푸시·브랜치 처리는
+호출자가 담당.
+
+**확인한 소스**: 구루 1차 채널(Simon Willison RSS 12-11 "Unpatched critical
+vulnerabilities in orjson" 확인·신규 페이지화 대상 아님, Latent Space 12-10 "Inside
+Lovable" 인터뷰 확인·전략 인터뷰라 보류, Addy Osmani 09-14 정체·Lilian Weng 07-04
+정체·Karpathy 블로그 11-01 정체 지속)·HN 인물쿼리(karpathy·"Andrew Ng", points>50,
+신규 히트 없음)·AX LABS 블로그(최신 12-08 "OpenAI 서울 채용공고" 정체, 신규 없음)·
+L&D 3종(Josh Bersin 12-06 정체·Harvard Business Impact 12-11 "Where Leaders Turn
+Next" 웹비나 확인·McKinsey Insights RSS 제목 스크리닝)·경영 실증 6종 중 Hardman
+Substack(12-10 "From Task Delegation to Deep Collaboration" 신규, One Useful
+Thing·Exponential View·normaltech.ai는 신규 없음/화제성 자기평균 이하로 제외)·
+Papers with Code trending 30건(agent 태스크 다수 기존 반영분과 중복, 신규 2건
+"Can Coding Agents Build Search Engines?"·"REMORY" 모두 비재현형 벤치마크·연구
+논문으로 판단해 미반영)·HF Daily Papers 30건(전부 비디오/월드모델·ASR·벤치마크류,
+관심사 적합도 낮아 미반영)·공식 뉴스(Anthropic News WebFetch로 12-10 Risk Report
+갱신 확인, OpenAI·Google은 WebSearch로 교차확인)·HN 키워드 검색("Claude Code"·
+"Codex", points>20, 48h~)·YouTube 9채널 RSS 재확인(조코딩 12-11 2건 신규, AI
+Frontier Korea 마지막 EP126 12-06로 3일 창 벗어나 "신규 업로드 없음" 명시, 나머지
+7채널 정체/확인 생략)까지 훑었음. Reddit은 이번에도 시도하지 않음(12-08 세션의
+`rss.reddit.com` 리다이렉트+404/429 패턴이 해소됐는지 미확인 — HN으로 대체 커버).
+
+**반영 7건**:
+- use-case 신규 1건: [[robimoller-atlas-claude-code-codebase-visualization]] — 개인
+  개발자 Robi Möller의 Claude Code 플러그인 Atlas, 코드베이스를 C4모델 컨테이너
+  그래프로 시각화. HN front page #4(358점·103댓글)·GitHub 557 stars, 저자가 직접
+  "에이전트 루프 같은 깊은 질문엔 시각화가 얕다"는 한계를 보고(anecdotal·prototype).
+  case-catalog.md·index.md 교차링크 갱신(195→196건).
+- concept 신규 1건: [[ld-deep-collaboration-vs-cycling-framework]] — Hardman이
+  소개한 Fang et al.(2026) 연구, AI를 "협력자"로 대하는 심층협업 3단계가 "비효율적
+  반복" 대비 비효율행동 84%↓·좌절감 45%↓·인지부하 23%↓. 기존
+  [[ld-delegate-collaborate-own-framework]](무엇을 맡길까)와 짝으로 교차링크.
+- update 신규 1건: [[2026-12-10-anthropic-risk-report-update]] — Anthropic 8월
+  Risk Report 갱신, 오정렬 파국적 리스크 "매우낮음→낮음" 상향(Model 7 역량 반영)·
+  AI R&D 자동화 리스크는 "불확실"로 재분류. players/anthropic.md·timeline·index 갱신.
+- update 신규 1건: [[2026-12-11-openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra 출시,
+  Plus/Pro/Business 사용량 3배↑·API속도 25%↑·음성·영상 직접인식 최초, 가격 동결.
+  players/openai.md·tools/chatgpt.md·index 갱신.
+- update 후속 2건(기존 페이지 갱신, 중복 생성 안 함): [[2026-10-21-anthropic-claude-duet-launch]]
+  에 12-10 대기자명단 해제·150개국+ 글로벌 롤아웃(Pro/Max/Ultra/Team) 절 추가 ·
+  [[2026-10-08-google-gemini-universal-agent-launch]]에 12-09/10 전세계 비즈니스
+  확대+coworker agent "Minis" 공개+OpenAI 모델 12-14주 프리뷰 예고 절 추가.
+  tools/gemini.md·timeline·index 동기화.
+- 뉴스레터만 반영 1건: "Claude가 가짜 언어로 사고를 숨겼다"는 X발 HN 토론(509점) —
+  Anthropic 1차 발표문 미확인·HN 내부에도 회의론 공존이라 별도 위키 페이지 없이
+  커뮤니티 화제로만 기록.
+- newsletter/2026-12-12.md 생성 — 업무적용Case 1(Atlas)·빅뉴스 4(Gemini 에이전트
+  확대·Anthropic 리스크 등급·Duet 글로벌 롤아웃·GPT-6.3 Astra)+Hardman 연구 1·
+  커뮤니티 1(Claude 가짜언어 논쟁)·YouTube 2(조코딩 SVG 오픈소스·웹사이트 디자인
+  클론 스킬, 후자는 숏폼 설명란 부실로 세부 미확인 명시)+노정석 채널 신규없음 명시.
+
+**스크리닝만 하고 미반영**: Papers with Code "Can Coding Agents Build Search
+Engines?"(Search-Engine Bench 벤치마크 논문, 재현 가능한 기법이 아니라 평가셋
+공개)·"REMORY"(신경망 메모리 압축, 학습 필요해 비재현)·Harvard Business Impact
+"Where Leaders Turn Next" 웹비나(2026 Global Leadership Study 캠페인 재탕 가능성 +
+홍보성 웹비나라 구체 수치 확인 불가)·Latent Space "Inside Lovable" 인터뷰(전략
+인터뷰, 재현 가능한 기법 아님)·McKinsey Insights RSS 제목(People/Talent 계열
+신규 없음, "The more AI can do, the more purpose matters" 등은 날짜 미확인)·
+Dario Amodei Time 誌 "2026 Person of the Year" 선정(인물 동향이나 영입·이탈·
+전략변화에 해당 안 함, 뉴스레터에도 미반영)·Tom Brown(Anthropic 공동창립자) 개인
+주식 기부 발표(개인 선행, AX/course 관심사 밖으로 판단)·조코딩 "좋은 웹사이트
+디자인 클론 스킬" 숏폼(설명란이 보일러플레이트뿐이라 업무 적용 Case 승격 보류,
+YouTube 픽으로만 반영).
+
+**업무 적용 Case가 1건으로 적은 날**: 국내 AX 블로그·YouTube 9채널·Papers with
+Code·HF Daily Papers·경영 실증 6종을 모두 훑었으나 "구체적 도구+자동화 업무+방법+
+수치"를 전부 갖춘 후보가 Atlas 외에는 나오지 않음 — 억지로 채우지 않고 빅뉴스·
+개념 페이지로 분산 반영.
