@@ -73,6 +73,8 @@ uses: [course, ax]
 - [[anthropic-claude-code-team-pr-review-automation]] — Claude Code로 subagents+skills를 활용해 PR 코드리뷰·위험기반 인간 승인을 수행 → 되돌리기율 40%+↓, 1회 통과율 65%→78%, 평균 리뷰 라운드 2.08→1.32 (실측, Anthropic 자사)
 - [[momo5502-ai-agents-game-decompilation]] — Claude Code+Codex CLI로 mcp+cli-pipeline(바이트매칭 검증 루프)을 활용해 레거시 게임 바이너리 디컴파일을 수행 → 함수 99% 복원·83% 바이트 완전일치, 약 6,000억~7,000억 토큰 (실측, 개인 프로젝트)
 - [[liao-agents-documentation-not-memory]] — Claude Code·Codex 등 코딩 에이전트에 second-brain 방식 구조화 마크다운 문서 워크플로(Operator Memory, 오픈소스)를 붙여 세션 간 지식 유지를 수행 → RAG 기반 메모리 플러그인의 5가지 구조적 결함을 문서화 체계로 대체 (정량 비교 미실측, anecdotal)
+- [[openai-mazda-astra-automotive-design]] — Codex 위 GPT-6 Astra(subagents+cli-pipeline)로 Siemens NX·HyperMesh·OpenFOAM CAD/CFD 툴체인을 직접 조작해 자동차 부품 설계·공기역학 최적화를 수행 → 크래시 캔 에너지흡수 약 2배, 멀티에이전트 4팀 전차량 항력 9.3%↓ (OpenAI 실측, 시뮬레이션 기준, pilot)
+- [[claude-codex-mailbox-review-workflow]] — Claude Code(작성)·Codex(읽기전용 리뷰, cli-pipeline+subagents)로 로컬 메일박스 핸드오프를 활용해 1인 개발 작성-리뷰 분리를 수행 → 재작업 사이클 토큰의 약 60% 낭비 문제를 조기 발견으로 완화 (1인 실측, prototype)
 - [[sphinx-ai-code-understanding-hook]] — Claude Code·Codex 등 코딩 에이전트에 pre-push git hook(hooks+cli-pipeline)을 붙여 AI가 쓴 코드에 대한 머지 전 이해도 검증(diff 기반 질문)을 수행 → 1분 설치, 정량 성과 미확인(demo 단계) (anecdotal)
 - [[claude-code-goal-routines-nightly-quality]] — Claude Code로 /goal+cron을 활용해 야간 코드 품질 점검·보고서 작성을 수행 → 완전 무인 정기 실행 (수치 미확인)
 - [[codex-automations-scheduled-maintenance]] — Codex Automations로 예약 실행+워크트리 격리를 활용해 정기 유지보수 업무를 수행 → 무인 반복 실행 (수치 미확인)
@@ -636,3 +638,15 @@ Remotion/Whisper/HyperFrames/Higgsfield 체인으로 영상편집 6단계 자동
 에세이는 특정 업무자동화 사례가 아니라 각각 update·concept 페이지로 반영. Mistral Vibe
 HN 평가(복잡한 코딩은 Opus가 우위, 하네스 품질 불만)와 암호학 공동성명 후속 커뮤니티
 추측(ecdlp.live 등)은 기존 update 페이지에 후속 절로만 추가.*
+
+*2026-12-11 추가(193→195건): [[openai-mazda-astra-automotive-design]](OpenAI 공식 사례,
+GPT-6 Astra가 Codex 환경에서 CAD/CFD 툴을 직접 조작해 자동차 부품 설계, 시뮬레이션
+기준 실측)·[[claude-codex-mailbox-review-workflow]](DEV Community, 작성-리뷰 역할
+분리 1인 사례, anecdotal) 2건 신규. Papers with Code trending의 "MiniMax Code"(Claude
+Code 동급 품질 57% 적은 토큰)·Anthropic 자체 "Unhobbling Agent Harnesses"(시스템
+프롬프트 80%+ 제거, 비용 실측)는 재현 가능한 업무 자동화 "사례"가 아니라 하네스 설계
+원칙 확인이라 [[freehand-minimal-agent-harness-benchmark]] 후속 절로 반영(use-case
+미승격). 같은 trending의 "HarnessTax"(arXiv:2612.05657)는 2026-09-16에 이미 페이지화된
+동일 연구([[harnesstax-coding-agent-harness-cost-benchmark]])의 재상정으로 판단해 중복
+제외. "Nanolize Code with Agents"·"Introducing Theta"는 우리 관심사(에이전트 업무
+자동화) 대비 신규성·적합도가 낮아 스크리닝만 하고 미반영.*

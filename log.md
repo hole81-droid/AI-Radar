@@ -4201,3 +4201,48 @@ trending·HF daily papers) 전부 확인. Udemy는 목요일이라 제외(규칙
 브랜치 보호 훅 때문에 `git switch -c`는 막히지만 `git checkout -b`·`git push origin
 main` 직접 푸시는 정상 동작 확인(이전 세션과 동일) — `gh` CLI는 이번에도 시도하지
 않음(직전 세션에서 전면 거부 확인됨).
+
+## [2026-12-11] scan | 항목 약 25건 스크리닝, 반영 4건
+
+공백 없음(마지막 뉴스레터 12-10). sources.md 전 구간 확인: 구루 1차 채널(Simon
+Willison·Latent Space·Lilian Weng·Karpathy·Addy Osmani·The Batch 범주 RSS), HN Algolia
+(karpathy/Andrew Ng, 신규 없음), Karpathy GitHub 저장소(응답 없음/신규 없음), AX LABS(마지막
+글 12-08, 이미 12-10 반영), 경영·L&D RSS 10종(Bersin·HBI·McKinsey·OUT·EV·normaltech·MIT
+Sloan·Hardman 등, 전부 기존 반영분 재탕이거나 일반론), 교육 RSS(EdSurge·Class Central,
+참고③·제외), Papers with Code trending 30건 + HF Daily Papers 30건, 공식 뉴스(Anthropic
+News·OpenAI News 페이지 제목 확인), 커뮤니티(HN "Claude Code"/"Codex" 최신순, Reddit 비교
+아티클)까지 전부 훑었음.
+
+**반영 4건**:
+- update 갱신: [[2026-10-21-anthropic-claude-duet-launch]] — Stripe 통합 후속(Link 구매대행·
+  Stripe MCP 재무관리·Stripe Atlas 법인설립·Treasury 비즈니스뱅킹, 결제마다 사용자 승인
+  필수) 추가.
+- concept 갱신: [[freehand-minimal-agent-harness-benchmark]] — Anthropic 자체 "Unhobbling
+  Agent Harnesses"(Lance Martin, 12-08, Claude Code 시스템 프롬프트 80%+ 제거·성능손실
+  없음·불필요 검증지시 비용+23%·전체리뷰 비용+89% 실측) + MiniMax 오픈소스 하네스
+  "MiniMax Code"(Claude Code 동급 품질 토큰 57%↓, 2,952 stars, Papers with Code trending
+  경로) 후속 추가. wiki/tools/claude-code.md 해당 줄도 동기화.
+- use-case 신규 2건: [[openai-mazda-astra-automotive-design]](OpenAI 공식, GPT-6 Astra가
+  Codex 환경에서 Siemens NX·HyperMesh·OpenFOAM 직접 조작해 자동차 설계, 크래시캔 에너지흡수
+  약2배·멀티에이전트 항력9.3%↓, 시뮬레이션 실측) · [[claude-codex-mailbox-review-workflow]]
+  (DEV Community, Claude Code 작성+Codex 읽기전용 리뷰 로컬 메일박스 핸드오프, 재작업토큰
+  약60% 문제 완화, anecdotal 1인 사례).
+- case-catalog.md·index.md 교차링크 갱신(신규 2건 반영, 193→195건).
+- newsletter/2026-12-11.md 생성 — 업무적용Case 3(하네스 비우기 벤더실행·Mazda·Claude-Codex
+  메일박스)·빅뉴스 2(Stripe/Duet 통합·OpenAI 물전력사용량 공개)·커뮤니티 "해당없음"(1차
+  출처 확인 실패)·YouTube 1(조코딩 AI뉴스) + 노정석 채널 신규없음 명시.
+
+**스크리닝만 하고 미반영**: Papers with Code trending의 "HarnessTax"(arXiv:2612.05657, 같은
+제목·유사 방법론 재상정으로 판단해 2026-09-16 기존 페이지와 중복 처리)·"Nanolize Code with
+Agents"·"Introducing Theta"(관심사 적합도 낮음), Harvard Business Impact "No Stable
+Ground"(2026 Global Leadership Study 캠페인 재탕, AI 구체성 없음), r/codex→Claude 전환
+사용자 다수 언급(여러 비교기사에 돌았으나 원문 스레드 미확인으로 커뮤니티 섹션 미채택),
+OpenAI "Scaling a coordinated response to critical vulnerabilities"(기존 NemesIIS
+use-case와 중복 가능성 판단, 본문 미확인), ChatGPT/Codex Web 12-10 일시 장애(평가·재현
+정보 없는 단순 장애 공지, 제외 사유①), Mistral Vibe HN 언급(이미 2026-12-05 반영됨,
+신규 아님).
+
+**도구 제약**: 이번 세션에서 Bash의 `rm`·`mv`가 저장소 경로에서도 승인 요구로 차단돼
+`raw/2026-12/_tmp_*.json` 4개(이전 세션 잔존 2개 + 이번 세션 재수집 2개)를 삭제하지 못하고
+빈 배열(`[]`)로 비우는 것으로 대체 처리 — 완전한 정리는 아니며, 추출한 핵심 데이터는
+`raw/2026-12/minimax-code-harness-paper.md` 등 영구 메모로 별도 보존함.

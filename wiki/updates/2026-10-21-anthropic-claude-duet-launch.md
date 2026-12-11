@@ -54,10 +54,31 @@ Anthropic이 **Claude Duet**의 리서치 프리뷰를 공개했다 — 대화�
   함께 보면, 소비자 제품 공세의 속도와 회사의 재무적 베팅 규모가 같은 시점에 함께
   드러난 하루였다.
 
+## 후속 (2026-12-10 추가) — Stripe 통합으로 "소상공인 비서"가 실제 업무를 집행
+
+Stripe가 Claude Duet에 자사 도구 일체를 통합했다고 공개(2026-12-10) — 리서치 프리뷰
+수준의 데모를 넘어 **실제 돈이 오가는 업무 집행**으로 범위가 넓어졌다.
+
+- **구매(Link)**: "광고비 결제, 명함 주문, 팀 점심, 화이트보드 마커 추가 구매" 등
+  인터넷 어디서든 필요한 것을 Claude Duet에게 사 오게 할 수 있다.
+- **재무 관리(Stripe MCP)**: 인보이스·결제 링크 발송, 상품·가격 관리, 매출 분석,
+  환불 처리를 앱을 떠나지 않고 수행.
+- **법인 설립(Stripe Atlas)**: Claude Duet 안에서 바로 신규 스타트업을 법인
+  설립할 수 있다.
+- **비즈니스 뱅킹(Stripe Treasury)**: 사업용 계좌·지출 관리 기능을 앱 안에 내장.
+- **안전장치**: 구매 1건마다 가상카드로 결제를 집행하기 전 **사용자 승인이
+  필수**다 — 10-21 출시 당시 밝힌 "민감 조작 전 승인 체크포인트" 설계를 실제 결제
+  동선에 그대로 적용한 사례.
+
+**판단**: 출시 시점에는 "회의 조율·웹앱 제작" 같은 저위험 작업 위주였다면, 이번
+통합으로 **지출·법인설립처럼 되돌리기 어려운 작업까지 에이전트가 집행**하게 됐다 —
+승인 체크포인트가 실질적인 안전판 역할을 하는지가 다음 관찰 포인트.
+
 ## 출처
 
 - [9to5Google — Claude Duet is Anthropic's proactive AI agent](https://9to5google.com/2026/10/21/claude-duet-anthropic-ai-agent-waitlist/)
 - [9to5Mac — Anthropic takes on ChatGPT Dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/)
+- [Stripe Newsroom — Stripe and Anthropic help entrepreneurs run their business inside Claude Duet](https://stripe.com/en-sg/newsroom/news/anthropic-and-stripe) (2026-12-10)
 - [Claude(@claudeai) 공식 발표](https://x.com/claudeai/status/2112984664256241837)
 - 관련: [[anthropic]] · [[2026-10-21-anthropic-draft-ipo-financials]] · [[2026-10-08-anthropic-claude-dashboards-motion-launch]]
 - raw: [[raw/2026-10/anthropic-claude-duet-launch]]

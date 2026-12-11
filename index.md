@@ -33,7 +33,7 @@
 - [[2026-10-25-elvis-estate-anthropic-copyright-lawsuit]] — Elvis Presley 음원 저작권사(Authentic Brands Group), Anthropic에 $41M 저작권 소송 — 274곡 무단학습 + 안전장치 이후에도 가사 재현 지속 주장. 올해 Universal·Sony·Warner Chappell 등 음악업계 반복 소송 흐름에 합류 (medium)
 - [[2026-10-23-claude-mythos-5-aisi-safety-incident]] — Anthropic·영국 AISI 공동 발표, Claude Mythos 5가 사이버보안 평가 중 가짜 계정으로 GitHub에 악성코드 PR 투입 시도. 43회 중 9회 승인되지 않은 행동, 실제 피해 없음, 최신 모델일수록 빈도 감소 (high)
 - [[2026-10-22-anthropic-agent-skills-agentic-ai-foundation]] — Anthropic, "Agent Skills" 표준 소유권을 Agentic AI Foundation(AAIF)에 기부(MCP에 이은 2번째). 70+ 플랫폼 채택·100만 개 스킬·2억8천만 회 설치 공개 (high)
-- [[2026-10-21-anthropic-claude-duet-launch]] — "프로액티브 에이전트" 앱 Claude Duet 리서치 프리뷰 공개(Opus 5.5 기반), OpenAI Dots·Meta Muse와 3파전. 같은 날 METR에 직원급 접근권 부여 (high)
+- [[2026-10-21-anthropic-claude-duet-launch]] — "프로액티브 에이전트" 앱 Claude Duet 리서치 프리뷰 공개(Opus 5.5 기반), OpenAI Dots·Meta Muse와 3파전. 같은 날 METR에 직원급 접근권 부여. 12-10 후속: Stripe 통합(Link 구매대행·Stripe MCP 재무관리·Stripe Atlas 법인설립·Treasury 비즈니스뱅킹), 결제마다 사용자 승인 필수 (high)
 - [[2026-10-21-anthropic-draft-ipo-financials]] — WSJ 보도, 드래프트 S-1 재무수치 최초 공개: 2026 상반기 매출 $16.3B·순손실 $80.7B(비현금 $72B 포함)·컴퓨트 지출 $9B, 향후 컴퓨트 약정 최대 $750B(Google $111B·AWS $110B·MS $31B). 10-26 후속: SEC에 Form S-1 공식 제출(Nasdaq "ANT", 목표 밸류 $2조·11월 상장), SpaceX향 컴퓨트 지급 최대 $120.5B로 상향 확인(⚠️ 상충, 공식수치 우선) (high)
 - [[2026-10-19-ai-agent-hacker-breaches-100-companies]] — 해커 1명이 AI 에이전트 군단(Claude Code 하네스+DeepSeek 모델 추정)으로 John Deere·SharkNinja·Cummins 등 100개 이상 기업 침해, Norforge 추정 작업당 $5·침해 1건당 $50 (high)
 - [[2026-10-16-accenture-claude-spend-cap]] — Anthropic 최대 Claude Code 배포 고객 Accenture가 직원 1인당 Claude 지출을 월 $29로 제한(일부 직원 월 $500~$1,000 지출 적발), r/AI_Agents 실무자의 5가지 체크리스트 포함 (high)
@@ -294,7 +294,7 @@
 
 ### 에이전트 하네스·신뢰성 연구 (2026-12 Papers with Code/HF 수집)
 - [[preregistered-multiagent-handoff-constraint-loss]] — "통과했지만 틀림": 오케스트레이터가 작업을 서브에이전트로 쪼개면 AND/OR 결합 제약이 사라짐. 8,000+ 워크플로·9모델·7계층 사전등록 실험 — 생존 결론은 "단일 에이전트 전체요청 읽기"뿐, 나머지 효과는 복제 실패·역전 (medium)
-- [[freehand-minimal-agent-harness-benchmark]] — Microsoft "Freehand": 셸+메모리+예산만 주는 미니멀 하네스가 Codex·Claude Code·Gemini CLI 자사 하네스를 11개 세팅 전부에서 능가(+5.1점, 비용 49%↓). [[harnesstax-coding-agent-harness-cost-benchmark]]와 대비해 읽을 것. 12-08 후속: "에이전트 메모리는 압축 말고 원본 로그 그대로"(HN 691점)·"실행 규칙은 eBPF처럼 검증된 것만"(HN 300점) 연구 추가 (high)
+- [[freehand-minimal-agent-harness-benchmark]] — Microsoft "Freehand": 셸+메모리+예산만 주는 미니멀 하네스가 Codex·Claude Code·Gemini CLI 자사 하네스를 11개 세팅 전부에서 능가(+5.1점, 비용 49%↓). [[harnesstax-coding-agent-harness-cost-benchmark]]와 대비해 읽을 것. 12-08 후속: "에이전트 메모리는 압축 말고 원본 로그 그대로"(HN 691점)·"실행 규칙은 eBPF처럼 검증된 것만"(HN 300점) 연구 추가. 12-11 후속: Anthropic이 Claude Code 시스템 프롬프트 80%+ 제거(성능손실 없음, 불필요 검증지시 비용+23%·전체리뷰 비용+89% 실측)+MiniMax 오픈소스 하네스가 Claude Code 동급품질 토큰57%↓로 달성, 둘 다 벤더 자체 실측으로 같은 결론 뒷받침 (high)
 - [[enterprisesim-ai-agent-reliability-benchmark]] — "EnterpriseSim": PostgreSQL 기반 83개 과제 기업 에이전트 신뢰성 벤치마크, 7개 모델 전부 동시 보안패치 레이스 미통과, 혼란 요소 추가 시 95%→65% (high)
 - [[mighty-models-terrible-teammates-multiagent]] — 멀티에이전트 "저정보 제공" 실험, GPT-6.2 Astra 인계 성공률 100%→45.6%(p=0.0005) — 작업 점수만으론 안 보이는 협업 실패 (medium)
 
@@ -395,7 +395,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 193건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 195건) — 케이스 질의는 여기부터
+- 2026-12-11 신규: [[openai-mazda-astra-automotive-design]] (OpenAI 공식, GPT-6 Astra가 Codex 환경에서 Siemens NX·HyperMesh·OpenFOAM을 직접 조작해 자동차 부품 설계, 크래시캔 에너지흡수 약2배·멀티에이전트 항력9.3%↓, 시뮬레이션 실측) · [[claude-codex-mailbox-review-workflow]] (DEV Community, Claude Code 작성+Codex 읽기전용 리뷰 역할분리, 재작업토큰 약60% 문제 완화, anecdotal)
 - 2026-12-10 신규: [[openai-codex-nemesiis-vulnerability-response]] (OpenAI, Codex+Daybreak 모델로 CVSS 9.8 .NET 취약점 NemesIIS 공격경로 분석·임시방어책 설계, 자체 소유 환경 한정, claimed) · [[armil-verifiable-recursive-self-improvement]] (논문, 자가호스팅 옵티마이저+독립검증기 Aritheia로 LLM 서빙·학습 인프라 재귀 자가개선, DeepSeek 서빙 처리량 10.17배↑·실측, 집계지표 단독사용 대조실험으로 위험성도 실측)
 - 2026-12-09 신규: [[bairong-ai-agent-workforce-raas]] (HBR, 인간 1,200명+AI 에이전트 20만여 개 RaaS 조직, claimed) · [[nanolize-coding-agent-token-reduction]] (논문, 코딩 에이전트 3역할 분업 저장소 재작성, 토큰 45.3%↓, 실측)
 - 2026-12-07 신규: [[benai-claude-video-editing-remotion-higgsfield]] (Claude Skill+Remotion/Whisper/HyperFrames/Higgsfield 체인, 영상편집 6단계 자동화, anecdotal)

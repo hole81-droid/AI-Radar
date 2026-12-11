@@ -94,6 +94,34 @@ Freehand의 "통제를 줄여라"는 결론이 나온 지 일주일 만에, 같�
 쪽이다. 즉 **"읽고 판단하는 영역"은 모델에 맡기고, "집행·안전 메커니즘을 건드리는
 영역"은 검증된 틀 안에 가두라**는 하나의 설계 원칙으로 통합해 읽을 수 있다.
 
+## 후속 (2026-12-11 추가) — 벤더 자신이 "통제를 줄여라"를 실행에 옮긴 두 사례
+
+같은 주제가 연구 바깥에서도 실측으로 확인됐다. 하나는 Anthropic이 자사 Claude Code에, 다른 하나는
+MiniMax가 공개한 오픈소스 하네스에 직접 적용한 사례다.
+
+1. **Anthropic, Claude Code 시스템 프롬프트 80%+ 제거(2026-12-08, Lance Martin, "Unhobbling Agent
+   Harnesses")** — Claude Code 팀은 과거 모델의 한계를 보완하려 넣었던 지시문(검증 의례,
+   강제 리뷰 단계, 하위 에이전트로의 강제 위임, 대문자 강조어 등)이 **최신 모델에서는 오히려
+   비용만 늘린다**는 것을 확인하고 제거했다 — 코딩 평가에서 **측정 가능한 성능 손실 없이**
+   시스템 프롬프트의 80% 이상을 걷어냈다. 실측 비용 데이터: "매번 검증하라"는 지시는 정확도
+   개선 없이 티켓당 비용을 **23%** 높였고, "모든 툴 호출을 리뷰어가 검사"하게 하는 규칙은
+   정확도 개선 없이 비용을 **약 89%** 높였다. 결론 인용: "이전 모델에 딱 맞던 하네스가 새
+   모델에는 과잉 제약이 된다." Microsoft의 Freehand 접근("셸·자체 메모리·예산만 주고 나머지는
+   모델이 결정하게 하라")을 직접 인용하며 같은 원칙으로 정리했다.
+2. **MiniMax, 오픈소스 하네스 "MiniMax Code" 공개(2026-12-08, arXiv:2612.13801, GitHub
+   2,952 stars)** — 같은 M4 체크포인트를 8개 주요 코딩 하네스에 태워 230개 과제로 비교했더니
+   **최상위권 점수는 수렴하지만 과제당 토큰 비용은 거의 3배까지 벌어진다**는 것을 확인(이
+   페이지의 HarnessTax·Freehand 결론과 같은 방향). MiniMax Code는 토큰 효율(2차 컨텍스트
+   재읽기 제거)·주의 효율(비동기 모델 조율로 다중 윈도우 감시 부담 해소)·레버리지 효율(재사용
+   가능한 Skill·플러그인 패키징) 3개 층위를 설계해 **Claude Code와 동급 품질을 57% 적은
+   토큰(과제당 비용 절반 이하)으로 달성** — 토큰당 품질 기준 Pareto 프런티어에 올랐다고 주장
+   하며 MIT 라이선스로 공개했다.
+
+**판단**: 두 사례 모두 "모델이 강해질수록 하네스의 사전 설계(지시문·강제 검증 단계)는 비용만
+늘리는 과잉 제약이 된다"는 Freehand의 핵심 주장을 **연구가 아니라 실제 제품·오픈소스로** 뒷받침한다.
+다만 MiniMax Code의 "57% 절감"은 회사 자체 발표(동일 모델 조건)이고, Anthropic의 23%/89% 비용
+증가 수치도 Anthropic 자체 테스트라 — 독립 재현은 아직 없다는 점은 구분해 읽을 것.
+
 ## 출처
 
 - [arXiv:2612.02442 — Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)
@@ -102,3 +130,6 @@ Freehand의 "통제를 줄여라"는 결론이 나온 지 일주일 만에, 같�
 - [[raw/2026-12/freehand-agent-harness-paper]]
 - [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) (HN 691점) · [[raw/2026-12/bitter-lesson-agent-memory]]
 - [Agent Harnesses Need Their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) (HN 300점) · [[raw/2026-12/agent-harnesses-need-their-ebpf]]
+- [Unhobbling Agent Harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) (Lance Martin, 2026-12-08)
+- [arXiv:2612.13801 — MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801) · [GitHub — minimax-ai/minimax-code](https://github.com/minimax-ai/minimax-code) (2,952 stars)
+- Papers with Code trending API (2026-12-11 수집, `paper_age_days`:2)
