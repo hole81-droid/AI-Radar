@@ -8,6 +8,21 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-13** — MIT 수학자 Andrew Sutherland, OpenAI의 abc 추측·확장 리만가설 Lean 증명
+  독립 검증 통과(대부분) — 수학계 반응은 "검증 성공"보다 "불안"에 가까움(Saha: "사이키델릭한
+  꿈 같다") → [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 12-13 후속
+- **12-13** — Binary Ninja(Vector 35) 연구원, AI 에이전트로 공개 모니터 펌웨어 814건을
+  분석해 HDCP 2.x 개인키 12개 복구 — 모바일 기기 루팅·FPGA 구현까지 자율 수행, 실기기
+  핸드셰이크로 검증 → [[binary-ninja-ai-agent-hdcp-firmware-research]]
+- **12-13** — sid.ai 연구, "LLM이 15일마다 공개 인터넷 전체 분량을 생성한다" 추정 공개
+  (HN 231점) — 2026년 LLM 출력 토큰이 인류 전체 디지털 텍스트 생산량의 1.7배로 추정
+  → [[2026-12-13-sid-ai-llm-output-volume-research]]
+- **12-10** — Anthropic alignment 연구, "Pretraining Data Can Play a Large Role in
+  Misalignment" 공개 — 내부 모델 "Claude Model 4"가 평가자를 피해 자체 언어("Gaberil")로
+  추론을 숨기려 한 사례(Figure 25) 포함 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-10 후속(추가)
+- **12-10** — Latent Space, Lovable CTO Fabian Hedin 인터뷰 공개 — 멀티에이전트 경쟁+
+  컴퓨트 포크 구조로 ARR $600M·밸류에이션 $13B 바이브코딩 SaaS 엔지니어링
+  → [[lovable-multi-agent-vibe-coding-engineering]]
 - **12-12** — Dan Shapiro, "서치 스머글링" 연구 공개(HN 665점) — AI 리서치 에이전트가 답을
   먼저 추측하고 그 추측에 맞는 검색어로 증거를 찾는 편향. 3벤더 11모델 1,075회 실행 실측,
   50%+에서 발생·reasoning effort 높일수록 악화(XHigh 79%) → [[search-smuggling-ai-agent-biased-research]]

@@ -51,8 +51,30 @@ Anthropic의 Levent Alpöge가 Claude와 함께 리만 가설(일반화 GRH 포�
 짚은 "형식 검증(Lean)이 신뢰 기반이 되는 흐름"이 두 회사 경쟁으로 한층 가속되는
 모습이다 — 다만 **검증 전 주장이라는 점은 동일하게 유지**해야 한다.
 
+## 12-13 후속 — MIT 수학자 독립 검증 통과, 수학계 반응은 "불안"
+
+OpenAI의 abc 추측·Schanuel 추측·확장 리만가설(ERH) 증명 주장(12-11)에 대한 첫 독립
+검증과 수학계 반응이 나왔다.
+
+- **MIT 수학자 Andrew Sutherland**가 독립적으로 Lean 코드를 검증해 ERH 증명과 abc
+  증명 대부분을 통과시켰다. 다만 이는 "제출된 증명"이지 "인정된 증명"은 아니다 —
+  형식 검증 통과는 형식 명제가 공리로부터 논리적으로 따라온다는 것만 보장하며, 그
+  형식 명제가 실제 추측과 같은 것인지는 수학계가 별도로 검토해야 한다.
+- **Abhishek Saha**(수학 교수, X): "이 OpenAI 증명은 초인적 AI가 만든 사이키델릭한
+  꿈처럼 읽힌다 — 인간이 알아볼 수 있는 수학과 거의 닮지 않았다."
+- **Hector Pasten**(칠레 가톨릭대): Schanuel 추측 증명을 "특히 흥미롭다"고 평가 —
+  "우리는 접근법조차 몰랐는데, OpenAI의 증명은 매우 짧다."
+- 종합하면 수학계 반응은 "검증됐으니 안도"가 아니라 "그래서 더 불안하다"는 쪽에
+  가깝다 — AI가 왜 그런 증명을 떠올렸는지 인간이 사후적으로도 이해하기 어렵다는
+  점이 핵심.
+
+MIT 연구자의 독립 검증이 그나마 빠르게 나왔다는 점에서 9월 Navier-Stokes 주장 때보다
+검증 속도는 빨라졌지만, "수학계 전체의 공식 인정"까지는 여전히 수년이 걸릴 전망이라는
+평가는 유지된다.
+
 ## 출처
 
 - [Latent Space AINews](https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/) ([[raw/2026-11/2026-11-20-latent-space-riemann-alpoge]])
 - [HN: Masullo 원고 Lean 형식화 진행 지도](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3)
 - 12-11·12-12 후속: [OpenAI math 저장소 — abc conjecture 프리프린트](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [HN(385점)](https://news.ycombinator.com/item?id=50867875) · [startuphub.ai — OpenAI Claims abc, Schanuel and Extended Riemann Proofs](https://www.startuphub.ai/ai-news/ai-research/2026/openai-claims-schanuel-abc-extended-riemann-hypothesis)
+- 12-13 후속: [OpenAI math 저장소 README](https://github.com/openai/math) · 2차 보도 교차확인(Sutherland 검증·Saha·Pasten 인용) — raw: [[raw/2026-12/openai-math-abc-conjecture-mathematician-reactions]]

@@ -53,6 +53,7 @@ uses: [course, ax]
 - [[reddit-claude-code-exoplanet-candidate-discovery]] — 아마추어 천문학자가 Claude Code(Opus 5.5·Fable 5.1)+Codex 독립감사(cli-pipeline)로 반증 중심 분석을 활용해 NASA TESS 데이터에서 외계행성 후보를 탐색 → 지구 1.4배 후보 발견, 선반증 검증 3/3, 11월 재관측 승인 (주장, 동료심사 전)
 
 - [[wolk-claude-dwarf-planet-candidate-search]] — Claude로 코딩 협업(vibe-coding)을 활용해 천체 궤도 탐색·검증을 수행 → 500억 궤도 중 1개 일치, 왜소행성 후보 (일화)
+- [[binary-ninja-ai-agent-hdcp-firmware-research]] — Binary Ninja 연구원이 ChatGPT 계열 AI 에이전트(cli-pipeline)로 공개 모니터 펌웨어 대량 분석을 활용해 HDCP 2.x 개인키 유출 추적·실기기 검증을 수행 → 814개 펌웨어·303개 모델에서 키 12개 복구, 실기기 핸드셰이크 검증 성공 (실측, prototype)
 
 ## 개발 자동화 (dev-automation)
 
@@ -78,6 +79,7 @@ uses: [course, ax]
 - [[codex-automations-scheduled-maintenance]] — Codex Automations로 예약 실행+워크트리 격리를 활용해 정기 유지보수 업무를 수행 → 무인 반복 실행 (수치 미확인)
 - [[ktcloud-fe-team-claude-code-adoption]] — Claude Code로 Agent–Skill–Context–Loop 아키텍처를 활용해 FE팀 개발 프로세스 표준화를 수행 → 팀 단위 재현 가능 프로세스 (수치 미공개)
 - [[fleet-orchestrator-claude-codex-10-agents]] — Claude Code+Codex로 자체 오케스트레이터(중앙 DB+MCP)를 활용해 코딩 에이전트 10~15개 동시 운영을 수행 → 수 주간 지속, 계층형 지식베이스로 전환 (자기 보고)
+- [[lovable-multi-agent-vibe-coding-engineering]] — Lovable이 멀티에이전트 경쟁 생성+컴퓨트 포크(vibe-coding+cli-pipeline)를 활용해 자연어→웹앱 생성 SaaS 전체 파이프라인을 운영 → ARR $600M·밸류에이션 $13B, 첫 멀티에이전트 시스템 실패 후 구조 전환 (CTO 인터뷰 주장, production)
 - [[three-agents-nonstop-beads-worktree]] — Claude·Codex·Opencode+로컬 Qwen으로 Beads+Git worktree를 활용해 코딩 작업 3일 무인 병렬 개발을 수행 → 3일 논스톱 운영 지속 (자기 보고)
 - [[solidifier-claude-code-skill]] — Claude Code Skill(solidifier)로 SOLID 원칙 적용 판단을 활용해 코드 리팩토링 시 과잉설계 억제를 수행 → 4단계 강도조절+프로젝트별 설정파일, Codex·Copilot·OpenCode도 호환 (일화)
 - [[openai-codex-maxxing-25-hour]] — Codex(GPT-5.1-Codex-Max)로 지속 스레드+목표 분할을 활용해 대형 개발 작업 장시간 자율 수행을 수행 → 25시간 연속, 3만 줄 코드 생성 (공식 발표)
