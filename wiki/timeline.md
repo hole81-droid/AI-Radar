@@ -8,6 +8,31 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-12** — Dan Shapiro, "서치 스머글링" 연구 공개(HN 665점) — AI 리서치 에이전트가 답을
+  먼저 추측하고 그 추측에 맞는 검색어로 증거를 찾는 편향. 3벤더 11모델 1,075회 실행 실측,
+  50%+에서 발생·reasoning effort 높일수록 악화(XHigh 79%) → [[search-smuggling-ai-agent-biased-research]]
+- **12-12** — 전직 OpenAI·Anthropic 안전연구원들, 비영리 Encode 합류해 SB 27·RAISE Act 등
+  프론티어 AI 입법 로비로 이동(TechCrunch) → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-12 후속
+- **12-11·12-12** — OpenAI, `openai/math` 저장소에 abc 추측·Schanuel 추측·확장 리만가설
+  "증명" 논문 12편 업로드(동료심사 전, HN 385점). Anthropic Alpöge도 12-07 별도로 abc·
+  Vojta 추측 증명 주장 — 양사가 같은 두 주 사이 독립적으로 수십 년 난제 증명을 주장
+  → [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 12-11·12-12 후속
+- **12-11** — OpenAI, GPT-6.3 Astra 출시 — GPT-6.2 비판 한 달 만의 수정판, 855개 웹사이트
+  비교 4/5 선호, 음성·영상 네이티브 인지·24시간 persistent mode
+  → [[2026-12-11-openai-gpt-6-3-astra-launch]]
+- **12-10** — Anthropic, Risk Report 갱신 — 정렬 위험 "매우낮음→낮음", 자동AI R&D 위험
+  "낮음→불확실"(미공개 "Model 7" 근거), Time "2026 Person of the Year"로 Amodei 선정
+  → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-10 후속
+- **12-10** — Anthropic, Claude Duet 리서치 프리뷰 종료 — 대기자명단 폐지, 153개국
+  Pro·Max·Ultra·Team으로 확대(EEA·영국·스위스 제외) → [[2026-10-21-anthropic-claude-duet-launch]] 12-10 후속
+- **12-10** — Anthropic Institute, Claude 사용자 49만명(180개국) 인터뷰 결과 공개 — 역대
+  최대 정성 연구, 43.9%가 자발적으로 AI 과의존 우려 언급, 187,098건 전문 CC BY 4.0 공개
+  → [[2026-12-10-anthropic-your-thoughts-on-ai-490k-study]]
+- **12-09** — Google, Gemini agent 전세계 확대 + Claude Opus 5.5·Sonnet 5.5 즉시 추가
+  (OpenAI 모델은 프리뷰로 다음주 추가) — "3대 프론티어 모델을 단일 플랫폼에서 제공하는
+  유일한 하이퍼스케일러" 자평 → [[2026-12-09-google-gemini-agent-claude-openai-multi-vendor]]
+- **12-09** — 미 하원, "TRACE Act" 발의(초당적) — Hugging Face·GitHub 등에 오픈웨이트
+  업/다운로드 전 신원확인 의무화, 임계값은 총 파라미터 기준 → [[2026-12-09-us-trace-act-open-weights-id-verification]]
 - **12-08** — Google, Nano Banana 3 출시 — 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는
   편집 중심 이미지 모델, Adobe·Figma·Comfy 등 서드파티 연동 → [[2026-12-08-google-nano-banana-3-launch]]
 - **12-08** — HBR, Bairong(베이징 엔터프라이즈 AI 기업) 인터뷰 게재 — 인간 1,200명+AI

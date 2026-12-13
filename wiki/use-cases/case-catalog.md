@@ -139,6 +139,7 @@ uses: [course, ax]
 - [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]] — Claude Code로 subagents+cli-pipeline+cron-routines 10~11개 에이전트 플릿을 활용해 인디 게임 개발 전 과정(기능·리뷰·테스트·버그추적)을 수행 → 하룻밤 처리 기능 2~3개→7~8개, 일일 PR 7~8개 병합 (anecdotal, 개인 프로젝트)
 - [[autoscout24-codex-engineering-rollout]] — OpenAI Codex로 cli-pipeline(PR 자동 리뷰·리팩토링·문서화·장애분석)을 활용해 엔지니어링·데이터 조직 업무를 수행 → 선정 프로젝트 개발 사이클 2~3주→2~3일(약 10배) (measured, 2,000명 전사 배포 공식 사례)
 - [[nanolize-coding-agent-token-reduction]] — 코딩 에이전트 3역할 분업(author·test designer·verifier, subagents+cli-pipeline)으로 오픈소스 저장소를 동작 보존 재작성해 토큰 비용 절감을 수행 → 9개 저장소 토큰 기준 코드 크기 평균 45.3%↓, 동작 검사 715건 전부 통과 (실측, demo)
+- [[minimax-code-harness-efficiency]] — MiniMax Code(cli-pipeline+skills, 토큰·주의력·레버리지 3층 효율 설계)로 코딩 에이전트 하네스를 재설계해 과제당 비용 절감을 수행 → Claude Code 대비 토큰 57% 절감 주장(벤더 자체 보고, claimed)
 
 ## 고객 지원 (customer-support)
 
@@ -636,3 +637,12 @@ Remotion/Whisper/HyperFrames/Higgsfield 체인으로 영상편집 6단계 자동
 에세이는 특정 업무자동화 사례가 아니라 각각 update·concept 페이지로 반영. Mistral Vibe
 HN 평가(복잡한 코딩은 Opus가 우위, 하네스 품질 불만)와 암호학 공동성명 후속 커뮤니티
 추측(ecdlp.live 등)은 기존 update 페이지에 후속 절로만 추가.*
+
+*2026-12-13 추가: [[minimax-code-harness-efficiency]](Papers with Code trending, MiniMax 자체
+벤치마크로 Claude Code 대비 토큰 57% 절감 주장, claimed) 1건 신규 — 발행일은 12-08이나
+트렌딩 포착은 이번 스캔(12-11~13 백필). "Search smuggling" 연구(Dan Shapiro, HN 665점,
+11모델 1,075회 실측)는 리서치 에이전트의 편향 문제를 다뤄 재현 가능한 방법론이지만
+특정 업무자동화 사례가 아니라 [[search-smuggling-ai-agent-biased-research]] concept
+페이지로 반영. OpenAI abc 추측·Schanuel·확장 리만가설 증명 주장, GPT-6.3 Astra 출시,
+TRACE Act 발의, Anthropic Risk Report 갱신(Model 7)·Claude Duet GA 확대·49만명 연구는
+전부 지속적 사실(모델 출시·규제·기업 전략)이라 update 페이지로 반영.*

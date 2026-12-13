@@ -54,10 +54,26 @@ Anthropic이 **Claude Duet**의 리서치 프리뷰를 공개했다 — 대화�
   함께 보면, 소비자 제품 공세의 속도와 회사의 재무적 베팅 규모가 같은 시점에 함께
   드러난 하루였다.
 
+## 12-10 후속 — 리서치 프리뷰 종료, 153개국으로 확대
+
+Anthropic이 2026-12-10 Claude Duet의 대기자 명단(waitlist)을 없애고 리서치 프리뷰
+단계를 끝냈다. Pro·Max·Ultra·Team 요금제(해당 국가 결제 기준) 사용자는 별도 신청 없이
+바로 쓸 수 있다 — 단 Free 플랜은 제외.
+
+- **지역**: 153개국에서 제공하되, EEA·영국·스위스는 이번 롤아웃에서 제외됐다(규제
+  대응 지연으로 추정, 명시적 사유는 미공개).
+- **Team 플랜**: 전사 일괄 활성화는 2026-12-17로 예정, Team 관리자는 그 전에 미리
+  켜거나 끄는 선택이 가능하다.
+
+10-21 발표 때 "미국 Pro·Max 대기자 명단"이던 범위가 두 달도 안 돼 "유료 플랜 전반·
+153개국"으로 확대된 것이어서, OpenAI Dots·Meta Muse와의 "프로액티브 에이전트" 3파전이
+리서치 프리뷰 단계를 넘어 실제 보급 경쟁으로 넘어갔다는 신호로 읽을 수 있다.
+
 ## 출처
 
 - [9to5Google — Claude Duet is Anthropic's proactive AI agent](https://9to5google.com/2026/10/21/claude-duet-anthropic-ai-agent-waitlist/)
 - [9to5Mac — Anthropic takes on ChatGPT Dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/)
 - [Claude(@claudeai) 공식 발표](https://x.com/claudeai/status/2112984664256241837)
+- 12-10 후속: [여러 매체 종합](https://www.neoteo.com/en/anthropic-lifts-claude-duets-waitlist-but-access-still-depends-on-your-plan) — 153개국 확대, Team 12-17 활성화 예정
 - 관련: [[anthropic]] · [[2026-10-21-anthropic-draft-ipo-financials]] · [[2026-10-08-anthropic-claude-dashboards-motion-launch]]
 - raw: [[raw/2026-10/anthropic-claude-duet-launch]]

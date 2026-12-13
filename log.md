@@ -4201,3 +4201,83 @@ trending·HF daily papers) 전부 확인. Udemy는 목요일이라 제외(규칙
 브랜치 보호 훅 때문에 `git switch -c`는 막히지만 `git checkout -b`·`git push origin
 main` 직접 푸시는 정상 동작 확인(이전 세션과 동일) — `gh` CLI는 이번에도 시도하지
 않음(직전 세션에서 전면 거부 확인됨).
+
+## [2026-12-11] scan | 항목 약 12건 스크리닝, 반영 7건(소급)
+
+공백 점검: 마지막 뉴스레터 12-10 이후 12-11·12-12 누락 확인(1~2일 공백 규칙 적용,
+날짜별 개별 뉴스레터 작성). 공식 소스(OpenAI·Anthropic)·구루 채널(Simon Willison·
+Latent Space)·HN Algolia(front_page+키워드, 12-11 00:00~12-14 00:00 UTC 창)·YouTube
+(조코딩·AI Frontier Korea) 확인. AX LABS·Josh Bersin·HBI는 12-08 이전에서 정체(신규
+없음). Reddit `www.reddit.com` RSS는 이번 세션 내내 "Not Found"/0바이트로 접근 실패
+(이전에 정상 동작했던 경로가 이번엔 안 됨) — 커뮤니티는 HN Algolia로 전량 대체.
+
+**반영 7건**:
+- update 신규 2건: [[2026-12-11-openai-gpt-6-3-astra-launch]](GPT-6.2 비판 한 달 만의
+  수정판, 855개 사이트 비교 4/5 선호) · [[2026-12-09-us-trace-act-open-weights-id-verification]]
+  (미 하원 발의, 오픈웨이트 업/다운로드 신원확인 의무화·총 파라미터 임계값).
+- update 신규 1건(12-10 발표분 소급 포착): [[2026-12-10-anthropic-your-thoughts-on-ai-490k-study]]
+  (Claude 사용자 49만명·180개국 인터뷰, 43.9% 자발적 과의존 우려 언급).
+- update 갱신(후속 추가) 2건: [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]
+  (Risk Report 갱신 — 정렬위험 상향, "Model 7", Time Person of the Year) ·
+  [[2026-10-21-anthropic-claude-duet-launch]](리서치 프리뷰 종료, 153개국 확대).
+- index.md·timeline.md 교차링크 갱신(신규 3건+후속 2건 반영).
+- newsletter/2026-12-11.md 생성 — 업무적용Case 0(확인된 사례 없음 명시)·빅뉴스 5·
+  커뮤니티 1(Claude "가상언어로 추론 은폐" 주장, X발 미검증으로 명시)·YouTube 2
+  (조코딩 디자인스킬·EBS콜라보) + 노정석 채널 신규없음 명시.
+
+**스크리닝만 하고 미반영**: Ask HN "Why doesn't Anthropic ship a software factory"(74점,
+구체 정보 부족) · Codex 체인저로그 v2.1.346 등 일상 패치노트(평가·재현정보 없는 단순
+버전업으로 제외) · McKinsey "Scaling agentic AI across healthcare revenue cycle"(WebFetch
+타임아웃+WebSearch로도 동일 제목 원문 미확인) · McKinsey "How AI Labs at Salesforce..."
+(WebFetch 타임아웃, 2차 검색도 2023년 구 파트너십 기사만 검색돼 본문 확인 실패) ·
+HBI "Where Leaders Turn Next" 웹세미나(랜딩페이지가 등록 유도용, 실데이터 비공개로
+확인 불가) · HBR "Which Risks Deserve Your Attention"(AI 무관한 일반 리스크 관리 주제로
+확인돼 제외).
+
+## [2026-12-12] scan | 항목 약 10건 스크리닝, 반영 5건(소급)
+
+12-11에 이어 HN Algolia(같은 12-11~12-14 UTC 창에서 날짜 매칭)·Simon Willison·Latent
+Space·AX LABS·Bersin·HBI RSS 재확인(모두 12-11 세션과 동일 데이터, 신규 미해결 없음).
+Reddit은 이번에도 접근 실패(연속 2일째) — HN 전용 운영 유지.
+
+**반영 5건**:
+- concept 신규 1건: [[search-smuggling-ai-agent-biased-research]](Dan Shapiro, 3벤더
+  11모델 1,075회 실행 실측 — 리서치 에이전트가 답을 먼저 정하고 증거를 찾는 편향,
+  HN 665점).
+- use-case 신규 1건: [[minimax-code-harness-efficiency]](MiniMax Code 하네스, Claude
+  Code 대비 토큰57%↓ 주장, Papers with Code trending 경로, claimed — 발행은 12-08이나
+  이번 스캔에서 트렌딩 포착해 12-12 배치).
+- update 갱신(후속 추가) 2건: [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]
+  (OpenAI `openai/math` abc·Schanuel·확장 리만가설 증명 주장 + Alpöge 별도 abc·Vojta
+  주장, 양사 경쟁구도) · [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]](전직
+  OpenAI·Anthropic 안전연구원 Encode 합류, 입법 로비 이동).
+- case-catalog.md·index.md·timeline.md 교차링크 갱신(신규 2건+후속 2건 반영, 194건).
+- newsletter/2026-12-12.md 생성 — 업무적용Case 1(MiniMax Code)·빅뉴스 2·커뮤니티 2
+  (서치 스머글링·TRACE Act 기술분석)·YouTube 1(조코딩, 설명란 부족으로 세부 미확인
+  명시) + 노정석 채널 신규없음 명시.
+
+**스크리닝만 하고 미반영**: 없음(이번 구간은 스크리닝한 항목 대부분이 반영 또는
+기존 페이지 후속으로 흡수됨).
+
+## [2026-12-13] scan | 항목 약 6건 스크리닝, 반영 1건
+
+토요일로 발행량이 적음. 공식 소스·구루 채널·HN Algolia 재확인(신규 없음, 12-11~12
+세션과 중복). WebSearch로 12-09 발표된 Google Gemini agent 멀티벤더 확대(Claude
+Opus 5.5·Sonnet 5.5 탑재, OpenAI 프리뷰 예정) 건이 지금까지 미반영 상태였음을 발견 —
+공식 Google 블로그(blog.google)로 1차 소스 확인 후 소급 반영. YouTube 9채널·AX LABS·
+Bersin·HBI는 전부 기존 확인분과 동일(신규 없음). Reddit은 3일째 접근 실패.
+
+**반영 1건**:
+- update 신규 1건(12-09 발표분 소급 포착): [[2026-12-09-google-gemini-agent-claude-openai-multi-vendor]]
+  (Gemini agent에 Claude Opus 5.5·Sonnet 5.5 즉시 탑재, OpenAI 모델 프리뷰 예정 —
+  "3대 프론티어 모델을 단일 플랫폼에서 제공하는 유일한 하이퍼스케일러" 자평).
+- index.md·timeline.md·wiki/tools/gemini.md 교차링크 갱신.
+- newsletter/2026-12-13.md 생성 — 업무적용Case 0·빅뉴스 1·커뮤니티 해당없음 명시·
+  YouTube 신규없음 명시(토요일, 등록 채널 당일 업로드 없음).
+
+**스크리닝만 하고 미반영**: Codex 사용자들의 "백엔드가 6.3으로 테스트 전환된 듯"
+루머(미확인 추측 수준) · Anthropic Sonnet 5.6/Opus 5.6 2M 컨텍스트 소문(11-30 발표의
+연장선, 신규 사실 없음으로 판단).
+
+3일분(12-11~12-13) 전체 백필·당일 스캔 완료. 다음 세션에서 브랜치(`scan/2026-12-13`)
+생성·커밋·PR 처리 필요(이 세션에서는 git 작업 미수행, 지시에 따름).

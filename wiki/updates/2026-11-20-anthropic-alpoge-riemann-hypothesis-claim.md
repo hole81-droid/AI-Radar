@@ -31,7 +31,28 @@ Anthropic의 Levent Alpöge가 Claude와 함께 리만 가설(일반화 GRH 포�
 - 강의: "AI 산출물을 검증하는 방법" 주제의 최신 사례(형식 검증 vs 테스트·AI 심사). 
 - 주의: 본 페이지의 증명 성공 여부는 **미확정**이다. 확정 보도 전까지 "주장"으로 쓴다.
 
+## 12-11·12-12 후속 — OpenAI도 abc·Schanuel·확장 리만가설 "증명" 주장 — 양사 경쟁 구도로 확대
+
+두 가지가 거의 동시에 겹쳤다.
+
+1. **Levent Alpöge(Anthropic), 12-07 별도 발표**: 동료와 함께 Claude를 활용해 **abc 추측
+   (abc conjecture)·Vojta 추측** 및 관련 결과들을 증명했다고 발표 — 11-20 리만 가설
+   주장과는 별개의 후속 작업이다.
+2. **OpenAI, 12-11 반격**: 공개 GitHub 저장소 `openai/math`에 **abc 추측(모든 수체에
+   대해)·Schanuel 추측·확장 리만 가설(일반 리만 가설 포함)**을 증명했다는 논문 12편을
+   업로드(저장소 내 폴더명은 "The-abc-conjecture-December-11-2026"). 2026-12-12 HN
+   프론트페이지(385점)에 올랐다. **동료 심사 전**이며, Lean 형식 검증은 "표제 주장을
+   뒷받침"하는 수준(완전한 사람 검토는 아님).
+
+두 거대 AI 랩이 **같은 두 주 사이에 서로 독립적으로** 수십 년간 풀리지 않은 정수론
+난제들의 증명을 주장한 것이다. 11-20 당시 선례로 언급했던 OpenAI의 09월 Navier-Stokes
+주장(자연어 결과와 Lean 증명 불일치 비판을 받음)과 마찬가지로, 이번에도 **독립 검증에는
+수년이 걸릴 전망**이다. [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 본문이
+짚은 "형식 검증(Lean)이 신뢰 기반이 되는 흐름"이 두 회사 경쟁으로 한층 가속되는
+모습이다 — 다만 **검증 전 주장이라는 점은 동일하게 유지**해야 한다.
+
 ## 출처
 
 - [Latent Space AINews](https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/) ([[raw/2026-11/2026-11-20-latent-space-riemann-alpoge]])
 - [HN: Masullo 원고 Lean 형식화 진행 지도](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3)
+- 12-11·12-12 후속: [OpenAI math 저장소 — abc conjecture 프리프린트](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [HN(385점)](https://news.ycombinator.com/item?id=50867875) · [startuphub.ai — OpenAI Claims abc, Schanuel and Extended Riemann Proofs](https://www.startuphub.ai/ai-news/ai-research/2026/openai-claims-schanuel-abc-extended-riemann-hypothesis)
