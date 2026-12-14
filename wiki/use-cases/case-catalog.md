@@ -53,6 +53,7 @@ uses: [course, ax]
 - [[reddit-claude-code-exoplanet-candidate-discovery]] — 아마추어 천문학자가 Claude Code(Opus 5.5·Fable 5.1)+Codex 독립감사(cli-pipeline)로 반증 중심 분석을 활용해 NASA TESS 데이터에서 외계행성 후보를 탐색 → 지구 1.4배 후보 발견, 선반증 검증 3/3, 11월 재관측 승인 (주장, 동료심사 전)
 
 - [[wolk-claude-dwarf-planet-candidate-search]] — Claude로 코딩 협업(vibe-coding)을 활용해 천체 궤도 탐색·검증을 수행 → 500억 궤도 중 1개 일치, 왜소행성 후보 (일화)
+- [[binary-ninja-ai-agent-hdcp-firmware-research]] — Binary Ninja 연구원이 ChatGPT 계열 AI 에이전트(cli-pipeline)로 공개 모니터 펌웨어 대량 분석을 활용해 HDCP 2.x 개인키 유출 추적·실기기 검증을 수행 → 814개 펌웨어·303개 모델에서 키 12개 복구, 실기기 핸드셰이크 검증 성공 (실측, prototype)
 
 ## 개발 자동화 (dev-automation)
 
@@ -81,6 +82,7 @@ uses: [course, ax]
 - [[codex-automations-scheduled-maintenance]] — Codex Automations로 예약 실행+워크트리 격리를 활용해 정기 유지보수 업무를 수행 → 무인 반복 실행 (수치 미확인)
 - [[ktcloud-fe-team-claude-code-adoption]] — Claude Code로 Agent–Skill–Context–Loop 아키텍처를 활용해 FE팀 개발 프로세스 표준화를 수행 → 팀 단위 재현 가능 프로세스 (수치 미공개)
 - [[fleet-orchestrator-claude-codex-10-agents]] — Claude Code+Codex로 자체 오케스트레이터(중앙 DB+MCP)를 활용해 코딩 에이전트 10~15개 동시 운영을 수행 → 수 주간 지속, 계층형 지식베이스로 전환 (자기 보고)
+- [[lovable-multi-agent-vibe-coding-engineering]] — Lovable이 멀티에이전트 경쟁 생성+컴퓨트 포크(vibe-coding+cli-pipeline)를 활용해 자연어→웹앱 생성 SaaS 전체 파이프라인을 운영 → ARR $600M·밸류에이션 $13B, 첫 멀티에이전트 시스템 실패 후 구조 전환 (CTO 인터뷰 주장, production)
 - [[three-agents-nonstop-beads-worktree]] — Claude·Codex·Opencode+로컬 Qwen으로 Beads+Git worktree를 활용해 코딩 작업 3일 무인 병렬 개발을 수행 → 3일 논스톱 운영 지속 (자기 보고)
 - [[solidifier-claude-code-skill]] — Claude Code Skill(solidifier)로 SOLID 원칙 적용 판단을 활용해 코드 리팩토링 시 과잉설계 억제를 수행 → 4단계 강도조절+프로젝트별 설정파일, Codex·Copilot·OpenCode도 호환 (일화)
 - [[openai-codex-maxxing-25-hour]] — Codex(GPT-5.1-Codex-Max)로 지속 스레드+목표 분할을 활용해 대형 개발 작업 장시간 자율 수행을 수행 → 25시간 연속, 3만 줄 코드 생성 (공식 발표)
@@ -142,6 +144,7 @@ uses: [course, ax]
 - [[rjcorwin-claude-code-solo-to-agent-fleet-gamedev]] — Claude Code로 subagents+cli-pipeline+cron-routines 10~11개 에이전트 플릿을 활용해 인디 게임 개발 전 과정(기능·리뷰·테스트·버그추적)을 수행 → 하룻밤 처리 기능 2~3개→7~8개, 일일 PR 7~8개 병합 (anecdotal, 개인 프로젝트)
 - [[autoscout24-codex-engineering-rollout]] — OpenAI Codex로 cli-pipeline(PR 자동 리뷰·리팩토링·문서화·장애분석)을 활용해 엔지니어링·데이터 조직 업무를 수행 → 선정 프로젝트 개발 사이클 2~3주→2~3일(약 10배) (measured, 2,000명 전사 배포 공식 사례)
 - [[nanolize-coding-agent-token-reduction]] — 코딩 에이전트 3역할 분업(author·test designer·verifier, subagents+cli-pipeline)으로 오픈소스 저장소를 동작 보존 재작성해 토큰 비용 절감을 수행 → 9개 저장소 토큰 기준 코드 크기 평균 45.3%↓, 동작 검사 715건 전부 통과 (실측, demo)
+- [[minimax-code-harness-efficiency]] — MiniMax Code(cli-pipeline+skills, 토큰·주의력·레버리지 3층 효율 설계)로 코딩 에이전트 하네스를 재설계해 과제당 비용 절감을 수행 → Claude Code 대비 토큰 57% 절감 주장(벤더 자체 보고, claimed)
 
 ## 고객 지원 (customer-support)
 
@@ -660,3 +663,19 @@ with Code trending의 "Can Coding Agents Build Search Engines?"(벤치마크 논
 미승격. Hardman의 "심층 협업" 연구(84%·45%·23% 효과크기)는 특정 도구의 업무자동화
 사례가 아니라 협업 방법론이라 [[ld-deep-collaboration-vs-cycling-framework]] concept
 페이지로 반영(use-case 미승격).
+
+*2026-12-13 추가(병렬 세션 소급분, 같은 2026-12-11~13 구간을 독립 스캔): [[minimax-code-harness-efficiency]]
+(Papers with Code trending, MiniMax 자체 벤치마크로 Claude Code 대비 토큰 57% 절감 주장,
+claimed) 1건 신규 — 발행일은 12-08이나 트렌딩 포착은 이번 스캔(12-11~13 백필). "Search
+smuggling" 연구(Dan Shapiro, HN 665점, 11모델 1,075회 실측)는 리서치 에이전트의 편향
+문제를 다뤄 재현 가능한 방법론이지만 특정 업무자동화 사례가 아니라
+[[search-smuggling-ai-agent-biased-research]] concept 페이지로 반영. OpenAI abc 추측·
+Schanuel·확장 리만가설 증명 주장, GPT-6.3 Astra 출시, TRACE Act 발의, Anthropic Risk
+Report 갱신(Model 7)·Claude Duet GA 확대·49만명 연구는 전부 지속적 사실(모델 출시·규제·
+기업 전략)이라 update 페이지로 반영.
+
+*2026-12-14 추가: [[lovable-multi-agent-vibe-coding-engineering]](Latent Space × Syntax.fm,
+Lovable CTO 인터뷰 — 멀티에이전트 경쟁+컴퓨트 포크로 바이브코딩 SaaS 엔지니어링, ARR
+$600M·밸류 $13B, claimed)·[[binary-ninja-ai-agent-hdcp-firmware-research]](Binary Ninja
+연구원, AI 에이전트가 모니터 펌웨어 814건을 분석해 HDCP 2.x 개인키 12개 복구·실기기
+검증까지 자율 수행, measured) 2건 신규.*

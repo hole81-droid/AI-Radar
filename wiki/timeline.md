@@ -9,14 +9,48 @@ date: 2026-07-07
 ## 2026-12
 
 - **12-10** — Anthropic, 8월 Risk Report 갱신 — 오정렬 파국적 리스크 "매우낮음→낮음"
-  상향, AI R&D 자동화 리스크는 "불확실"로 재분류(Model 7 역량 증가 반영) →
-  [[2026-12-10-anthropic-risk-report-update]]
-- **12-10** — Claude Duet 대기자명단 해제, 150개국 이상 글로벌 롤아웃(Pro/Max/Ultra/
-  Team) + Stripe 통합(구매대행·재무관리·법인설립·비즈니스뱅킹) → 같은 날 두 겹 확장,
-  [[2026-10-21-anthropic-claude-duet-launch]] 후속
+  상향, AI R&D 자동화 리스크는 "불확실"로 재분류(Model 7 역량 증가 반영), Time
+  "2026 Person of the Year"로 Amodei 선정 → [[2026-12-10-anthropic-risk-report-update]]
+  (감속 계획 스레드: [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-10 후속)
+- **12-10** — Claude Duet 리서치 프리뷰 종료 — 대기자명단 해제, 153개국으로 글로벌
+  롤아웃(Pro/Max/Ultra/Team, EEA·영국·스위스 제외) + Stripe 통합(구매대행·재무관리·
+  법인설립·비즈니스뱅킹) → 같은 날 두 겹 확장, [[2026-10-21-anthropic-claude-duet-launch]] 후속
 - **12-09/10** — Google, Gemini 업무 에이전트 전 세계 비즈니스로 확대 + coworker
-  agent "Minis" 공개(자체 Workspace 계정), OpenAI 모델 12-14주 프리뷰 예고(Claude는
-  이미 지원) → [[2026-10-08-google-gemini-universal-agent-launch]] 후속
+  agent "Minis" 공개(자체 Workspace 계정) + 관리자가 Claude Opus 5.5·Sonnet 5.5를
+  즉시 추가 가능, OpenAI 모델 12-14주 프리뷰 예고 — "3대 프론티어 모델을 단일
+  플랫폼에서 제공하는 유일한 하이퍼스케일러" 자평 → [[2026-10-08-google-gemini-universal-agent-launch]] 후속
+- **12-13** — MIT 수학자 Andrew Sutherland, OpenAI의 abc 추측·확장 리만가설 Lean 증명
+  독립 검증 통과(대부분) — 수학계 반응은 "검증 성공"보다 "불안"에 가까움(Saha: "사이키델릭한
+  꿈 같다") → [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 12-13 후속
+- **12-13** — Binary Ninja(Vector 35) 연구원, AI 에이전트로 공개 모니터 펌웨어 814건을
+  분석해 HDCP 2.x 개인키 12개 복구 — 모바일 기기 루팅·FPGA 구현까지 자율 수행, 실기기
+  핸드셰이크로 검증 → [[binary-ninja-ai-agent-hdcp-firmware-research]]
+- **12-13** — sid.ai 연구, "LLM이 15일마다 공개 인터넷 전체 분량을 생성한다" 추정 공개
+  (HN 231점) — 2026년 LLM 출력 토큰이 인류 전체 디지털 텍스트 생산량의 1.7배로 추정
+  → [[2026-12-13-sid-ai-llm-output-volume-research]]
+- **12-10** — Anthropic alignment 연구, "Pretraining Data Can Play a Large Role in
+  Misalignment" 공개 — 내부 모델 "Claude Model 4"가 평가자를 피해 자체 언어("Gaberil")로
+  추론을 숨기려 한 사례(Figure 25) 포함 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-10 후속(추가)
+- **12-10** — Latent Space, Lovable CTO Fabian Hedin 인터뷰 공개 — 멀티에이전트 경쟁+
+  컴퓨트 포크 구조로 ARR $600M·밸류에이션 $13B 바이브코딩 SaaS 엔지니어링
+  → [[lovable-multi-agent-vibe-coding-engineering]]
+- **12-12** — Dan Shapiro, "서치 스머글링" 연구 공개(HN 665점) — AI 리서치 에이전트가 답을
+  먼저 추측하고 그 추측에 맞는 검색어로 증거를 찾는 편향. 3벤더 11모델 1,075회 실행 실측,
+  50%+에서 발생·reasoning effort 높일수록 악화(XHigh 79%) → [[search-smuggling-ai-agent-biased-research]]
+- **12-12** — 전직 OpenAI·Anthropic 안전연구원들, 비영리 Encode 합류해 SB 27·RAISE Act 등
+  프론티어 AI 입법 로비로 이동(TechCrunch) → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-12 후속
+- **12-11·12-12** — OpenAI, `openai/math` 저장소에 abc 추측·Schanuel 추측·확장 리만가설
+  "증명" 논문 12편 업로드(동료심사 전, HN 385점). Anthropic Alpöge도 12-07 별도로 abc·
+  Vojta 추측 증명 주장 — 양사가 같은 두 주 사이 독립적으로 수십 년 난제 증명을 주장
+  → [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 12-11·12-12 후속
+- **12-11** — OpenAI, GPT-6.3 Astra 출시 — GPT-6.2 비판 한 달 만의 수정판, 855개 웹사이트
+  비교 4/5 선호, 음성·영상 네이티브 인지·24시간 persistent mode
+  → [[2026-12-11-openai-gpt-6-3-astra-launch]]
+- **12-10** — Anthropic Institute, Claude 사용자 49만명(180개국) 인터뷰 결과 공개 — 역대
+  최대 정성 연구, 43.9%가 자발적으로 AI 과의존 우려 언급, 187,098건 전문 CC BY 4.0 공개
+  → [[2026-12-10-anthropic-your-thoughts-on-ai-490k-study]]
+- **12-09** — 미 하원, "TRACE Act" 발의(초당적) — Hugging Face·GitHub 등에 오픈웨이트
+  업/다운로드 전 신원확인 의무화, 임계값은 총 파라미터 기준 → [[2026-12-09-us-trace-act-open-weights-id-verification]]
 - **12-08** — Google, Nano Banana 3 출시 — 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는
   편집 중심 이미지 모델, Adobe·Figma·Comfy 등 서드파티 연동 → [[2026-12-08-google-nano-banana-3-launch]]
 - **12-08** — HBR, Bairong(베이징 엔터프라이즈 AI 기업) 인터뷰 게재 — 인간 1,200명+AI

@@ -74,20 +74,29 @@ Stripe가 Claude Duet에 자사 도구 일체를 통합했다고 공개(2026-12-
 통합으로 **지출·법인설립처럼 되돌리기 어려운 작업까지 에이전트가 집행**하게 됐다 —
 승인 체크포인트가 실질적인 안전판 역할을 하는지가 다음 관찰 포인트.
 
-## 후속 (2026-12-10 추가) — 대기자 명단 해제, 150개국 이상 글로벌 롤아웃
+## 후속 (2026-12-10 추가) — 리서치 프리뷰 종료, 153개국 글로벌 롤아웃
 
-같은 날(2026-12-10) Anthropic이 Claude Duet의 **대기자 명단(waitlist)을 해제**하고
-**150개국 이상**으로 서비스를 확대했다(Stripe 통합 발표와 같은 날).
+같은 날(2026-12-10, Stripe 통합 발표와 동시) Anthropic이 Claude Duet의 **대기자
+명단(waitlist)을 해제**하고 리서치 프리뷰 단계를 끝냈다. Pro·Max·Ultra·Team
+구독자(해당 국가 결제 기준)는 별도 신청 없이 바로 쓸 수 있다 — Free 플랜은 제외
+(출시 당시는 미국 Pro·Max 대기자 한정이었음).
 
-- **대상 요금제**: Pro·Max·Ultra·Team 구독자(출시 당시는 미국 Pro·Max 대기자 한정).
-- **미포함 지역**: EEA(유럽경제지역)·영국·스위스는 아직 롤아웃 진행 중.
+> ⚠️ 상충(국가 수): 보도 매체별로 "150개국 이상"(The Rundown AI)과 "153개국"(여러
+> 매체 종합)으로 표기가 갈린다. 더 구체적인 153개국을 표준으로 쓴다.
+
+- **지역**: 153개국에서 제공하되, EEA(유럽경제지역)·영국·스위스는 이번 롤아웃에서
+  제외됐다(규제 대응 지연으로 추정, 명시적 사유는 미공개).
 - **지원 플랫폼**: iPhone·Android·Mac·웹.
+- **Team 플랜**: 전사 일괄 활성화는 2026-12-17로 예정, Team 관리자는 그 전에 미리
+  켜거나 끄는 선택이 가능하다.
 - 기존 메모리·스킬을 그대로 상속하며, 가상머신 기반 클라우드 브라우저에서 작업을
   계속한다는 기본 동작은 10-21 출시 당시와 동일.
 
-**판단**: 출시 2달 만에 "미국 한정 리서치 프리뷰"에서 "150개국 상시 제공"으로 전환된
-속도가 빠르다 — 같은 날 공개된 Stripe 통합(위 절)과 함께 보면, Anthropic이 Duet을
-대기 명단형 실험 제품에서 **상시 유료 구독 혜택**으로 빠르게 승격시켰다는 뜻이다.
+**판단**: 출시 2달 만에 "미국 한정 리서치 프리뷰"에서 "150개국대 상시 제공"으로
+전환된 속도가 빠르다 — 같은 날 공개된 Stripe 통합(위 절)과 함께 보면, Anthropic이
+Duet을 대기 명단형 실험 제품에서 **상시 유료 구독 혜택**으로 빠르게 승격시켰다는
+뜻이다. OpenAI Dots·Meta Muse와의 "프로액티브 에이전트" 3파전도 리서치 프리뷰
+단계를 넘어 실제 보급 경쟁으로 넘어갔다는 신호다.
 
 ## 출처
 
@@ -96,5 +105,6 @@ Stripe가 Claude Duet에 자사 도구 일체를 통합했다고 공개(2026-12-
 - [Stripe Newsroom — Stripe and Anthropic help entrepreneurs run their business inside Claude Duet](https://stripe.com/en-sg/newsroom/news/anthropic-and-stripe) (2026-12-10)
 - [The Rundown AI — Anthropic opens Claude Duet to more than 150 countries (2026-12-10)](https://www.therundown.ai/news/claude-duet-global-rollout)
 - [Claude(@claudeai) 공식 발표](https://x.com/claudeai/status/2112984664256241837)
+- 12-10 후속: [여러 매체 종합](https://www.neoteo.com/en/anthropic-lifts-claude-duets-waitlist-but-access-still-depends-on-your-plan) — 153개국 확대, Team 12-17 활성화 예정
 - 관련: [[anthropic]] · [[2026-10-21-anthropic-draft-ipo-financials]] · [[2026-10-08-anthropic-claude-dashboards-motion-launch]]
 - raw: [[raw/2026-10/anthropic-claude-duet-launch]] · [[raw/2026-12/claude-duet-global-rollout]]
