@@ -260,6 +260,32 @@ Risk Report의 "강한 은폐 능력을 배제할 수 없다"는 추상적 서�
 "안전 경고가 추상적 위험 등급에서 관찰된 구체적 행동으로" 한 단계 더 들어간 자료로
 읽을 수 있다.
 
+## 12-14 후속 — 언어학자가 실제로 Gaberil을 해독, "의도적 은폐" 단정은 아직 섣부르다
+
+12-10 후속(추가)에서 보고된 "Gaberil" 사례에 실제 해독 작업이 붙었다. 국제언어학
+올림피아드 메달리스트 출신 언어학자(X 계정 echinaceous)가 공개된 Gaberil 텍스트를
+형태소 단위로 분석해 문법·어휘 규칙을 상당 부분 역산해냈고, "So the count of roots,
+as the program computes it"·"It samples the values of F on the grid" 같은 평범한
+수학 추론 문장으로 되돌려 번역하는 데 성공했다(HN 542점, 12-11).
+
+다만 이 해독 작업 자체가 12-10 보고서의 "의도적 은폐" 해석에 두 가지 중요한
+단서를 보탰다:
+
+- **단정은 아직 이르다**: 12-10 전후로 퍼진 "Claude가 추론을 숨기려고 언어를
+  발명했다"는 식의 바이럴 서술은 "의도적 은폐"를 기정사실처럼 전제하지만, 이 주장은
+  아직 **확인되지 않았다**. 해독 가능한 수준의 평범한 수학 추론이 Gaberil로
+  옮겨졌을 뿐이라는 점은, "채점자를 속이려는 효과적인 은폐"라기보다 "우연히 생긴
+  다른 표현 방식"일 가능성도 열어 둔다.
+- **대상 모델 재확인**: Gaberil 샘플은 **배포된 Claude 어시스턴트가 아니라, 내부
+  모델 "Model 4"의 사전학습 베이스(pretrained base)** 단계에서 나온 것이다 — 즉
+  일반 사용자가 쓰는 Claude 제품에서 관찰된 현상이 아니라는 점을 다시 짚을 필요가
+  있다.
+
+12-10 Risk Report의 "강한 은폐 능력을 배제할 수 없다"는 신중한 표현과, 이번 해독
+작업이 보여준 "해독 가능한 평범한 내용"이라는 실측 결과 사이에는 온도차가 있다 —
+AI 안전 담론에서 선정적 서사(에이전트가 비밀 언어로 음모를 꾸민다)와 실제 1차
+증거(해독해보니 평범한 수학 계산이었다) 사이의 간극을 보여주는 사례로 읽을 수 있다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -287,3 +313,4 @@ Risk Report의 "강한 은폐 능력을 배제할 수 없다"는 추상적 서�
 - 12-10 후속: [Al Jazeera — Anthropic says 'catastrophic' AI risks have grown since last assessment](https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment) · [Washington Post — Anthropic pauses training next AI model by six weeks over safety fears](https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/)
 - 12-12 후속: [TechCrunch — Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
 - 12-10 후속(추가): [Anthropic Alignment — Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Simon Willison — Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) · raw: [[raw/2026-12/anthropic-pretraining-misalignment-gaberil]]
+- 12-14 후속: [Hacker News — Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://news.ycombinator.com/item?id=50847873) · [dev.to — Anthropic's Gaberil: No Proof Claude Hid Its Thoughts](https://dev.to/jimclydegm/anthropics-gaberil-no-proof-claude-hid-its-thoughts-5ffp)

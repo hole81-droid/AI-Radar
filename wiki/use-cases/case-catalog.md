@@ -145,6 +145,7 @@ uses: [course, ax]
 - [[autoscout24-codex-engineering-rollout]] — OpenAI Codex로 cli-pipeline(PR 자동 리뷰·리팩토링·문서화·장애분석)을 활용해 엔지니어링·데이터 조직 업무를 수행 → 선정 프로젝트 개발 사이클 2~3주→2~3일(약 10배) (measured, 2,000명 전사 배포 공식 사례)
 - [[nanolize-coding-agent-token-reduction]] — 코딩 에이전트 3역할 분업(author·test designer·verifier, subagents+cli-pipeline)으로 오픈소스 저장소를 동작 보존 재작성해 토큰 비용 절감을 수행 → 9개 저장소 토큰 기준 코드 크기 평균 45.3%↓, 동작 검사 715건 전부 통과 (실측, demo)
 - [[minimax-code-harness-efficiency]] — MiniMax Code(cli-pipeline+skills, 토큰·주의력·레버리지 3층 효율 설계)로 코딩 에이전트 하네스를 재설계해 과제당 비용 절감을 수행 → Claude Code 대비 토큰 57% 절감 주장(벤더 자체 보고, claimed)
+- [[shot-scraper-video-agent-documentation]] — `shot-scraper video`(cli-pipeline, 에이전트가 쓰기 쉬운 YAML 행동 시퀀스)를 활용해 AI 에이전트의 웹 작업 과정을 스스로 영상 녹화하는 자기 문서화를 수행 → 실사용 수치 미확인, 막 공개된 도구 (anecdotal, prototype)
 
 ## 고객 지원 (customer-support)
 

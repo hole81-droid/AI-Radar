@@ -4463,3 +4463,67 @@ McKinsey "Scaling agentic AI across the healthcare revenue cycle"(업계 전반 
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-13` (12-11~14 전체 커밋·푸시 완료,
 `gh pr create` 재시도도 권한 승인 거부로 실패. `ALLOW_MAIN_PUSH` 우회 없이 브랜치만
 남겨둠 — main 병합은 다음 세션 또는 사용자 수동 처리 필요).
+
+## [2026-12-15] scan | 항목 약 12건 스크리닝, 반영 7건
+
+공백 없음(12-14까지 뉴스레터 존재) — 소급 스캔 생략, 당일분만 진행. Udemy는
+해당 요일 대상 아님(화요일, 다음 월요일 스캔에서 "Udemy 주간 점검 필요" 안내).
+
+**반영 7건**:
+- 신규 update 4건: [[2026-12-14-google-gemini-agent-consumer-launch]](Google
+  소비자용 Gemini agent 전면 개편, 쇼핑·전화·일정관리 무료 제공, 미·캐나다·호주·
+  한국 순차) · [[2026-12-14-openai-skydive-computer-use-agent]](OpenAI 음성 Mac
+  제어 에이전트 Skydive, GPT-6.1 Terra 기반 영상·음성 병렬스트리밍, 기존 대비
+  최대 26배 빠름) · [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]]
+  (공급망 공격, Claude Code·Gemini CLI·Cursor·VS Code 설정파일을 크리덴셜
+  스틸러 배포 경로로 악용, 저장소 385개+ 피해) · [[2026-12-14-mckinsey-customer-care-2027-agentic-survey]]
+  (McKinsey 6번째 서베이, 상담업무 45~65% 자동화 잠재력·claimed).
+- 신규 use-case 1건: [[shot-scraper-video-agent-documentation]](Simon Willison,
+  에이전트가 쓰기 쉬운 YAML로 웹 작업을 스스로 영상 녹화, anecdotal·실사용
+  수치 미확인).
+- 기존 페이지 후속 갱신 2건: [[2026-10-31-openai-chatgpt-codex-shared-usage]]에
+  12-14 후속 — 예고됐던 사용한도 통합이 실제 시행 시작(Pro 우선) + Chat·Work
+  탭 통합 동시 시행, 사용자 불만(성격 상실·토큰한도 축소) 반영.
+  [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에 12-14 후속 — 12-10
+  "Gaberil" 자체언어 사례를 언어학자가 실제 해독(HN 542점), 평범한 수학추론
+  문장으로 확인 — "의도적 은폐" 단정은 미확인이며 대상도 배포 Claude가 아닌
+  내부 "Model 4" 사전학습 베이스였음을 재확인.
+- index.md·timeline.md·wiki/use-cases/case-catalog.md·wiki/tools/{gemini,chatgpt,claude-code}.md
+  교차링크 갱신.
+- newsletter/2026-12-15.md 생성 — 업무적용Case 1(오늘은 워크플로형 사례가
+  빈약해 제품발표·보안이슈 위주의 날)·빅뉴스 5·커뮤니티화제·도구실사용평가 3
+  (Gaberil 해독·"왜 Anthropic은 소프트웨어 팩토리를 안 내놓나" HN 토론·Jeff Su
+  Gemini 모델선택 실사용평가)·YouTube 픽 2(AI Frontier Korea EP127 고정픽+
+  JoCoding 주간요약).
+
+**스크리닝만 하고 미반영**: HBR 12-14 신규 2건("Is Fear Undermining Your AI
+Transformation?"·"AI Is the Wrong Tool for Parsing Employee Feedback")은 에디토리얼
+오피니언형이라 페이월 우회 시도 없이 스킵. Dan Martell "Is Prompting AI dead in
+2027?"·Varun Mayya "OpenAI just launched Skydive" 두 Shorts는 설명란이 비어 있거나
+제목 반복뿐이라 세부 확인 불가로 YouTube 픽 승격 보류. AX LABS 블로그 12-08
+"OpenAI Seoul Deployment Lead vs FDE" 글(역할분리 프레임, 자체 수치 없음)은
+페이지화 대신 AX 시사점 단락에 요약 인용으로만 반영. HDCP 관련 HN 재부상
+("AI agent cracks HDMI's HDCP 2.x encryption...", 692점)은 12-14 스캔에서 이미
+[[binary-ninja-ai-agent-hdcp-firmware-research]]로 반영된 동일 사건의 2차 보도
+재부상이라 중복 미반영.
+
+커밋·푸시는 `scan/2026-12-15` 브랜치로 호출자(메인 세션)가 처리 예정 — 이 서브에이전트는
+git 작업을 수행하지 않음. 참고: `scan/2026-12-13` 브랜치(12-11~14분)의 수동 머지가
+아직 미완료 상태로 남아 있음 — 다음 세션에서 함께 확인 필요.
+
+## [2026-12-15] log | scan/2026-12-12·scan/2026-12-13 수동 머지 완료 (위 스캔 서브에이전트
+호출 전에 메인 세션이 먼저 처리함)
+
+위 2026-12-15 스캔 항목의 "참고" 문단은 스캔 서브에이전트가 과거 log.md 기록을 보고 쓴
+것으로, 실제로는 이미 해소된 상태다. 오늘 스캔 시작 전 `git pull`로 확인한 결과
+`scan/2026-12-11`·`scan/2026-12-12`·`scan/2026-12-13`(12-11~14분 통합) 브랜치 모두
+`gh` 권한 거부로 수차례 main 병합에 실패한 채 누적돼 있었다 — 두 기기가 서로 모르는
+채 같은 12-11~13 구간을 독립적으로 스캔해 브랜치가 두 갈래로 갈라진 상태였다.
+
+`main` 기준 `scan/2026-12-15` 통합 브랜치를 새로 만들어 두 갈래를 모두 `git merge`로
+합류시키고, 충돌을 전부 수동 해소했다 — log.md는 양쪽 세션 기록을 날짜순 append로
+모두 보존, 같은 사실을 중복 커버한 위키 페이지 4건(GPT-6.3 Astra, Claude Duet 글로벌
+롤아웃, Google Gemini agent 멀티벤더 확대, Anthropic Risk Report 갱신)은 더 상세한
+쪽을 표준으로 병합하고 교차링크·⚠️ 상충 블록을 남겼다. 뉴스레터 12-11·12-12는 서로
+다른 소스를 포착한 두 세션분을 한 파일로 합쳤다. 이 병합은 커밋 완료 상태(머지 중간
+상태 없음)이며, 오늘 스캔은 이 병합이 끝난 뒤 같은 브랜치 위에서 진행했다.

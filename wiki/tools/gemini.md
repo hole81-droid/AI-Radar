@@ -28,6 +28,9 @@ Google의 플래그십 AI 모델 패밀리이자 이를 기반으로 한 소비�
 - **Workspace 통합**: Docs의 "Help me create"(Drive·Gmail·Chat·웹 데이터 기반 초안 생성), "Match writing style" 등 Workspace Intelligence 기반 기능. ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html))
 
 ## 최근 주요 업데이트 (2026-04 ~ 2026-07)
+- **2026-12-14** — 소비자용 **"Gemini agent"** 전면 개편 출시 — 쇼핑·전화(미국·캐나다·호주)·
+  일정관리를 완전 무료로 미국·캐나다·호주·한국(순차)에서 제공. Spark·Tasks에 이은 세
+  번째 소비자 에이전트, OpenAI Dots·Meta Muse와 경쟁 → [[2026-12-14-google-gemini-agent-consumer-launch]]
 - **2026-12-09/10** — Gemini 업무 에이전트 **전 세계 비즈니스로 확대**(Business
   Standard/Plus 우선) + coworker agent **"Minis"** 공개(자체 Workspace 계정, 기본
   비공개 권한) + 관리자가 Claude Opus 5.5·Sonnet 5.5를 즉시 추가 가능, OpenAI 모델도

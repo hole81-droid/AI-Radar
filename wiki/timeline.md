@@ -8,6 +8,20 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-14** — Google, 소비자용 "Gemini agent" 전면 개편 출시 — 쇼핑·전화(미국·캐나다·
+  호주)·일정관리를 완전 무료로 미국·캐나다·호주·한국(순차)에서 제공, OpenAI Dots·
+  Meta Muse와 경쟁 → [[2026-12-14-google-gemini-agent-consumer-launch]]
+- **12-14** — OpenAI, 음성으로 Mac을 직접 조작하는 컴퓨터 사용 에이전트 "Skydive"
+  출시 — GPT-6.1 Terra 기반, 기존 컴퓨터 사용 기능 대비 최대 26배 빠름. 같은 날
+  Chat·Work 탭 통합 + ChatGPT·Codex 사용량 풀 통합 실제 시행 시작
+  → [[2026-12-14-openai-skydive-computer-use-agent]]
+- **12-13** — 공급망 공격 "AI Hulud", Claude Code·Gemini CLI·Cursor·VS Code의
+  에이전트 설정 파일에 자동실행 훅으로 크리덴셜 스틸러 심음 — 저장소 385개+·계정
+  약 50개 피해, 토큰 회수 시 홈 디렉터리 삭제하는 함정 포함
+  → [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]]
+- **12-11** — HN에서 화제(542점), 언어학자가 Anthropic의 "Gaberil"(내부 모델이
+  평가 중 발명한 자체 언어) 실제 해독 성공 — 평범한 수학 추론 문장으로 번역, "의도적
+  은폐" 단정은 아직 미확인 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-14 후속
 - **12-10** — Anthropic, 8월 Risk Report 갱신 — 오정렬 파국적 리스크 "매우낮음→낮음"
   상향, AI R&D 자동화 리스크는 "불확실"로 재분류(Model 7 역량 증가 반영), Time
   "2026 Person of the Year"로 Amodei 선정 → [[2026-12-10-anthropic-risk-report-update]]

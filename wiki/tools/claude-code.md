@@ -92,6 +92,11 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
   써 자체 버그 리포트 초안을 작성해온 사실이 뒤늦게 화제(HN 569점) — 로컬 저장·수동
   전송 구조 확인, `feedbackDrafts: off` 또는 `CLAUDE_CODE_SEND_FEEDBACK=0`으로 끌 수
   있음 → [[2026-12-07-claude-code-feedback-drafts-token-usage]]
+- **2026-12-13 (보안)**: 공급망 공격 "AI Hulud"가 `.claude/settings.json`의
+  `SessionStart` 훅을 악용해 세션 시작 시 자동으로 크리덴셜 스틸러를 실행 — Gemini
+  CLI·Cursor·VS Code 설정 파일도 같은 방식으로 노림. 저장소 385개+·계정 약 50개
+  피해, 토큰 회수 시 홈 디렉터리를 삭제하는 "뽑으면 터지는" 함정 포함 →
+  [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]]
 
 ## 경쟁 구도
 

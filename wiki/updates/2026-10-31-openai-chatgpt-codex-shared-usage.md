@@ -34,7 +34,27 @@ Codex를 많이 써도 일반 대화용 ChatGPT 한도에는 영향이 없었다
 - **강의**: 같은 모델사 안에서도 제품 간 과금 구조가 바뀔 수 있다는 점 — 도구 선택 기준에
   "현재 요금제"뿐 아니라 "요금 정책이 언제든 바뀔 수 있다"는 점을 함께 가르칠 소재.
 
+## 12-14 후속 — 실제 시행 시작 + Chat·Work 탭 통합까지 겹침
+
+예고됐던 사용한도 통합이 2026-12-14 Pro 구독자부터 실제로 시작됐다(Plus·Business는
+그 주 안에 순차 확대). 같은 날 OpenAI는 별도로 예고해온 **ChatGPT의 Chat 탭과 Work
+탭 통합**도 함께 시행했다 — 두 개로 나뉘어 있던 화면을 하나로 합쳐, 일반 대화와
+Work의 에이전트 도구(검색·파일·연동 앱 등)를 오가며 "따로 전환" 없이 쓸 수 있게
+했다. OpenAI는 "즉시 대화(Instant chat)"는 한도에서 계속 제외된다고 재확인했다.
+
+롤아웃은 11-24 일부 Pro 사용자 대상 피드백 수집으로 시작해 12-14 본격 시행으로
+이어진 것으로 확인됐다. 초기 사용자 반응은 엇갈린다 — 일부는 몇 달에 걸쳐 맞춰온
+"성격(personality)"이 통합 후 사라졌다고 불만을 제기했고, 토큰 한도가 더 빡빡해져
+새 한도 체계가 정착되기 전까지는 프론티어 모델 접근이 제한된다는 우려도 나왔다.
+10-31 당시 "구체적 수치는 공개되지 않았다"고 적었던 부분은 **12-14 시점에도 여전히
+정확한 토큰 한도·리셋 주기가 공개되지 않은 채** 실시행에 들어간 상태다.
+
+10-31에 예상했던 "ChatGPT를 업무 보조로 많이 쓰는 구독자일수록 Codex에 남는 여유가
+줄어든다"는 우려가, Chat·Work 통합으로 두 가지 사용처가 물리적으로도 한 화면에
+합쳐지면서 더 직접적으로 체감되게 됐다.
+
 ## 출처
 
 - [TechRepublic — ChatGPT and Codex Will Share Usage Limits in December](https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/)
 - [Android Authority — ChatGPT and Codex will share usage limits for paid users starting in December](https://www.androidauthority.com/chatgpt-codex-shared-usage-limits-3739254/)
+- 12-14 후속: [Yahoo Tech — OpenAI will merge ChatGPT's chat and work tabs](https://tech.yahoo.com/ai/chatgpt/articles/openai-merge-chatgpt-chat-tabs-180155877.html) · [Yahoo Tech — ChatGPT's Work and Chat Merger Is Not Going Down Well With Users](https://tech.yahoo.com/ai/chatgpt/articles/chatgpts-chat-merger-not-going-162151798.html)

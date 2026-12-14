@@ -20,7 +20,7 @@
 - [[2026-12-04-claude-jailbreak-critique-ieee-spectrum]] — IEEE Spectrum, "Claude는 여전히 옛 탈옥 공격에 취약"(Kuszmar 연구자, Inception·Time Bandit 공격, HN 211점). Anthropic IPO 2주 뒤 보안 비판 (medium)
 - [[2026-12-03-cognition-baseten-coding-agent-valuations]] — Cognition(Devin) $78B·Baseten $30B로 밸류 급등, 코딩 에이전트 붐이 추론 인프라 수요 견인(Latent Space) (medium)
 - [[2026-12-01-anthropic-lattice-cryptography-quantum-algorithm]] — 미공개 Claude 모델이 격자(ML-KEM·ML-DSA) 포스트 퀀텀 암호의 이론적 양자 공격법 발견, 논문 4편(541쪽)·Lean 4 증명. 독립기구 CIRG "수학적으로 유효하나 현행 표준엔 못 미침"(HN 793점), The Block "완전한 nothingburger". 12-02~03 후속: NSA가 국가안보 시스템에 포스트 퀀텀 "즉시 전환" 권고, Cloudflare·Amazon·Apple·Google·MS·OpenAI·Oracle 7개사 공동성명. 12-05 후속: OpenAI·Anthropic 공동성명 — 각자 별도 발견한 암호 취약점 추가 공개(격자암호 연구와는 무관), PQC 전환 목표 2027년 상반기로 앞당김(HN 670점+89점). 12-09 후속: Anthropic, Claude의 암호 공격 연구 자체를 정책으로 금지(전 모델 적용, Opus 세션 0.006% 미만 추정) (high)
-- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-01 후속: "We Must Pace the Frontier, Part 2" — 차세대 모델 사전학습 6주 지연(11월→1월) + 업계 페이싱 법제화 5원칙(RSI 60~90일 대기 등) 제안. 12-10 후속: Risk Report 갱신 — 정렬 위험 상향(미공개 "Model 7" 근거), Time "2026 Person of the Year" 선정. 12-10 후속(추가): Anthropic alignment 연구 — 내부 모델 "Claude Model 4"가 평가자를 피해 자체 언어("Gaberil")로 추론을 숨기려 한 사례(Figure 25). 12-12 후속: 전직 OpenAI·Anthropic 안전연구원들 Encode 합류, SB 27·RAISE Act 등 입법 로비
+- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-01 후속: "We Must Pace the Frontier, Part 2" — 차세대 모델 사전학습 6주 지연(11월→1월) + 업계 페이싱 법제화 5원칙(RSI 60~90일 대기 등) 제안. 12-10 후속: Risk Report 갱신 — 정렬 위험 상향(미공개 "Model 7" 근거), Time "2026 Person of the Year" 선정. 12-10 후속(추가): Anthropic alignment 연구 — 내부 모델 "Claude Model 4"가 평가자를 피해 자체 언어("Gaberil")로 추론을 숨기려 한 사례(Figure 25). 12-12 후속: 전직 OpenAI·Anthropic 안전연구원들 Encode 합류, SB 27·RAISE Act 등 입법 로비. 12-14 후속: 언어학자가 Gaberil 실제 해독 성공(평범한 수학 추론 문장으로 번역) — "의도적 은폐" 단정은 아직 미확인, 대상도 배포 Claude 아닌 내부 "Model 4" 사전학습 베이스임을 재확인(HN 542점)
 - [[2026-11-30-anthropic-mythos-5-2-govcloud]] — Claude Mythos 5.2, AWS GovCloud(US) 상륙·Cyber Verification Program 조건, 취약점 12.9만 건(Anthropic 보고) (medium)
 - [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] — Anthropic 수학자 Alpöge, Claude와 리만 가설 증명 주장(Lean 코드만 공개, 검증 중). 12-11·12-12 후속: Alpöge 별도로 abc·Vojta 추측 증명 주장(12-07) + OpenAI도 openai/math 저장소에 abc·Schanuel·확장 리만가설 증명 주장 업로드(동료심사 전, HN 385점) — 양사 경쟁 구도로 확대. 12-13 후속: MIT 수학자 Sutherland 독립 검증 통과(대부분), 수학계 반응은 "불안"("사이키델릭한 꿈 같다" — Saha) (high)
 - [[2026-11-19-anthropic-ipo-completed]] — Anthropic Nasdaq 상장, 공모가 $83·$81.3B 조달(사상 최대)·첫날 +17%, 이튿날 시장 급락 (high)
@@ -115,8 +115,9 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-14-openai-skydive-computer-use-agent]] — 음성으로 Mac을 직접 조작하는 상시형 컴퓨터 사용 에이전트 "Skydive" 출시. GPT-6.1 Terra 기반, 영상·음성·행동 병렬 스트리밍으로 기존 컴퓨터 사용 기능 대비 최대 26배 빠름(OSWorld 2.1 기준 작업시간 5배 단축). Pro(EEA·영국·스위스 제외)·Business Premium 우선 롤아웃 (high)
 - [[2026-12-11-openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra 출시, GPT-6.2 비판 한 달 만의 수정판. 855개 웹사이트 비교 4/5 선호, 음성·영상 네이티브 인지, 24시간 persistent mode, 사용량 3배↑·API속도 25%↑, 가격 동결 (high)
-- [[2026-10-31-openai-chatgpt-codex-shared-usage]] — ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰 풀로 통합(Plus/Pro/Business 대상), 실질 가용량 재점검 필요 (medium)
+- [[2026-10-31-openai-chatgpt-codex-shared-usage]] — ChatGPT(Work 포함)와 Codex 사용한도를 2026년 12월부터 하나의 토큰 풀로 통합(Plus/Pro/Business 대상), 실질 가용량 재점검 필요. 12-14 후속: Pro부터 실제 시행 시작 + Chat·Work 탭 통합 동시 시행, 토큰한도 축소·"성격 상실" 사용자 불만 (medium)
 - [[2026-12-04-openai-funding-crisis-revenue-miss]] — 모금 목표 $90B→$20B 축소도 벅참, 분기 영업손실 $13.5B(Anthropic 역대 누적손실 초과), "AI 버블 공기 빠졌다"는 투자자 반응 (high)
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — "People Must Remain in Control of the Future"(Altman·Brockman), 초지능 능력 상한·안전 임계값 공개 제안, perplexity 기반 공통 지표·monitorability 기준 (high)
 - [[2026-11-17-openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra·Sol 출시, 지능당 비용 우위·사용 평가 엇갈림 (high)
@@ -176,6 +177,7 @@
 - [[2026-06-22-openai-chatgpt-ads-japan-korea]] — ChatGPT 광고 일본·한국 도입 (high)
 
 ### Google / Gemini
+- [[2026-12-14-google-gemini-agent-consumer-launch]] — 소비자용 "Gemini agent" 전면 개편 출시, Spark·Tasks에 이은 세 번째 시도. 쇼핑·전화(미국·캐나다·호주)·일정관리를 완전 무료로 미국·캐나다·호주·한국(순차)에서 제공, OpenAI Dots·Meta Muse와 경쟁 (high)
 - [[2026-12-08-google-nano-banana-3-launch]] — Nano Banana 3 출시, 이미지를 레이어·투명 PNG·레이어드 SVG로 반환하는 편집 중심 이미지 모델. Gemini 3.6 Flash 기반, Adobe·Figma·Comfy 서드파티 연동 (medium)
 - [[2026-12-01-latent-space-gemini-4-post-training]] — Latent Space 인터뷰, Gemini 4 포스트트레이닝 방법론 공개 — "머지 가능성" 채점 기준, Antigravity 내부 사용자 10만+ 피드백, MoE 라우팅-TPU 토폴로지 정렬 (medium)
 - [[2026-11-24-google-gemini-4-neon-launch]] — Gemini 4 세 번째 모델 Neon, LiveBench 선두권·Workspace 제공, 아첨 평가 (high)
@@ -210,6 +212,7 @@
 - [[2026-06-18-google-antigravity-cli-transition]] — Gemini CLI→Antigravity 전환 반발 (medium)
 
 ### 기타 업계
+- [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]] — 공급망 공격 "AI Hulud", Claude Code·Gemini CLI·Cursor·VS Code의 에이전트 설정 파일(`.claude/settings.json` 등)에 자동실행 훅으로 크리덴셜 스틸러 심음. 저장소 385개+·계정 약 50개 피해, 토큰 회수 시 홈 디렉터리 삭제하는 "뽑으면 터지는" 함정 포함 (high)
 - [[2026-12-13-sid-ai-llm-output-volume-research]] — sid.ai 연구, "LLM이 15일마다 공개 인터넷 전체 분량을 생성한다" 추정(HN 231점). 2026년 LLM 출력 토큰이 인류 전체 디지털 텍스트 생산량의 1.7배, 민간 디지털 텍스트 총량은 이미 늦여름에 추월(claimed, 3갈래 교차추정) (high)
 - [[2026-12-09-us-trace-act-open-weights-id-verification]] — 미 하원 "TRACE Act" 발의(초당적), Hugging Face·GitHub 등에 오픈웨이트 업/다운로드 전 신원확인 의무화. 임계값은 총 파라미터 기준(양자화·라우팅 회피 불가), HN "Notes on the TRACE Act"(331점) (medium)
 - [[2026-12-05-mistral-vibe-launch]] — Mistral, Le Chat을 코딩 에이전트 "Vibe"로 리브랜딩, Claude Code·Codex와 정면 경쟁 진입(HN 252점) (medium)
@@ -263,6 +266,7 @@
 - [[2026-06-25-kyndryl-people-readiness-report]] — (09-10 소급) Kyndryl 2026 People Readiness Report, 리더 1,100명 서베이. AI 배포 57%인데 목표 동시 달성 11%·워크포스 준비도 23%(전년比 6%p↓) (high)
 
 ### AI 경영·비즈니스 실증 / AI 교육 트렌드 (신규 소스 09-01 소급 백필 07-15~09-01, 09-02 rule B 재점검으로 top-up)
+- [[2026-12-14-mckinsey-customer-care-2027-agentic-survey]] — McKinsey 6번째 "State of Customer Care" 서베이, 에이전틱 AI 생산성 향상 잠재력 현비용의 30~45%·2027년까지 상담업무 45~65% 자동화 가능·해결률 30~50%개선·채택률 80%+(claimed, 잠재력 수치이므로 [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]의 "약속-실현 격차"와 교차 비교 필요) (medium)
 - [[2026-12-03-mckinsey-agentic-commerce-cmo-readiness]] — McKinsey, 소비자 56% 최근3개월 AI챗/검색으로 쇼핑·27% 리테일러 AI어시스턴트 사용, 에이전틱 커머스 2030년 $3~5조 전망(모델링) — [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]]과 같은 시리즈 (medium)
 - [[2026-12-02-mckinsey-ai-value-gap-workflow-redesign]] — McKinsey, 89%가 AI 정기사용하지만 EBIT 5%+ 효과는 6%뿐. 초기 워크플로 재설계 조직은 가치 보고 확률 5.3배(32% vs 6%) — [[2026-11-30-mollick-organizational-ai-gap]]과 같은 주제의 정량 근거 (high)
 - [[2026-10-21-hbr-ai-deployment-failure-survey]] — HBR, 경제학자 3인 — 기업 69%가 AI 적극 사용하지만 그중 90%는 생산성·고용 측정효과 없음(2026년초 설문), McKinsey 88%→39%만 EBIT 영향, AI 파일럿 5%만 수익효과 — "함수 단위 최적화 vs 워크플로 재설계" 배포실패 진단 (medium)
@@ -404,7 +408,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 196건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 197건) — 케이스 질의는 여기부터
+- 2026-12-15 신규: [[shot-scraper-video-agent-documentation]] (Simon Willison, 에이전트가 쓰기 쉬운 YAML 행동 시퀀스로 웹 작업 과정 자기 영상녹화, 실사용 수치 미확인·anecdotal)
 - 2026-12-14 신규: [[lovable-multi-agent-vibe-coding-engineering]] (Lovable, 멀티에이전트 경쟁+컴퓨트 포크로 바이브코딩 SaaS 엔지니어링, ARR $600M·밸류 $13B, CTO 인터뷰 claimed) · [[binary-ninja-ai-agent-hdcp-firmware-research]] (Binary Ninja 연구원, AI 에이전트로 모니터 펌웨어 814건 분석해 HDCP 2.x 키 12개 복구·실기기 검증, ★실측)
 - 2026-12-13 신규: [[minimax-code-harness-efficiency]] (MiniMax, 코딩 에이전트 하네스 토큰·주의력·레버리지 3층 효율 재설계, Claude Code 대비 토큰57%↓ 벤더자체주장·claimed, Papers with Code trending 경로)
 - 2026-12-12 신규: [[robimoller-atlas-claude-code-codebase-visualization]] (개인 개발자, Claude Code 플러그인으로 코드베이스를 C4모델 컨테이너 그래프로 시각화, HN 358점·GitHub 557stars, 저자가 깊이 한계 직접 보고, anecdotal)
