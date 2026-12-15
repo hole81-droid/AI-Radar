@@ -94,8 +94,34 @@ AI를 만드는 회사가 "우리 회사 안에서 AI가 일자리를 어떻게 
 병목)을 덧붙인다 — 에이전트를 늘릴수록 생산성이 자동으로 느는 게 아니라, 사람이 감당할 수
 있는 "동시 관리 에이전트 수"가 새로운 제약이 된다는 뜻이다.
 
+## 12-15 후속 — "에이전트 43,000개 vs 직원 5,300명", 팀 규모가 또 다른 변수로
+
+The Anthropic Institute가 2026-12-15 "Evidence from scaling agents at Anthropic" 보고서로
+같은 "자사 실측" 시리즈에 새 수치를 더했다. 이번 초점은 "몇 명이 대체됐나"가 아니라
+**"한 사람이 몇 개의 에이전트를 동시에 관리하는가"**다.
+
+- **규모**: 2026-10 기준 사내 최대 플랫폼에서 동시 가동 에이전트 약 **43,000개**(8월
+  약 30,000개) — 직원 수 약 **5,300명**을 크게 웃돈다.
+- **팀 구성 변화**: 에이전트의 72%가 10개 이상 팀으로 작동(3월엔 1%). 연구자 1인당 동시
+  관리 에이전트 수 중앙값이 3월 약 3개 → 10월 약 10개, 상위 10%는 최대 7개 → 50개.
+- **작업 성격**: 풀타임 1주일 이상 걸리는 작업이 차지하는 산출 토큰 비중이 3월 4% →
+  10월 약 **70%**로 급증 — "짧은 작업 위임"에서 "장기 과제 위임"으로 이동.
+- **R&D 기여도**: Claude가 주도한 AI R&D 작업 비중이 2월 1% 미만 → 8월 **26%**.
+- **생산성**: 10월 작업량이 3월 대비 약 **200배**. 3월 분량을 재현하는 데 걸리는 시간이
+  31일 → 3.8시간으로 단축.
+- **팀 규모 확장 계수**: 14개 내부 테스트에서 0.38~0.91 범위. 100에이전트 팀이 10에이전트
+  팀보다 50% 목표 달성은 약 4배, 95% 목표는 약 10배 빠르다 — 단, 선형(10배 인원→10배
+  성과)에는 못 미친다는 뜻이기도 하다.
+
+**본문 결론과의 연결**: 10-18 본문이 "메타워크(에이전트 관리) 비중 증가"로 보여준 현상을
+이번 보고서는 "한 사람이 동시에 관리하는 에이전트 수"라는 더 구체적인 지표로 재확인한다.
+"에이전트를 늘릴수록 성과가 느는 속도는 둔화하지만(확장 계수<1), 그래도 늘리는 쪽이 압도적으로
+유리하다"는 수치(4배·10배 가속)가 "팀 규모"를 조직 설계의 새로운 변수로 올려놓는다.
+
 ## 출처
 
 - [Anthropic — How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic)
 - [Fortune — 'An army of Claudes, with every one asking for my attention'](https://fortune.com/2026/10/19/work-botsitting-meetings-army-of-claudes-anthropic/)
+- [The Anthropic Institute — Evidence from scaling agents at Anthropic (2026-12-15)](https://www.anthropic.com/institute/scaling-agents)
 - 관련: [[2026-10-18-anthropic-public-benefit-fund-ipo-pledge]]
+- raw: `raw/2026-12/anthropic-evidence-scaling-agents-report.md`

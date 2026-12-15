@@ -147,6 +147,29 @@ Claude가 이론물리학 미해결 계산(9-루프 산란 진폭)을 완주하�
 통과한 사례 — "결승선을 목표보다 먼저 써라" 원칙의 과학 연구 버전. 상세 아키텍처·
 벤치마크는 [[2026-09-25-anthropic-claude-nine-loop-amplitude]] 참조.
 
+## 실전 사례 추가 — "루프 엔지니어링 9원칙" + 엇갈린 커뮤니티 반응 (2026-12-16 추가)
+
+개발자 Jonathan Nen이 2026-12-15 공개한 "Principles of Loop Engineering"이 HN에서
+**479점·319 댓글**로 화제가 됐다 — 이 개념이 뜬 지 반 년 만에 처음으로 "실전에서 하루
+수백 건 규모로 돌려본" 구체적 운영 원칙과 수치가 제시된 사례다.
+
+**9원칙**: ① 배압(PR 큐가 차면 출력 정지) ② 순환 피하기(루프마다 다른 산출물 소유)
+③ 루프 닫기(배포 후 지표로 피드백 수집) ④ 단일 목적(루프당 측정 가능한 목표 하나)
+⑤ 하네스는 코드베이스 안에(테스트 인프라·지침을 레포에 보관) ⑥ 뺄셈 허용(리팩터링·폐기도
+루프의 일) ⑦ 빠른 피드백(2분 미만 빌드) ⑧ 권한 분리(루프는 자기 지침을 스스로 못 고침)
+⑨ 안전장치(정지 트리거+수동 킬스위치).
+
+**실측 수치**: 자동화로 **일일 100~200건 PR 병합**까지 확장(사람 리뷰를 늘리지 않고).
+automerge 95%에서 하루 200건 중 수동 리뷰 10건이면 충분. 프롬프트 반복 개선으로 저품질
+PR 비율 33%→8%.
+
+**엇갈린 반응**: 상위 댓글 중 하나(weego)는 "은유로 억지로 엮은 재활용 아이디어 — 일관성·
+실용성이 거의 없다", "새 유행어로 존재감을 유지하려는 개발자가 많다"고 비판 — 용어 자체에
+대한 피로감이 여전히 상당하다는 신호다. 이 위키의 기존 수집 사례(Mozilla 423건, 조코딩
+맥북가이버류 cron 자동화)와 비교하면 **숫자의 겹치는 패턴**(품질 게이트를 좁혀 자동화
+범위를 늘리는 것)은 확인되지만, "루프 엔지니어링"이라는 이름표 자체의 유용성에는 실무자
+사이에서도 이견이 있다.
+
 ## 출처
 
 - [Andrej Karpathy — autoresearch (GitHub, 2026-03)](https://github.com/karpathy/autoresearch) — 원류 저장소, README가 1차 출처
@@ -157,3 +180,5 @@ Claude가 이론물리학 미해결 계산(9-루프 산란 진폭)을 완주하�
 - [Hacker News — Harness Engineering for Self-Improvement (2026-08-04 화제, 118점)](https://news.ycombinator.com/item?id=49164896)
 - [AX LABS — AI 에이전트 하네스 엔지니어링 6계층 가이드 (2026-08-31)](https://theaxlabs.com/blog/harness-engineering-6-layer-guide)
 - [Exponential View — Seven lessons for managing AI agents (2026-08-05, 일부 페이월)](https://www.exponentialview.co/p/seven-lessons-for-managing-ai-agents)
+- [Jonathan Nen — Principles of Loop Engineering (2026-12-15)](https://jonathannen.com/principles-of-loop-engineering/)
+- [Hacker News — Principles of Loop Engineering (2026-12-15, 479점)](https://news.ycombinator.com/item?id=50903585)

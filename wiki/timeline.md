@@ -8,6 +8,10 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-15** — The Anthropic Institute, "Evidence from scaling agents at Anthropic" 공개 —
+  동시 가동 에이전트 약 43,000개(직원 약 5,300명을 압도), 에이전트의 72%가 10개 이상
+  팀 구성(3월 1%), Claude가 주도한 AI R&D 작업 비중 1%미만→26%, 작업량 10월이 3월
+  대비 약 200배 → [[2026-10-18-anthropic-employment-report]] 12-15 후속
 - **12-14** — Google, 소비자용 "Gemini agent" 전면 개편 출시 — 쇼핑·전화(미국·캐나다·
   호주)·일정관리를 완전 무료로 미국·캐나다·호주·한국(순차)에서 제공, OpenAI Dots·
   Meta Muse와 경쟁 → [[2026-12-14-google-gemini-agent-consumer-launch]]

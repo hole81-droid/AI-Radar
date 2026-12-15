@@ -57,6 +57,8 @@ uses: [course, ax]
 
 ## 개발 자동화 (dev-automation)
 
+- [[agent-s4-evolving-agent-interfaces]] — Agent S4(메타에이전트+모집단 진화, subagents)로 컴퓨터 사용 에이전트의 인터페이스 자체를 설계·진화시켜 작업을 수행 → OSWorld V2 성공률 4.7배↑, Claude Opus·GPT-5.5를 더 낮은 비용으로 상회 (실측, prototype)
+- [[manifest-harbor-agent-eval-standard]] — Harbor(샌드박스+verifier+병렬 trial, cli-pipeline)로 AI 에이전트 평가(eval) 인프라 표준화를 수행 → 주당 처리 토큰 500조→600조+, 대학·프론티어 랩 공통 채택 (자사 주장, production)
 - [[linear-agents-create-half-of-issues]] — Linear가 MCP 서버·에이전트 플랫폼(mcp)을 활용해 이슈 생성·분류를 에이전트에 이관 → 에이전트 생성 이슈 3%→50% 초과, ARR $1억+ (COO 주장, production)
 - [[openai-amd-chip-design-rtl-rewrite]] — OpenAI 모델로 RTL 재작성+시뮬·EDA 검증(cli-pipeline)을 활용해 칩 블록 최적화를 수행 → 셀 면적 10~15%↓, AMD GPU IP PPA 최대 14%↑ (주장, production)
 - [[architect-labs-frostbite-ai-designed-cpu]] — 에이전트 군집+Lean 계약(subagents)으로 CPU 설계 전 과정을 수행 → 성능/전력 4.59배(비교 대상 비공개, 독립 검증 불가, prototype)

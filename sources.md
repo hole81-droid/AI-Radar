@@ -511,6 +511,13 @@ curl -s "https://paperswithcode.co/api/v1/papers/trending?limit=30"
 - 개별 게시물 본문·댓글이 필요하면 퍼머링크에 `.rss`를 붙여 curl로 받는다. WebFetch는
   reddit 도메인을 거부하므로 시도하지 말 것(토큰 낭비).
 
+> ⚠️ **2026-12-16 실측 — 새 실패 모드**: `www.reddit.com/.../top/.rss?t=day` 요청이 이번
+> 스캔에서 r/ClaudeAI·r/AI_Agents 둘 다 `rss.reddit.com`으로 리다이렉트된 뒤
+> `<title>Not Found</title>`(빈 feed, HTTP 200)를 반환했다 — 429도 로그인 302도 아닌 새로운
+> 패턴. 25초 간격 재시도로도 동일했다. 원인 미확인(Reddit 쪽 RSS 라우팅 변경 추정). 다음
+> 스캔에서 재확인하고, 반복되면 이 섹션을 "RSS 경로 사망"으로 갱신할 것 — 오늘은 HN
+> Algolia로 대체해 커뮤니티 화제를 수집했다.
+
 | 소스 | 접근 URL | 2026-09-07 실측 | 비고 |
 |---|---|---|---|
 | r/ClaudeAI | https://www.reddit.com/r/ClaudeAI/top/.rss?t=day | 200, 25건 | Claude·Claude Code 활용, 에이전트 사례 多 |

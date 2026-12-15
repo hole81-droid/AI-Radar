@@ -4542,3 +4542,24 @@ git 작업을 수행하지 않음. 참고: `scan/2026-12-13` 브랜치(12-11~14�
 
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-15` (12-11~15 전체 통합, 위 사유로
 `gh` 자동화 불가 — GitHub 웹에서 수동 머지 요망)
+
+## [2026-12-16] scan | 항목 10건, 반영 5건
+
+업무 적용 Case 2건(Agent S4 — 컴퓨터 사용 에이전트의 자가 인터페이스 진화, OSWorld V2
+4.7배↑ 실측 / Harbor — Manifest의 AI 에이전트 평가 인프라 표준화, 주당 처리 토큰
+500조→600조+)을 use-case 페이지로 신규 반영. 빅 뉴스 3건 중 Claude Partner Network
+한국·일본 리셀러 출범(삼성SDS·LG CNS·SK AX·MegazoneCloud)은 신규 update 페이지로,
+Anthropic "Evidence from scaling agents"(에이전트 43,000개 vs 직원 5,300명)는 기존
+[[2026-10-18-anthropic-employment-report]]에 12-15 후속으로 병합, Anthropic·OpenAI·
+Meta의 러시아 징집사기 네트워크 공동차단은 단발성으로 판단해 뉴스레터에만 기록.
+커뮤니티 화제 중 "루프 엔지니어링 9원칙"(HN 479점, 일일 PR 100~200건 실측치 vs
+"재활용 아이디어" 비판)은 [[loop-engineering]] 개념 페이지에 새 절로 반영, AgentJam
+런칭(HN 82점)은 뉴스레터에만. YouTube 픽은 조코딩 "맥북가이버" 지무비 편(세부 미확인,
+YouTube픽으로만 소개)·Varun Mayya의 Skydive 데모·AI Frontier Korea 신규업로드 없음
+확인 3건. index.md·case-catalog.md·timeline.md 교차링크 갱신 완료.
+
+Reddit RSS(`www.reddit.com/.../top/.rss?t=day`)가 이번 스캔에서 r/ClaudeAI·r/AI_Agents
+모두 "Not Found"(rss.reddit.com 응답) 반환 — 09-07에 확정했던 접근법이 막힌 새로운
+실패 모드로 보인다(원인 미확인, 다음 스캔에서 재확인 필요). 오늘은 HN Algolia로 대체.
+
+오늘은 월요일이 아니므로 Udemy 주간 점검 대상 아님.
