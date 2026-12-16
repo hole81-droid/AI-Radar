@@ -208,6 +208,7 @@ uses: [course, ax]
 - [[liamottley-kylon-accounting-firm-automation]] — Kylon(노코드 AI 에이전트 플랫폼, vibe-coding)으로 영국 회계법인의 working paper(전표) 수작성을 4일 만에 자동화 → 회계사 25명 주당 20시간+ 절감 목표(사람 최종 서명 유지, 자체 홍보 영상·미검증) (주장)
 - [[capital-one-ai-audit-fraud-customer-service]] — Capital One이 자체 데이터 인프라(Databolt 토큰화+지식그래프, mcp)를 활용해 사기 탐지·고객상담 요약·감사 리스크 컴플라이언스를 수행 → 통화요약 오류 85%↓, 감사 업무 5시간→3분(30명·수개월간 5,000시간 절감) (실측)
 - [[exm7777-accounting-codex-browser-automation]] — Codex+agent-desktop+browser-use로 cli-pipeline+browser-agent를 활용해 월말 영수증 다운로드·송장 대조를 수행 → 처리시간 3시간↑→1시간 이내 (claimed, 개인 1인·2차 출처)
+- [[nubank-mcp-banking-agents]] — Nubank가 mcp를 활용해 ChatGPT·Claude 등 외부 AI 비서에게 계좌 조회·Pix 결제 준비를 맡기되 실행은 100% 사람 승인(mcp)으로 수행 → 12-14 일부 고객 대상 출시(pilot), 운영 지표는 미확인 (measured: 출시 사실만)
 
 ## 개인 생산성 (personal-productivity)
 
@@ -237,7 +238,7 @@ uses: [course, ax]
 - [[bersin-multiagent-hr-architecture-governance]] — 멀티 에이전트 HR 시스템(8개 수퍼에이전트·150+ 세부 에이전트)의 오케스트레이션·거버넌스 6개 결정 프레임 → ISS North America·Great Wolf Resorts·Costa Coffee·DBS Bank·ASICS·Mastercard가 거버넌스 선설계로 도입 성공 (애널리스트 전달, 정량 수치 비공개)
 - [[bank-of-america-academy-ai-upskilling-200k]] — Bank of America가 사내 러닝 조직 The Academy로 AI 대화 시뮬레이터 기반 3단계 역량육성을 20만 명에 운영 → 사내 AI 어시스턴트 분기 1.69억 회 사용, 신규 채용의 45%를 내부 이동으로 충원 (주장, 자사 발표를 MIT Sloan이 전달)
 - [[cornerstone-workforce-ai-platform]] — Cornerstone Workforce AI(skills+subagents)로 인재 식별·이탈위험 관리·프로젝트 기반 배치·맞춤 개발계획을 자동화 → 의료기관 사례 3,000만~4,000만 달러 절감 기대 (주장, 벤더 보고치)
-- [[bersin-galileo-jupiter-hr-ai]] — Galileo(Josh Bersin Company)로 second-brain형 HR 지식 코퍼스를 mcp 방식 주입을 활용해 Copilot·Workday·ServiceNow 등 기존 에이전트에 HR 전문성을 이식 → 1,000개 이상 기업 사용 주장, 토큰 1/10·환각 제거 주장 (주장, 벤더 발표)
+- [[bersin-galileo-jupiter-hr-ai]] — Galileo(Josh Bersin Company)로 second-brain형 HR 지식 코퍼스를 mcp 방식 주입을 활용해 Copilot·Workday·ServiceNow 등 기존 에이전트에 HR 전문성을 이식 → 1,000개 이상 기업 사용 주장, 토큰 1/10·환각 제거 주장 (주장, 벤더 발표; 12-16 후속: EY 조사 인용 "에이전트 99% 중대오류 경험"·도입률 41%/83% 수치로 grounding 필요성 보강, claimed)
 - [[hardman-ld-teams-build-vs-buy-ai-tools]] — L&D 팀이 Claude Projects·커스텀 GPT·Gemini Gem(skills+prd-driven)을 활용해 벤더 구매 대신 사내 맞춤 AI 도구를 자체 제작 → 콘텐츠 생산량이 아니라 의사결정 품질·과정 제작 절제를 성과로 재정의 (일화, 특정 기업명·정량 수치 없음)
 - [[fountain-claude-hiring-onboarding-multiagent]] — Fountain이 Claude(Sonnet·Opus, subagents)로 오케스트레이터+전문 서브에이전트를 활용해 프런트라인 채용·온보딩·심사를 자동화 → 심사 50%↓, 전환율 2배, 물류센터 충원 1주+→72시간 (claimed, 벤더 공식 고객사례)
 

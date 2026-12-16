@@ -8,6 +8,10 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-15** — Anthropic Economic Index 월간 리포트 "Undercurrents" 공개 — AI가
+  2025년 이후 美 노동생산성 성장에 연 0.3~1%p 기여(보수적 추정), AI 노출도 높은
+  산업 시간당 산출 20%↑(낮은 산업 3%↑)인데 고용·임금 추세는 아직 무변화,
+  4년제 컴공 전공 등록 2024년 정점 대비 20%↓ → [[2026-12-15-anthropic-economic-index-undercurrents]]
 - **12-15** — The Anthropic Institute, "Evidence from scaling agents at Anthropic" 공개 —
   동시 가동 에이전트 약 43,000개(직원 약 5,300명을 압도), 에이전트의 72%가 10개 이상
   팀 구성(3월 1%), Claude가 주도한 AI R&D 작업 비중 1%미만→26%, 작업량 10월이 3월

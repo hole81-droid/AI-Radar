@@ -4574,3 +4574,38 @@ Reddit RSS(`www.reddit.com/.../top/.rss?t=day`)가 이번 스캔에서 r/ClaudeA
 `ALLOW_MAIN_PUSH` 우회 없이 브랜치만 남겨둔다 — GitHub 웹에서 수동 머지 요망.
 
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (12-11~16 전체 통합)
+
+## [2026-12-17] scan | 항목 약 15건 스크리닝, 반영 7건
+
+가이드·구루 채널(Simon Willison·Lilian Weng·Addy Osmani·Latent Space)은 전부 정체
+(최신 게시물이 09-16 이전이거나 어제 이미 다룬 사건)라 신규 채택 없음. AX LABS
+블로그도 최신 글이 12-08에서 정체 지속. Papers with Code trending·HF daily papers는
+에이전트 계열 후보(Hydra·CAMEL Framework·SkillRefiner 등)를 확인했으나 비즈니스
+적용 각도가 약하거나 reproducibility 확인에 필요한 추가 조사 대비 가치가 낮다고
+판단해 오늘은 채택 보류. 기업 인재개발·L&D 소스(Josh Bersin)에서 신규 글 1건 확보.
+
+업무 적용 Case 2건을 use-case로 반영: [[nubank-mcp-banking-agents]](신규 — Nubank가
+mcp로 ChatGPT·Claude 등 외부 AI 비서에 계좌조회·Pix결제 준비를 열되 실행은 100%
+사용자 승인, 12-14 일부 고객 출시) / [[bersin-galileo-jupiter-hr-ai]](기존 페이지에
+12-16 후속 절 추가 — Josh Bersin "Every AI Agent Needs A Brain", EY 조사 인용
+"에이전트 99% 중대오류 경험"·도입률 41%/83% 수치로 grounding 필요성 보강).
+
+빅 뉴스 3건 중 Google Gemini Live Duplex 1·Live 1 동시 출시(완전 양방향 음성 모델,
+Artificial Analysis Speech-to-Speech Index 1위 주장)는 신규 update 페이지로 반영,
+Anthropic Economic Index 월간 리포트 "Undercurrents"(AI 노동생산성 기여 연 0.3~1%p,
+고용·임금은 무변화, 컴공 전공등록 20%↓)도 신규 update 페이지로 반영. McKinsey
+"에이전트에게는 마스터데이터관리가 필요하다"는 기업명·수치 없는 프레임형 글이라
+페이지화 없이 뉴스레터에만 기록.
+
+커뮤니티 화제 2건은 뉴스레터에만 기록(페이지화 대상 아님): "Ask HN: How do I stop
+getting dumber"(651점, Simon Willison 직접 댓글 — AI 과의존·학습 저하 논쟁),
+"Why I believe Anthropic is not trustworthy"(118점, 안전 담론 vs 실제 행동 간극 논쟁).
+YouTube 픽은 Dan Martell(ChatGPT Skydive 실사용)·조코딩(오픈소스 영상통화 모델)
+2건, AI Frontier Korea는 신규 업로드 없음 확인.
+
+Reddit RSS(`www.reddit.com/.../top/.rss?t=day`)가 오늘도 r/ClaudeAI에서 404
+"Not Found" 반환 — 12-16에 이어 2일 연속 같은 새 실패 모드 재현. HN Algolia로
+전량 대체 운영. index.md·case-catalog.md·timeline.md·wiki/tools/gemini.md·
+wiki/players/anthropic.md 교차링크 갱신 완료.
+
+오늘은 월요일이 아니므로 Udemy 주간 점검 대상 아님.
