@@ -4642,3 +4642,5 @@ Alpöge "반과학적 행태" 학계 비판), [[2026-12-09-us-trace-act-open-wei
 후속으로 반영돼 있어 중복 생성 방지(dedup 확인 후 스킵). loop-engineering·
 claude-code 허브·gemini 허브·anthropic/openai 플레이어 페이지·case-catalog·
 timeline·index 교차링크 갱신. Udemy 주간 점검 대상 아님(금요일).
+
+⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh 명령 권한 거부, 12-11~18 통합 브랜치)
