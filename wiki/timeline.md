@@ -8,6 +8,29 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-17** — Anthropic, "Claude Conjectures" 공개 — Claude가 공개 유전체·단백질
+  데이터에서 생성한 생물학 가설 수백 건 카탈로그, 검증 유도용 최대 $100M 그랜트
+  (프로젝트당 $120K 현금+$100K 크레딧) → [[2026-12-17-anthropic-claude-conjectures-biology]]
+- **12-16** — Google, 프론티어 사이버보안 모델 "Gemini Titanium" 공개 — SEC-Bench Pro
+  92.2%, Chrome 테스트 경쟁 모델 대비 검증된 취약점 5배, 접근은 "Fairwind Beacon"
+  등급 한정 → [[2026-12-16-google-gemini-titanium-launch]]
+- **12-16·12-17** — 코네티컷대 교수 Lozano-Robledo, "Condemn Alpöge and Anthropic's
+  anti-scientific behavior" 발표(HN 304점) — Anthropic 수학자 Alpöge가 정리명을
+  무작위 문자열로 바꿔 인간이 해독 불가능한 Lean 코드 1,450만 줄을 설명 없이
+  공개했다고 비판. 12-14에는 OpenAI도 별도로 $100만 상금의 Beal 추측 증명을
+  주장(외부 검증 전) → [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]
+- **12-16** — Anthropic, Claude Code 공식 베스트 프랙티스 대폭 개정 — "프롬프트 대신
+  루프를 설계하라", 사람 역할이 매단계 승인→초기지시+최종검토로 축소
+  → [[anthropic-claude-code-best-practices-loop-design]], [[loop-engineering]]
+- **12-16** — Open Intelligence Foundation, TRACE Act 반대 의회 청원 공개(HN 1,218점)
+  — "AI 모델 지식을 밀수품처럼 규제 말라"며 수정헌법 1조 근거 주장
+  → [[2026-12-09-us-trace-act-open-weights-id-verification]] 12-16 후속
+- **12-16** — 개발자 Saad Kamal, OpenAI Skydive(12-14 출시) 오픈소스 대항마 "Opensky"
+  공개(HN 590점) — 로컬 Whisper+멀티 모델 백엔드로 macOS·Windows·Linux 데스크톱
+  음성/텍스트 제어, 공개 수일 만에 4.7k 스타 → [[opensky-skydive-open-source-clone]]
+- **12-15** — Google, "Gemini Decision 2" 공개(Decision-1 한 달 만의 후속) — Artificial
+  Analysis Decision Index 66→79점, 지연 120~170ms, 출력 토큰 무료
+  → [[2026-12-15-google-gemini-decision-2-launch]]
 - **12-15** — Anthropic Economic Index 월간 리포트 "Undercurrents" 공개 — AI가
   2025년 이후 美 노동생산성 성장에 연 0.3~1%p 기여(보수적 추정), AI 노출도 높은
   산업 시간당 산출 20%↑(낮은 산업 3%↑)인데 고용·임금 추세는 아직 무변화,

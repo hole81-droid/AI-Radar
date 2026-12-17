@@ -4624,3 +4624,21 @@ GitHub 웹에서 수동 머지 요망.
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (12-11~17 전체 통합)
 
 오늘은 월요일이 아니므로 Udemy 주간 점검 대상 아님.
+
+## [2026-12-18] scan | 항목 약 25건 스크리닝, 반영 12건
+
+스캔 전 git pull 확인 — 다른 기기 변경 없음(local scan/2026-12-16이 origin과 동일,
+main은 12-10에서 정지). 신규 페이지: [[anthropic-claude-code-best-practices-loop-design]]
+(Claude Code 공식 베스트 프랙티스 "루프 설계" 개정) · [[opensky-skydive-open-source-clone]]
+(Skydive 오픈소스 클론) · [[perplexity-agent-api-browser-tool]] (Perplexity Agent API
+브라우저 도구) · [[2026-12-16-google-gemini-titanium-launch]] · [[2026-12-15-google-gemini-decision-2-launch]]
+· [[2026-12-17-anthropic-claude-conjectures-biology]]. 기존 페이지 후속 갱신 3건:
+[[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]](OpenAI Beal 추측 주장 +
+Alpöge "반과학적 행태" 학계 비판), [[2026-12-09-us-trace-act-open-weights-id-verification]]
+(Open Intelligence Foundation 반대청원, HN 1,218점 — importance medium→high),
+[[2026-10-31-openai-chatgpt-codex-shared-usage]](사용한도 통합 실사용 반응,
+대체로 부정적). Scaling Agents 연구(Anthropic Institute)는 HN·공식 블로그에서
+독립적으로 발견했으나 이미 [[2026-10-18-anthropic-employment-report]]에 12-15
+후속으로 반영돼 있어 중복 생성 방지(dedup 확인 후 스킵). loop-engineering·
+claude-code 허브·gemini 허브·anthropic/openai 플레이어 페이지·case-catalog·
+timeline·index 교차링크 갱신. Udemy 주간 점검 대상 아님(금요일).

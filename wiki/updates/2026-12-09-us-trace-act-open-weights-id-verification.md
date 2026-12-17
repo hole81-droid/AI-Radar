@@ -2,7 +2,7 @@
 type: update
 date: 2026-12-09
 tools: []
-importance: medium
+importance: high
 uses: [ax]
 source: https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
 ---
@@ -30,7 +30,28 @@ AI 모델**의 업로드·다운로드 전에 사용자 신원 확인을 의무�
 - AX: 오픈웨이트 모델을 사내에서 내려받아 쓰는 조직은 이 법안의 "다운로더 신원 확인" 요건이 통과 시 사내 조달 프로세스에 추가될 수 있음을 선제 인지할 필요가 있다.
 - 아직 발의 단계(미통과)다 — 확정된 규제로 쓰지 말고 "발의됨"으로만 인용할 것.
 
+## 12-16 후속 — Open Intelligence Foundation, 법안 반대 의회 청원 캠페인 공개(HN 1,218점)
+
+501(c)(3) 비영리 **Open Intelligence Foundation**이 2026-12-16 TRACE Act 반대 청원
+"We call upon Congress to protect open source and open-weight A.I."을 공개했다.
+시민·연구자·개발자·교육자·학생·단체 명의로 의회에 다섯 가지를 요구한다.
+
+1. TRACE Act(H.R. 11301)를 현재 형태로 거부할 것
+2. "계산적 표현"(computational expression)에 대한 수정헌법 1조 권리를 보호할 것
+3. 오픈소스·오픈웨이트 AI의 접근·배포를 유지할 것
+4. 대기업에 유리한 규제 포획을 막을 것
+5. 실제 보안 위험만 겨냥한 증거 기반 규제를 도입할 것
+
+핵심 논리는 법안의 "다운로더 신원 확인" 요건이 **AI 모델에 담긴 지식을 규제 대상
+"밀수품"처럼 취급**해 표현의 자유를 침해한다는 것, 그리고 과잉 규제가 대기업으로의
+기술 권력 집중을 심화시켜 독립 연구·경쟁·학술 접근을 위축시킨다는 것이다.
+
+이 청원이 HN에서 **1,218점**을 받아 12-09 발의 당시(HN "Notes on the TRACE Act" 331점)
+보다 훨씬 큰 반응을 얻었다 — 법안에 대한 반대 여론이 발의 초기보다 뚜렷하게 조직화·
+확산되고 있다는 신호다.
+
 ## 출처
 
 - [Latent Space AINews — TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)
 - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) · [HN(331점)](https://news.ycombinator.com/item?id=50862859)
+- 12-16 후속: [Open Intelligence Foundation — Protect Open Models](https://openintelligence.foundation/protect-open-models/) · [HN(1,218점)](https://news.ycombinator.com/item?id=50913048)

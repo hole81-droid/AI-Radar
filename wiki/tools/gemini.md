@@ -28,6 +28,13 @@ Google의 플래그십 AI 모델 패밀리이자 이를 기반으로 한 소비�
 - **Workspace 통합**: Docs의 "Help me create"(Drive·Gmail·Chat·웹 데이터 기반 초안 생성), "Match writing style" 등 Workspace Intelligence 기반 기능. ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html))
 
 ## 최근 주요 업데이트 (2026-04 ~ 2026-07)
+- **2026-12-16** — 프론티어 사이버보안 모델 **Gemini Titanium** 공개 — 취약점발견·
+  익스플로잇·리버스엔지니어링·SecOps·레드티밍 7개 영역, SEC-Bench Pro 92.2%, 접근은
+  신설 "Fairwind Beacon" 등급(핵심 인프라·동맹국 정부·인가 보안업체) 한정, 입력
+  $6/출력 $30(백만 토큰) → [[2026-12-16-google-gemini-titanium-launch]]
+- **2026-12-15** — **Gemini Decision 2** 공개(Decision-1 한 달 만의 후속) — 지연
+  120~170ms, Artificial Analysis Decision Index 66→79점, 영상·오디오 네이티브 평가
+  추가, 입력 $0.10/백만·출력 무료 → [[2026-12-15-google-gemini-decision-2-launch]]
 - **2026-12-16** — 실시간 음성 모델 **Gemini Live Duplex 1**(완전 양방향, 사람처럼
   끼어들며 대화)·**Gemini Live 1**(프로덕션용 정식 출시) 동시 공개 →
   [[2026-12-16-google-gemini-live-duplex]]

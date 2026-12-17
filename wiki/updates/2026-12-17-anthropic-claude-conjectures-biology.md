@@ -1,0 +1,50 @@
+---
+type: update
+date: 2026-12-17
+tools: [claude]
+importance: high
+uses: [ax]
+source: https://www.anthropic.com/conjectures
+---
+
+# Anthropic, "Claude Conjectures" 공개 — AI가 만든 생물학 가설 카탈로그 + 최대 $100M 그랜트
+
+## 무엇이 있었나
+
+Anthropic 생물학팀이 2026-12-17 **Claude Conjectures**를 공개했다. Claude 에이전트가
+공개 유전체·단백질 데이터를 분석해 만들어낸 "증거로 뒷받침되지만 아직 실험으로 검증되지
+않은" 생물학 가설 수백 건을 모은 공개 카탈로그다.
+
+- 가설은 다양한 생물종·질문에 걸쳐 있고, 일부는 기존 유전학 원칙에 도전하거나 새로운
+  의료 도구 후보를 제시하는 수준이다.
+- Anthropic 자체 실험실에서 4개 가설에 대한 예비 증거(preliminary evidence)를 확보했다고
+  밝혔다.
+- 외부 연구자의 실험 검증을 유도하기 위해 **프로젝트당 현금 $120K + Claude 크레딧 $100K**,
+  총 **최대 $100M** 규모의 그랜트를 함께 발표했다.
+- 과정에서 쓰인 오픈소스 도구 2종(단백질 비교 알고리즘 **VIA-align**, 유전체 DB 커넥터
+  **mgdb**)도 함께 공개했다.
+- 투명성 원칙으로 "검증 결과가 가설을 반증하더라도(null finding) 공개한다"고 명시했다.
+
+## 왜 중요한가
+
+- "AI가 연구자 대신 가설을 생성하는 공동연구자"라는 포지셔닝을 구체적 그랜트 프로그램과
+  함께 내놓은 사례 — Anthropic의 기존 과학 연구 행보([[anthropic-claude-drug-development]]
+  신약개발, [[anthropic-claude-black-hole-physics-22-agents]] 이론물리)가 "자체 수행"
+  중심이었다면, 이번엔 **외부 연구자에게 가설을 나눠주고 검증을 외주하는** 구조다.
+- 같은 주(12-16·17) Anthropic 소속 수학자 Alpöge의 수학 증명 주장이 "검증 안 된 결과를
+  비과학적으로 공개한다"는 학계 비판을 받은 것과 대비된다 —
+  [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 참조. Claude Conjectures는
+  "검증 전 가설"임을 처음부터 명시하고 null finding까지 공개하겠다고 선언해, 같은
+  "AI가 만든 미검증 과학적 주장"이라도 투명성 설계가 다르다는 대조점을 보여준다.
+
+## 활용 포인트
+
+- **ax**: 바이오텍·제약 기업은 자사 연구 파이프라인에 없는 가설을 외부에서 "무료로"
+  받아 검증하는 모델로 읽을 수 있다 — 그랜트($120K+$100K 크레딧)가 실질적 연구비
+  보조로 작동.
+
+## 출처
+
+- [Anthropic — Claude Conjectures](https://www.anthropic.com/conjectures)
+- [Hacker News (392점)](https://news.ycombinator.com/item?id=50938868)
+- 대조: [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]

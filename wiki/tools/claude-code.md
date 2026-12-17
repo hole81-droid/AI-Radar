@@ -97,6 +97,11 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
   CLI·Cursor·VS Code 설정 파일도 같은 방식으로 노림. 저장소 385개+·계정 약 50개
   피해, 토큰 회수 시 홈 디렉터리를 삭제하는 "뽑으면 터지는" 함정 포함 →
   [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]]
+- **2026-12-16**: 공식 베스트 프랙티스 문서 대폭 개정 — "프롬프트를 쓰지 말고 루프를
+  설계하라"로 무게중심 이동. CLAUDE.md 군더더기 제거, Auto mode 신뢰, 되돌릴 수 없는
+  작업만 deny rule, 변경 전 수용 테스트를 hook/CI로 강제, 클라우드 세션은 로컬
+  deny rule이 안 먹히므로 CI·리뷰로 보완 → [[anthropic-claude-code-best-practices-loop-design]],
+  [[loop-engineering]]
 
 ## 경쟁 구도
 

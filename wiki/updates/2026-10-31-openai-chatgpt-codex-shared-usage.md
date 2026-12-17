@@ -53,8 +53,32 @@ Work의 에이전트 도구(검색·파일·연동 앱 등)를 오가며 "따로
 줄어든다"는 우려가, Chat·Work 통합으로 두 가지 사용처가 물리적으로도 한 화면에
 합쳐지면서 더 직접적으로 체감되게 됐다.
 
+## 12-15 후속 — 공식 발표 문구 확정 + HN 반응은 "대체로 부정적"
+
+OpenAI 공식 ChatGPT 릴리스 노트가 "ChatGPT와 Codex가 이제 하나의 사용한도를
+공유한다"고 공식 문구로 확정했다. Instant chat은 한도 소진 후에도 계속 무제한이며,
+설정 > 사용량에서 잔여량·리셋 시각을 확인할 수 있다.
+
+같은 날 HN 스레드(160점·댓글 109개)의 반응은 **대체로 부정적**이었다.
+
+- 가장 큰 불만은 "유연성 상실" — Codex·Work를 많이 쓰는 사용자가 더 이상 ChatGPT
+  일반 대화를 "공짜 리서치 도구"로 못 쓰게 됐다는 것. "애초에 공유 한도 자체를
+  원하지 않는다"는 댓글도 있었다.
+- 여러 사용자가 "이번 건으로 Claude·Gemini의 기본 요금제를 알아보겠다"며 경쟁
+  서비스 이전 의사를 밝혔다.
+- OpenAI가 완화책으로 제시한 것은 GPT Astra 6.3 토큰 비용을 1/3로 낮춘 것뿐 —
+  일부는 이를 "어느 정도 상쇄"로 평가했지만, Instant chat 자체의 품질이 낮다는
+  이유로 대안으로 인정하지 않는 반응도 많았다.
+- OpenAI는 구체적인 전후 사용량 수치를 공개하지 않았다. $200 Pro 플랜 일부
+  사용자는 롤아웃과 함께 한도가 완전히 리셋됐다고 보고했으나 모두에게 적용된
+  것은 아니었다.
+
+10-31 당시 예상했던 "ChatGPT를 업무 보조로 많이 쓰는 구독자일수록 Codex 여유가
+준다"는 우려가 실제 사용자 반응으로 그대로 확인된 셈이다.
+
 ## 출처
 
 - [TechRepublic — ChatGPT and Codex Will Share Usage Limits in December](https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/)
 - [Android Authority — ChatGPT and Codex will share usage limits for paid users starting in December](https://www.androidauthority.com/chatgpt-codex-shared-usage-limits-3739254/)
 - 12-14 후속: [Yahoo Tech — OpenAI will merge ChatGPT's chat and work tabs](https://tech.yahoo.com/ai/chatgpt/articles/openai-merge-chatgpt-chat-tabs-180155877.html) · [Yahoo Tech — ChatGPT's Work and Chat Merger Is Not Going Down Well With Users](https://tech.yahoo.com/ai/chatgpt/articles/chatgpts-chat-merger-not-going-162151798.html)
+- 12-15 후속: [OpenAI — ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [HN — ChatGPT: Chat, Work and Codex now share usage limits(160점)](https://news.ycombinator.com/item?id=50906936)

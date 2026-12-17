@@ -72,9 +72,37 @@ MIT 연구자의 독립 검증이 그나마 빠르게 나왔다는 점에서 9�
 검증 속도는 빨라졌지만, "수학계 전체의 공식 인정"까지는 여전히 수년이 걸릴 전망이라는
 평가는 유지된다.
 
+## 12-14·12-16~17 후속 — OpenAI "Beal 추측 증명" 주장 + Alpöge "비과학적 행태" 학계 반발
+
+두 갈래 새 전개가 겹쳤다.
+
+1. **OpenAI, 12-14 Beal 추측(Beal's conjecture) 증명 주장**: 미공개 내부 모델이
+   생성한 45쪽 매뉴스크립트와, 별도 논증을 쓰는 Lean 형식검증을 공개했다. Beal
+   추측은 페르마의 마지막 정리를 일반화한 33년 미해결 난제로 미국수학회(AMS)가
+   걸어둔 **$100만 상금**이 있다. Lean 증명은 페르마의 마지막 정리를 따름(corollary)
+   으로도 도출한다. **외부 수학자 검증 전**이며, 상금 요건(정식 제출 절차)도
+   충족하지 못한 상태다 — abc·Schanuel·확장 리만가설(12-11)에 이은 OpenAI의
+   또 다른 난제 증명 주장이다.
+2. **Alpöge(Anthropic)·"비과학적 행태" 학계 비판, 12-16~17**: 코네티컷대 수학교수
+   Álvaro Lozano-Robledo가 "Condemn Alpöge and Anthropic's anti-scientific behavior"
+   (HN 304점)를 발표했다. 쟁점은 증명의 진위가 아니라 **공유 방식** —
+   Alpöge가 정리명·변수명을 무작위 문자열로 바꿔 **인간이 해독 불가능하게 난독화한
+   Lean 코드 1,450만 줄**을 설명 없이 트윗으로만 공개했고, Claude 학습에 쓰인
+   선행 수학자들의 공로를 인정하지 않았다고 지적한다. 요지는 "검증 안 된 주장"
+   자체보다 **"검증 자체를 불가능하게 만드는 공개 방식"**이 과학 규범을 어긴다는
+   것 — 지금까지 이 페이지가 추적해온 "검증에 수년 걸림" 문제와는 다른 차원의
+   비판이다.
+
+두 사건을 겹쳐 보면, 같은 주 Anthropic이 발표한 [[2026-12-17-anthropic-claude-conjectures-biology]]
+(생물학 가설 카탈로그, "검증 전 가설"임을 명시하고 null finding까지 공개하겠다고
+선언)과 뚜렷이 대비된다 — 같은 회사의 "AI가 만든 미검증 과학적 주장"이라도
+투명성 설계에 따라 커뮤니티 반응이 정반대로 갈릴 수 있음을 보여준다.
+
 ## 출처
 
 - [Latent Space AINews](https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/) ([[raw/2026-11/2026-11-20-latent-space-riemann-alpoge]])
 - [HN: Masullo 원고 Lean 형식화 진행 지도](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3)
 - 12-11·12-12 후속: [OpenAI math 저장소 — abc conjecture 프리프린트](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [HN(385점)](https://news.ycombinator.com/item?id=50867875) · [startuphub.ai — OpenAI Claims abc, Schanuel and Extended Riemann Proofs](https://www.startuphub.ai/ai-news/ai-research/2026/openai-claims-schanuel-abc-extended-riemann-hypothesis)
 - 12-13 후속: [OpenAI math 저장소 README](https://github.com/openai/math) · 2차 보도 교차확인(Sutherland 검증·Saha·Pasten 인용) — raw: [[raw/2026-12/openai-math-abc-conjecture-mathematician-reactions]]
+- 12-14 후속: [OpenAI math 저장소 — Beal's conjecture 프리프린트](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) · [HN — Beal's Conjecture Solved(175점)](https://news.ycombinator.com/item?id=50902382) · [HN(91점)](https://news.ycombinator.com/item?id=50905945)
+- 12-16~17 후속: [proofsandprompts.com — Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) · [HN(304점)](https://news.ycombinator.com/item?id=50930674)
