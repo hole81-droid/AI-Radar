@@ -151,6 +151,7 @@ uses: [course, ax]
 - [[nanolize-coding-agent-token-reduction]] — 코딩 에이전트 3역할 분업(author·test designer·verifier, subagents+cli-pipeline)으로 오픈소스 저장소를 동작 보존 재작성해 토큰 비용 절감을 수행 → 9개 저장소 토큰 기준 코드 크기 평균 45.3%↓, 동작 검사 715건 전부 통과 (실측, demo)
 - [[minimax-code-harness-efficiency]] — MiniMax Code(cli-pipeline+skills, 토큰·주의력·레버리지 3층 효율 설계)로 코딩 에이전트 하네스를 재설계해 과제당 비용 절감을 수행 → Claude Code 대비 토큰 57% 절감 주장(벤더 자체 보고, claimed)
 - [[shot-scraper-video-agent-documentation]] — `shot-scraper video`(cli-pipeline, 에이전트가 쓰기 쉬운 YAML 행동 시퀀스)를 활용해 AI 에이전트의 웹 작업 과정을 스스로 영상 녹화하는 자기 문서화를 수행 → 실사용 수치 미확인, 막 공개된 도구 (anecdotal, prototype)
+- [[impulse-mcp-ml-engineer-agent]] — Claude Code·Codex로 mcp(원격 서버) 연결을 활용해 예측 모델 데이터준비·학습·배포 ML 파이프라인 전체를 수행 → OpenAI MLE-bench Lite 메달률 86.36%·High 66.67%로 각각 1위 (주장, 벤더 자체 발표)
 
 ## 고객 지원 (customer-support)
 

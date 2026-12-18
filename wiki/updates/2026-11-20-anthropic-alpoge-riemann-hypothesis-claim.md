@@ -98,6 +98,19 @@ MIT 연구자의 독립 검증이 그나마 빠르게 나왔다는 점에서 9�
 선언)과 뚜렷이 대비된다 — 같은 회사의 "AI가 만든 미검증 과학적 주장"이라도
 투명성 설계에 따라 커뮤니티 반응이 정반대로 갈릴 수 있음을 보여준다.
 
+## 12-18 후속 — MIT 수학자 Sutherland, "41개 외 추가 정리" 검증 페이지 공개 + Anthropic "Rattle" 언어로 맥락 확장
+
+위 12-16~17 비판 이후, **MIT 수학자 Andrew Sutherland**(12-13 후속에서 독립 검증을
+수행했던 바로 그 인물)가 `math.mit.edu/~drew/alpoge-anon-claude/further/`에 "Alpöge–
+Anon–Claude가 내놓은 **41개 정리** 외의 추가 정리들"을 정리한 페이지를 공개했다(HN
+177점, 12-16). 이는 최초 공개분의 규모가 "41개 정리"로 구체화됐다는 뜻이며, Sutherland가
+계속 이 작업을 후속 검증하고 있음을 보여준다.
+
+같은 주 Anthropic은 형식검증 가능 언어 **Rattle**을 공개했다([[2026-12-18-anthropic-rattle-verified-language]]) —
+AnTT 증명 체계가 이번 논란에 쓰인 것과 같은 Lean/Mathlib 계열이며, "AI 산출물을 사람이
+검증 가능한 방식으로 공개하는 법"이라는 같은 문제의식을 일반 프로그램 검증으로 확장한
+것으로 읽을 수 있다.
+
 ## 출처
 
 - [Latent Space AINews](https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/) ([[raw/2026-11/2026-11-20-latent-space-riemann-alpoge]])
@@ -106,3 +119,4 @@ MIT 연구자의 독립 검증이 그나마 빠르게 나왔다는 점에서 9�
 - 12-13 후속: [OpenAI math 저장소 README](https://github.com/openai/math) · 2차 보도 교차확인(Sutherland 검증·Saha·Pasten 인용) — raw: [[raw/2026-12/openai-math-abc-conjecture-mathematician-reactions]]
 - 12-14 후속: [OpenAI math 저장소 — Beal's conjecture 프리프린트](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) · [HN — Beal's Conjecture Solved(175점)](https://news.ycombinator.com/item?id=50902382) · [HN(91점)](https://news.ycombinator.com/item?id=50905945)
 - 12-16~17 후속: [proofsandprompts.com — Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) · [HN(304점)](https://news.ycombinator.com/item?id=50930674)
+- 12-18 후속: [math.mit.edu — Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) · [HN(177점)](https://news.ycombinator.com/item?id=50924467)

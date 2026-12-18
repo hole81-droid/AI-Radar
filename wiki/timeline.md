@@ -8,6 +8,13 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-18** — Google, 효율형 모델 "Gemini Helium" 출시 — 신설 Gemini Agent의 기본 모델,
+  Hydrogen 대비 출력 토큰 40%+ 절감 → [[2026-12-18-google-gemini-helium-launch]]
+- **12-18** — OpenAI, 음성 모델 "GPT-Live-1.2"에 풀듀플렉스 비디오 추가 — 동시에
+  듣고·말하고·보는 아키텍처 확장 → [[2026-12-18-openai-gpt-live-1-2-fullduplex-video]]
+- **12-18** — Anthropic, 형식검증 가능 언어 "Rattle" 연구 프리뷰 공개 — AnTT 증명
+  체계로 zlib·레이트레이서·리눅스 부팅까지 x86 바이트 수준 검증
+  → [[2026-12-18-anthropic-rattle-verified-language]]
 - **12-17** — Anthropic, "Claude Conjectures" 공개 — Claude가 공개 유전체·단백질
   데이터에서 생성한 생물학 가설 수백 건 카탈로그, 검증 유도용 최대 $100M 그랜트
   (프로젝트당 $120K 현금+$100K 크레딧) → [[2026-12-17-anthropic-claude-conjectures-biology]]

@@ -4644,3 +4644,27 @@ claude-code 허브·gemini 허브·anthropic/openai 플레이어 페이지·case
 timeline·index 교차링크 갱신. Udemy 주간 점검 대상 아님(금요일).
 
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh 명령 권한 거부, 12-11~18 통합 브랜치)
+
+## [2026-12-19] scan | 항목 약 35건 스크리닝, 반영 10건
+
+스캔 전 git pull 확인은 상위 세션에서 완료(이 서브에이전트는 git 명령 미실행).
+신규 페이지 4건: [[2026-12-18-anthropic-rattle-verified-language]](형식검증 가능
+언어 Rattle 연구 프리뷰, AnTT 증명체계로 zlib·레이트레이서·리눅스부팅까지 x86
+바이트 수준 검증 — Alpöge 리만가설 논란과 같은 "AI 산출물 검증가능성" 문제의식) ·
+[[2026-12-18-openai-gpt-live-1-2-fullduplex-video]](음성모델에 풀듀플렉스 비디오
+추가) · [[2026-12-18-google-gemini-helium-launch]](효율형 모델, 신설 Gemini Agent
+기본모델) · [[impulse-mcp-ml-engineer-agent]](use-case, MCP로 Claude Code·Codex에
+ML 파이프라인 위임, OpenAI MLE-bench Lite/High 양쪽 1위 주장).
+기존 페이지 후속 갱신: [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]
+(MIT 수학자 Sutherland의 "41개 정리 외 추가검증" 페이지 공개 + Rattle 교차링크).
+중복 생성 방지: Josh Bersin "Every AI Agent Needs A Brain"(12-16, EY조사 "에이전트
+99%오류"·41%/83% 수치)을 신규 update로 만들었다가 기존
+[[bersin-galileo-jupiter-hr-ai]]에 이미 12-16 후속으로 동일 내용이 반영돼 있음을
+뒤늦게 발견 — 해당 파일은 병합 스텁으로 교체(index 미등재). Reddit RSS는
+12-16에 이어 오늘도 동일 실패(`<title>Not Found</title>`) 3일 연속 확인,
+sources.md에 "구조적 변경 추정" 메모 추가 후 HN Algolia로 전량 대체 수집.
+anthropic/openai/google 플레이어 페이지·gemini 허브·timeline·index·case-catalog
+교차링크 갱신. Udemy 주간 점검 대상 아님(토요일).
+
+⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
+세션이 처리할 예정(결과는 상위 세션 보고 참조).

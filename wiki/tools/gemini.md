@@ -28,6 +28,9 @@ Google의 플래그십 AI 모델 패밀리이자 이를 기반으로 한 소비�
 - **Workspace 통합**: Docs의 "Help me create"(Drive·Gmail·Chat·웹 데이터 기반 초안 생성), "Match writing style" 등 Workspace Intelligence 기반 기능. ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html))
 
 ## 최근 주요 업데이트 (2026-04 ~ 2026-07)
+- **2026-12-18** — 효율형 모델 **Gemini Helium** 출시 — 신설 "Gemini Agent"의 기본
+  모델, Hydrogen 대비 출력 토큰 40%+ 절감, 입력 $1.50/출력 $7.50(백만 토큰),
+  AutomationBench v1.5 52.0% → [[2026-12-18-google-gemini-helium-launch]]
 - **2026-12-16** — 프론티어 사이버보안 모델 **Gemini Titanium** 공개 — 취약점발견·
   익스플로잇·리버스엔지니어링·SecOps·레드티밍 7개 영역, SEC-Bench Pro 92.2%, 접근은
   신설 "Fairwind Beacon" 등급(핵심 인프라·동맹국 정부·인가 보안업체) 한정, 입력
