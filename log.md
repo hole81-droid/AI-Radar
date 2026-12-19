@@ -4668,3 +4668,26 @@ anthropic/openai/google 플레이어 페이지·gemini 허브·timeline·index·
 
 ⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
 세션이 처리할 예정(결과는 상위 세션 보고 참조).
+
+## [2026-12-20] scan | 항목 약 40건 스크리닝, 반영 9건
+
+Freehand(Papers with Code trending, 하네스 비교논문)는 이미 2026-12-11
+[[freehand-minimal-agent-harness-benchmark]]로 페이지화된 동일 arXiv 2612.02442
+논문임을 확인하고 중복 생성 방지(case-catalog에서 사전 확인). 신규 페이지 2건:
+[[agent-ontology-semantic-layer-war]](concept — AX LABS "FDE·온톨로지" 연재 10편
++ Latent Space "Databricks Unity Ontology, 컨텍스트 레이어 전쟁" 보도를 하나로
+묶음, 팔란티어 vs Databricks vs OSI 3파전·FDE 붐 숫자·한국형 FDE 논쟁) ·
+[[benai-claude-design-anti-ai-slop-tips]](use-case, Claude 디자인 산출물
+"AI스러움" 제거 19개 기법, anecdotal).
+기존 페이지 후속 갱신: [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에
+12-18 후속 절 추가 — Anthropic "Expanding our safeguards on AI research"(LLM
+프리트레이닝 연구 외부 차단) 발표 + Opus 5.5가 생물학·보안 관련 정당한 작업까지
+과잉차단한다는 HN 반발 3건(735·752·1,672점) + 항의성 "MIT + NO CLAUDE License"
+(1,452점) 묶음 반영.
+Reddit RSS는 12-16부터 나흘 연속 동일 실패(`<title>Not Found</title>`) 확인,
+sources.md 메모를 "RSS 경로 사망 확정"으로 갱신하고 HN Algolia 전량 대체를
+공식화. case-catalog·index.md(개념·use-case 섹션, 카운트 198→199) 갱신.
+Udemy 주간 점검 대상 아님(일요일, 다음 월요일 스캔에 안내).
+
+⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
+세션이 처리할 예정(결과는 상위 세션 보고 참조).

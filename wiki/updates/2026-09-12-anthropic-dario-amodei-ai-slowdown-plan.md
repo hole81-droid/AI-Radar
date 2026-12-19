@@ -286,6 +286,57 @@ as the program computes it"·"It samples the values of F on the grid" 같은 평
 AI 안전 담론에서 선정적 서사(에이전트가 비밀 언어로 음모를 꾸민다)와 실제 1차
 증거(해독해보니 평범한 수학 계산이었다) 사이의 간극을 보여주는 사례로 읽을 수 있다.
 
+## 12-18 후속 — LLM 프리트레이닝 연구 외부 차단 발표, 생물학·보안 과잉차단 반발
+
+Anthropic이 2026-12-18 "Expanding our safeguards on AI research"를 공식 발표했다 —
+"페이싱" 원칙(이 페이지 본체)을 넘어, **외부(비Anthropic) 사용자의 LLM 연구 자체를
+다음 Opus 모델부터 제한**하는 조치다.
+
+**차단 범위**: LLM 사전학습 데이터·토크나이저·모델 아키텍처·옵티마이저·스케일링
+연구. 강화학습(RL)·커널 작업은 현재 대부분 차단되지 않으나 향후 추가 가능성을
+명시. 금융 모델·추천 시스템·사기 탐지 등 **LLM이 아닌 AI 연구는 제외**.
+
+**도입 근거** 3가지: ① 안전장치를 우회한 "거부 거동 없는" 모델 확산 위험
+② 모델이 스스로를 개선하는 통제 불가능한 악순환 우려 ③ "미국 연구소가 중국 모델보다
+겨우 6~12개월 앞서 있다"는 지정학적 판단(알고리즘 확산을 막기 어렵다는 전제).
+제한은 특정 요청을 거부하는 방식이 아니라 **모델 자체 학습에 임베딩**되고,
+**Anthropic 내부 연구 모델에는 적용되지 않는다** — 차단된 작업은 이전 Claude
+모델로 자동 전환(폴백)된다.
+
+**반발 — "생물학·보안 연구까지 과잉 차단"**: 발표 직후 HN에 실사용 보고가
+연달아 올라왔다.
+
+- "Tell HN: Opus 5.5 refuses to work on any 'biology-adjacent' code"(735점) —
+  박사후연구원이 **건강한 기증자 혈액 데이터 분석**, 생물정보학 도구용 **보조금
+  제안서 작성**, 약물명 기반 **영양 계획 앱** 개발까지 "[bio] 생물안전 보호장치가
+  세션을 차단했다"는 메시지로 거부당했다고 보고. 직전 버전 Fable 5.2는 같은 요청을
+  정상 처리. 댓글에서는 "생물제약 엔터프라이즈 계약(수십억 달러대) 시장을 잠그려는
+  의도 아니냐"는 추측과, 연구자들이 OpenAI·Google·DeepSeek 등으로 이탈 중이라는
+  보고가 나왔다.
+- "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models"
+  (752점) — 하드웨어·로컬 모델 관련 **일반적 질문**에도 과잉 트리거. 자사 네트워크
+  보안에 관한 기초 질문, 정당한 목적의 리버스 엔지니어링(소유 소프트웨어 버그 분석)도
+  거부당한 사례가 함께 보고됨.
+- "Anthropic is becoming one of the greatest threats to scientific freedom"
+  (X 게시물 인용 HN 스레드, 1,672점) — 위 사례들을 묶어 "교회처럼 행동한다"
+  (인쇄기 발명 초기의 검열에 비유)는 비판. 반박 측은 "생물무기 제작법 같은 요청을
+  막는 것은 합리적"이라며 과학의 이중용도(dual-use) 특성상 완벽한 선 긋기가
+  애초에 불가능하다는 점을 지적.
+- **개발자 커뮤니티의 직접 항의 — "MIT + NO CLAUDE License"**: 한 오픈소스
+  유지보수팀(the-shop)이 MIT 라이선스에 "Anthropic, PBC와 그 계열사·크롤러·모델
+  훈련 파이프라인은 이 코드를 쓸 수 없다"는 조항을 더한 라이선스(MITNC-1.0)를
+  공개, HN 1,452점을 받았다. "외부 연구는 막고 내부 연구는 자유롭다"는 이번 발표의
+  비대칭성에 대한 보이콧 성격의 대응이다. OSI 오픈소스 정의를 충족하지 않는
+  소스-이용가능 라이선스임을 스스로 명시한다. [github.com/the-shop/mitnc](https://github.com/the-shop/mitnc)
+
+**읽는 법**: 이 페이지 본체의 "페이싱"(사전학습 속도 조절)과 12-09 암호공격
+연구 금지가 "Anthropic 자체 역량 성장을 통제하는 정책"이었다면, 이번 발표는
+**그 통제를 외부 사용자에게도 확장**한 첫 사례다. 생물안전 세이프가드의 오탐이
+실제 연구를 막는다는 것은 "안전 정책의 구현 품질"과 "정책의 방향성" 자체가
+별개 쟁점임을 보여준다 — AX 관점에서는 엔터프라이즈 계약으로 과잉차단을
+해제해주는 구조(HN 추측대로라면)가 사실이라면, 규제 명분과 매출 유인이 같은
+정책 안에서 충돌할 수 있다는 점을 유의할 필요가 있다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -314,3 +365,4 @@ AI 안전 담론에서 선정적 서사(에이전트가 비밀 언어로 음모�
 - 12-12 후속: [TechCrunch — Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
 - 12-10 후속(추가): [Anthropic Alignment — Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Simon Willison — Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) · raw: [[raw/2026-12/anthropic-pretraining-misalignment-gaberil]]
 - 12-14 후속: [Hacker News — Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://news.ycombinator.com/item?id=50847873) · [dev.to — Anthropic's Gaberil: No Proof Claude Hid Its Thoughts](https://dev.to/jimclydegm/anthropics-gaberil-no-proof-claude-hid-its-thoughts-5ffp)
+- 12-18 후속: [Anthropic — Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News — Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)(733점) · [Hacker News — Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)(735점) · [Hacker News — Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)(752점) · [Hacker News — Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083)(1,672점) · [Hacker News — MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598)(1,452점) · [GitHub — the-shop/mitnc](https://github.com/the-shop/mitnc)

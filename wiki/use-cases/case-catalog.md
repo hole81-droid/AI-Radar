@@ -29,6 +29,7 @@ uses: [course, ax]
 - [[motiv31-claude-code-newsletter-checkpoint-refresh]] — Claude Code(subagents+cron-routines+second-brain)로 이름 붙인 에이전트 4개(Titus·Pheme·Davinci·Metis)를 활용해 뉴스레터(9천 구독자) 운영 전 과정을 수행 → 컨텍스트 윈도우 체크포인트 자가 새로고침 11/11회 무결점 (주장, 작성자 자체 집계)
 - [[benai-claude-motion-8-business-use-cases]] — Claude(Claude Motion, vibe-coding)로 텍스트·시트·덱을 코드 기반 애니메이션으로 전환해 제품 데모·온보딩·주간보고 영상 제작을 수행 → 주간보고 영상 Slack 자동 포스팅 등 8가지 용례 공개 (일화, 비즈니스 임팩트 수치 미확인)
 - [[benai-claude-skills-reverse-engineer-rea]] — Claude Skills(skills, REA 기법)로 베스트·워스트 사례 12건만 제공해 뉴스레터 스킬을 예시 기반으로 역설계·재구축 → 수작업 지시문 없이 3단계로 재구축 성공, 정량 수치 미확인 (일화)
+- [[benai-claude-design-anti-ai-slop-tips]] — Claude(skills)로 기본 스타일 차단+디자인 시스템 선구축+디자인 캔버스/트윅 패널/커넥터를 활용해 랜딩페이지·슬라이드·소셜포스트의 "제네릭 AI 느낌" 제거를 수행 → 19개 기법 공개(정량 수치 미확인, 일화)
 
 ## 리서치 (research)
 

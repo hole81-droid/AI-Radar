@@ -525,6 +525,14 @@ curl -s "https://paperswithcode.co/api/v1/papers/trending?limit=30"
 > 쿼리, `created_at_i` 범위 필터)로 커뮤니티 화제를 수집할 것 — 오늘도 이 방식으로
 > 충분한 커버리지(1,887점 글 등)를 확보했다. 다음 스캔에서도 재현되면 표의 상태를
 > "RSS 경로 사망 확정"으로 갱신한다.
+>
+> **2026-12-20 재확인 — 4일 연속 동일 실패, "RSS 경로 사망 확정"으로 갱신**: r/ClaudeAI·
+> r/AI_Agents 둘 다 오늘도 `<title>Not Found</title>`(재시도 없이 1회 확인). 12-16부터
+> 나흘 연속 동일 증상이라 일시적 장애 가설은 폐기한다. **당분간 `www.reddit.com` RSS
+> 재시도에 시간을 쓰지 말고 HN Algolia를 커뮤니티 화제의 기본 경로로 쓸 것** — 오늘도
+> HN front_page(48h, points>40) 쿼리만으로 "MIT + NO CLAUDE License"(1,452점)·"Anthropic is
+> becoming one of the greatest threats to scientific freedom"(1,672점) 등 충분한 커버리지를
+> 확보했다. 복구되면(즉 `<title>`이 다시 서브레딧 이름을 반환하면) 이 섹션 전체를 재검토한다.
 
 | 소스 | 접근 URL | 2026-09-07 실측 | 비고 |
 |---|---|---|---|
