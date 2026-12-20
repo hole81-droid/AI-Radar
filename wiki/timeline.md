@@ -8,6 +8,15 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-21** — Anthropic, 시가총액 $2조 돌파(상장 29일 만) + 나스닥100 공식 편입 —
+  Meta·Broadcom·TSMC를 제치고 세계 7위 상장사로, Daniela Amodei는 미국 자수성가
+  여성 최고 부자로 보도 → [[2026-11-19-anthropic-ipo-completed]] (12-21 후속 절)
+- **12-20** — Nvidia·Musk, Anthropic의 12-18 외부연구 제한 발표에 공개 반발 —
+  Nvidia 공식 계정 "연구를 제한하려는 시도가 당혹스럽다", 보이콧 라이선스
+  "MIT + NO CLAUDE"는 하루 만에 GitHub 스타 약 9,900개 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]
+  (12-20 후속 절)
+- **12-18** — OpenAI·Etched, 학습 데이터에 없는 칩 아키텍처용 추론 커널을 28시간
+  만에 roofline(이론 최대 성능) 97%까지 최적화 → [[openai-etched-chip-kernel-optimization]]
 - **12-18** — Google, 효율형 모델 "Gemini Helium" 출시 — 신설 Gemini Agent의 기본 모델,
   Hydrogen 대비 출력 토큰 40%+ 절감 → [[2026-12-18-google-gemini-helium-launch]]
 - **12-18** — OpenAI, 음성 모델 "GPT-Live-1.2"에 풀듀플렉스 비디오 추가 — 동시에

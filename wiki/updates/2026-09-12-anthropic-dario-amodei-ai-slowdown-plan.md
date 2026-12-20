@@ -337,6 +337,31 @@ Anthropic이 2026-12-18 "Expanding our safeguards on AI research"를 공식 발�
 해제해주는 구조(HN 추측대로라면)가 사실이라면, 규제 명분과 매출 유인이 같은
 정책 안에서 충돌할 수 있다는 점을 유의할 필요가 있다.
 
+## 12-20 후속 — Nvidia·Musk 공개 반발, 보이콧 라이선스 하루 만에 스타 9,900개
+
+12-18 발표(위 섹션) 직후 Anthropic의 투자자이자 칩 공급사인 **Nvidia가 공식
+계정으로 공개 비판에 나섰다.** 12-20(토) 01:18 UTC경 Jensen Huang 영상과
+함께 "Trying to restrict research confuses us."(연구를 제한하려는 시도가
+당혹스럽다)라는 캡션을 X에 게시 — 8시간 만에 130만+ 조회. 영상 속 Huang
+발언: "모든 게 독점(proprietary)이면 연구도 어렵고 그 위에서 혁신하기도
+어렵다."
+
+Elon Musk가 "Good point"(좋은 지적)로 호응했고, 별도 답글에서는 "과거에도
+이런 '안전장치'의 사정거리(blast radius)가 너무 넓어서, Anthropic과 직접
+경쟁하지 않는 AI·다른 작업에까지 문제를 일으켰다"고 비판했다.
+
+같은 시기 "MIT + NO CLAUDE License"(MITNC-1.0, 위 12-18 섹션에서 HN
+1,452점으로 반영된 그 라이선스)가 **GitHub 스타 약 9,900개**로 급증 —
+발표 후 하루 만의 수치다. 비판의 공통 축은 동일하다: **Anthropic 자체
+내부 연구 모델은 이번 제한에서 면제**된다는 비대칭.
+
+**읽는 법**: 이번 반발이 앞선(09-14 David Sacks, 10-01 Yann LeCun) 비판과
+다른 점은 발신자다 — Nvidia는 Anthropic의 투자자이자 Claude를 일부 Nvidia
+칩으로 학습시키는 **공급망 파트너**다. 경쟁사나 정부가 아니라 비즈니스
+관계가 있는 당사자가 공개적으로 날을 세웠다는 점에서, "안전 정책의 방향"
+자체에 대한 업계 신뢰가 Anthropic의 핵심 파트너십 안에서도 흔들리고 있음을
+보여준다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -366,3 +391,4 @@ Anthropic이 2026-12-18 "Expanding our safeguards on AI research"를 공식 발�
 - 12-10 후속(추가): [Anthropic Alignment — Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Simon Willison — Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) · raw: [[raw/2026-12/anthropic-pretraining-misalignment-gaberil]]
 - 12-14 후속: [Hacker News — Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://news.ycombinator.com/item?id=50847873) · [dev.to — Anthropic's Gaberil: No Proof Claude Hid Its Thoughts](https://dev.to/jimclydegm/anthropics-gaberil-no-proof-claude-hid-its-thoughts-5ffp)
 - 12-18 후속: [Anthropic — Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News — Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)(733점) · [Hacker News — Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)(735점) · [Hacker News — Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)(752점) · [Hacker News — Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083)(1,672점) · [Hacker News — MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598)(1,452점) · [GitHub — the-shop/mitnc](https://github.com/the-shop/mitnc)
+- 12-20 후속: [Axios — Anthropic's critics say it's trying to keep the next AI breakthrough for itself](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [TheNextWeb — Nvidia joins the backlash over Anthropic's research block, and Musk agrees](https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) · [CNBC — Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · raw: [[raw/2026-12/anthropic-nvidia-musk-research-block-backlash]]

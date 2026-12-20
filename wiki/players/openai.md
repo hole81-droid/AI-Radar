@@ -229,6 +229,14 @@ $1.4T 밸류에이션 전제의 $90B 모금 계획을 $20B로 낮췄는데도 �
 반응도 나왔다(Anthropic $150B 밸류에서 $81B 모금한 것과 대조). →
 [[2026-12-04-openai-funding-crisis-revenue-miss]]
 
+**12/18 — Etched와 공동으로 "학습 데이터에 없는 칩 아키텍처용 커널"
+28시간 만에 roofline 97% 시연**: 반도체 스타트업 Etched의 아키텍처
+문서만 입력으로 받아, OpenAI 모델이 Kimi-K3 Gated MLA 커널을 처음부터
+작성해 하드웨어 이론 최대 성능(roofline)의 97%까지 최적화 — 숙련
+엔지니어가 몇 주~몇 달 걸리던 일을 하루 조금 넘는 시간에. [[2026-10-02-openai-synopsys-gpt-synopsys-chip-design]]에
+이어 "반도체 설계·활용 생태계에 침투하는 코딩 에이전트" 흐름의 연장.
+→ [[openai-etched-chip-kernel-optimization]]
+
 ## 관련 페이지
 
 - 도구 허브: [[chatgpt]], [[codex]]

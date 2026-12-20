@@ -29,7 +29,29 @@ source: https://latent.space/p/ainews-anthropic-successfully-completes-largest-i
 
 - AX: 벤더 의존도·계약 기간 검토 시 "상장 후 가격 정책" 변수를 넣는다. 위 수치는 전부 보도 인용이며 S-1 원문 대조는 하지 않았다(미확인).
 
+## 12-21 후속 — 시가총액 $2조 돌파(상장 29일 만), 나스닥100 공식 편입
+
+상장 이후 불과 29일 만에 주가가 급등했다. 12-18(금) 하루 **12.78% 상승해
+종가 $155.07**을 기록하며 시가총액이 사상 처음 **$2조**를 넘어섰다(공모가
+$83 대비 약 87%↑) — 이 급등으로 **Meta·Broadcom·TSMC를 제치고 시가총액
+기준 세계 7위 상장사**가 됐다. 12-21(월)부터는 대형 신규 상장사에 적용되는
+"패스트 엔트리" 규정에 따라 **나스닥100 지수에 공식 편입**됐다.
+
+공동창업자·사장 **Daniela Amodei(39)는 이 급등으로 미국의 자수성가 여성
+중 최고 부자(richest self-made woman)로 보도됐다**(지분 가치 기준 추정
+— 매체별 추정 방법론 차이가 있을 수 있어 1차 공식 집계와는 다를 수 있음).
+
+**읽는 법**: 상장 당일(11-19) "시초가 기준 완전희석 가치 약 $2T"가 이미
+한 차례 거론됐지만 그건 변동성 큰 공모일의 순간 수치였다. 이번엔 **종가
+기준 시가총액이 실제로 $2조를 넘어 지수 편입까지 이어진** 것이어서 무게가
+다르다. 같은 주 [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에서
+다룬 "Nvidia·Musk의 공개 반발"(12-20)과 "역대급 주가 상승"(12-18~21)이
+같은 회사에서 동시에 벌어지고 있다는 점도 함께 읽을 대목이다 — "안전
+감속을 요구하는 메시지"와 "시장이 매긴 역대급 밸류에이션"의 대비는
+09-13 Nasdaq 상장 확정 때부터 반복돼 온 패턴이다.
+
 ## 출처
 
 - [Latent Space — Anthropic IPO](https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/) ([[raw/2026-11/2026-11-19-latent-space-anthropic-ipo]])
 - [HN: Anthropic's Nasdaq debut (Reuters, 1,147점)](https://news.ycombinator.com/item?id=50562754) · [HN: Nasdaq erases 2026 gains (Guardian, 533점)](https://news.ycombinator.com/item?id=50574383) — 제목 수준
+- 12-21 후속: [Dealroom — Anthropic tops $2T market cap for first time after 12% surge](https://dealroom.co/news/183435-anthropic-tops-2t-market-cap-for-first-time-after-12-surge/) · [Beinsure — Anthropic stock jumps as market value surpasses $2tn](https://beinsure.com/news/anthropic-stock-jumps-as-market-value-surpasses-2tn/) · [TheNextWeb — Anthropic $2tn: shares hit a record, Daniela Amodei richest self-made woman](https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman) · raw: [[raw/2026-12/anthropic-2-trillion-nasdaq-100]]

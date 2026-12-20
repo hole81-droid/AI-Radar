@@ -62,6 +62,7 @@ uses: [course, ax]
 - [[manifest-harbor-agent-eval-standard]] — Harbor(샌드박스+verifier+병렬 trial, cli-pipeline)로 AI 에이전트 평가(eval) 인프라 표준화를 수행 → 주당 처리 토큰 500조→600조+, 대학·프론티어 랩 공통 채택 (자사 주장, production)
 - [[linear-agents-create-half-of-issues]] — Linear가 MCP 서버·에이전트 플랫폼(mcp)을 활용해 이슈 생성·분류를 에이전트에 이관 → 에이전트 생성 이슈 3%→50% 초과, ARR $1억+ (COO 주장, production)
 - [[openai-amd-chip-design-rtl-rewrite]] — OpenAI 모델로 RTL 재작성+시뮬·EDA 검증(cli-pipeline)을 활용해 칩 블록 최적화를 수행 → 셀 면적 10~15%↓, AMD GPU IP PPA 최대 14%↑ (주장, production)
+- [[openai-etched-chip-kernel-optimization]] — OpenAI 모델로 문서 기반 반복 커널 생성·벤치마크 루프(cli-pipeline)를 활용해 학습 데이터에 없는 Etched 신규 칩 아키텍처용 추론 커널 작성·최적화를 수행 → 28시간 만에 roofline 97% 달성, 기존 최적화 구현도 처리량 14.2%↑ (주장, prototype)
 - [[anthropic-claude-code-best-practices-loop-design]] — Claude Code 공식 베스트 프랙티스(hooks+cli-pipeline)로 승인·검증·다중세션 조율을 재설계해 코딩 에이전트 운영 전반을 수행 → 사람 역할이 매단계 승인→초기지시+최종검토로 축소 (공식 가이드 주장, production)
 - [[opensky-skydive-open-source-clone]] — 개인 개발자가 Electron+로컬 Whisper(computer-use-agent)로 OpenAI Skydive와 동등한 음성/텍스트 데스크톱 제어를 재현 → 공개 수일 만에 4.7k 스타, 단순명령 지연 266ms (실측 저장소 지표, prototype)
 - [[perplexity-agent-api-browser-tool]] — Perplexity Agent API 브라우저 도구(browser-agent)로 로그인·동적 UI가 필요한 웹 작업(폼·다단계 클릭·대량 스크레이핑)을 수행 → 자체 벤치마크 정확도75.1%·과제당$0.60 (벤더 주장, production)

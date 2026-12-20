@@ -4689,5 +4689,37 @@ sources.md 메모를 "RSS 경로 사망 확정"으로 갱신하고 HN Algolia �
 공식화. case-catalog·index.md(개념·use-case 섹션, 카운트 198→199) 갱신.
 Udemy 주간 점검 대상 아님(일요일, 다음 월요일 스캔에 안내).
 
+## [2026-12-21] scan | 항목 약 50건 스크리닝, 반영 8건
+
+Reddit RSS(www.reddit.com top/.rss)는 12-16부터 재시도하지 않기로 한
+방침을 유지, 커뮤니티 화제는 HN Algolia(front_page 48h·인물쿼리·키워드)로
+전량 수집 — "We Still Need to Memorise"(276점)·"Block Anthropic traffic
+from your websites"(1,295점) 확보. Latent Space RSS는 이번 스캔에서
+301 리다이렉트만 반환해 제목 확인 실패(원인 미조사, 다음 스캔 재확인
+필요). Karpathy 개인 블로그(bearblog.dev)는 이번에도 "Not found" —
+장기 미해결 유지. AX LABS 블로그는 12-19 FDE 연재 10편(이미 12-20
+스캔에서 반영) 이후 신규 없음 — lastBuildDate 정체 확인, 중복 생성
+방지.
+
+신규 페이지 1건: [[openai-etched-chip-kernel-optimization]](use-case,
+OpenAI+Etched 공동 발표 — 학습 데이터에 없는 신규 칩 아키텍처용 추론
+커널을 아키텍처 문서만으로 28시간 만에 roofline 97%까지 최적화, claimed·
+prototype). 기존 페이지 후속 갱신 2건:
+[[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에 12-20 후속 절
+추가(Nvidia 공식 계정·Elon Musk가 12-18 "외부연구 제한" 발표에 공개 반발,
+보이콧 라이선스 "MIT + NO CLAUDE" 하루 만에 스타 약 9,900개 — Nvidia는
+Anthropic 투자자이자 칩 공급사라는 점이 핵심) ·
+[[2026-11-19-anthropic-ipo-completed]]에 12-21 후속 절 추가(상장 29일
+만에 시총 $2조 돌파·세계 7위 상장사·나스닥100 편입, Daniela Amodei
+미국 자수성가 여성 최고 부자 보도). Josh Bersin "Every AI Agent Needs
+a Brain"(12-16, Galileo 벤더 홍보+EY 99% 오류율 인용)은 기존
+[[bersin-galileo-jupiter-hr-ai]] 12-16 후속 절에 이미 반영돼 있음을
+확인해 중복 생성하지 않음(dedup). McKinsey 에이전틱 현대화 보고서
+(레거시 현대화 40~50%↑·비용 40%↓)는 특정 기업 사례가 없는 서베이성
+자료라 페이지화하지 않고 뉴스레터 빅뉴스 한 줄로만 반영. case-catalog·
+index.md(use-case 199→200건, 플레이어 요약줄 2건)·timeline.md(신규
+3줄)·players/anthropic.md·players/openai.md 갱신.
+**오늘은 월요일 — Udemy 주간 점검 필요**(다음 대화형 세션에서 수행).
+
 ⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
 세션이 처리할 예정(결과는 상위 세션 보고 참조).

@@ -575,6 +575,18 @@ Generate Biomedicines CAR-T 설계 길이 70%↓·수용체 10배. 선천성 근
   [[opensky-skydive-open-source-clone]] ·
   [[2026-12-18-anthropic-rattle-verified-language]]
 
+**12/20 — Nvidia·Musk, 12-18 외부연구 제한 발표에 공개 반발**: 투자자이자
+칩 공급사인 Nvidia가 공식 X 계정으로 "연구를 제한하려는 시도가 당혹스럽다"는
+Jensen Huang 영상을 게시(8시간 130만+ 조회), Musk도 "Good point"로 호응.
+보이콧 라이선스 "MIT + NO CLAUDE"는 하루 만에 GitHub 스타 약 9,900개로
+급증. → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-20 후속 절)
+
+**12/21 — 시가총액 $2조 돌파(상장 29일 만), 나스닥100 공식 편입**: 12-18
+주가 12.78% 급등으로 종가 기준 시총 $2조 돌파, Meta·Broadcom·TSMC를 제치고
+세계 7위 상장사로. 12-21부터 나스닥100 편입. Daniela Amodei는 미국
+자수성가 여성 최고 부자로 보도됨. → [[2026-11-19-anthropic-ipo-completed]]
+(12-21 후속 절)
+
 ## 출처
 
 - https://www.anthropic.com/news (뉴스룸)
