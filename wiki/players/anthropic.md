@@ -573,7 +573,10 @@ Generate Biomedicines CAR-T 설계 길이 70%↓·수용체 10배. 선천성 근
   [[2026-12-17-anthropic-claude-conjectures-biology]] ·
   [[anthropic-claude-code-best-practices-loop-design]] ·
   [[opensky-skydive-open-source-clone]] ·
-  [[2026-12-18-anthropic-rattle-verified-language]]
+  [[2026-12-18-anthropic-rattle-verified-language]] ·
+  [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] ·
+  [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]] ·
+  [[yc-claude-code-internal-transformation]]
 
 **12/20 — Nvidia·Musk, 12-18 외부연구 제한 발표에 공개 반발**: 투자자이자
 칩 공급사인 Nvidia가 공식 X 계정으로 "연구를 제한하려는 시도가 당혹스럽다"는
@@ -586,6 +589,11 @@ Jensen Huang 영상을 게시(8시간 130만+ 조회), Musk도 "Good point"로 �
 세계 7위 상장사로. 12-21부터 나스닥100 편입. Daniela Amodei는 미국
 자수성가 여성 최고 부자로 보도됨. → [[2026-11-19-anthropic-ipo-completed]]
 (12-21 후속 절)
+
+**12/22 — Claude Opus 5.6·Sonnet 5.6 출시**: 가격 동결, 벤치마크 대폭
+개선(에이전틱 코딩 57.6%·시각적 추론 91.4%·로보틱스 82.2%). **Sonnet 5.6이
+무료 플랜 기본 모델로 전환** — 비유료 사용자 체감 품질 상향. HN 684점.
+→ [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]
 
 ## 출처
 

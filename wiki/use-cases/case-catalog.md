@@ -98,6 +98,8 @@ uses: [course, ax]
 - [[claude-managed-agents-dreaming-outcomes-orchestration]] — Claude Managed Agents(드리밍+아웃컴즈+오케스트레이션)로 에이전트 팀 자가개선·품질평가·병렬분업 운영을 수행 → 아웃컴즈 문서품질 8~10% 향상 (자체 발표)
 - [[accord-agents-cross-review-workspace]] — Claude Code+Codex로 Accord Agents(subagents 반투명 교차검토 워크스페이스)를 활용해 여러 코딩 에이전트의 계획·PR 상호검증을 수행 → 사람이 에이전트 간 "메신저" 역할에서 이탈 (일화, 수치 미확인)
 - [[microsoft-tokeneconomizer-coding-agent-cost-control]] — Claude Code·Codex·Copilot CLI에 외부 블랙박스 컨트롤러(cli-pipeline, 마이크로스킬 주입+도구 가지치기+실패루프 차단)를 붙여 반복 레포 작업의 토큰 비용 절감을 수행 → 평균 18.4~30.9%↓, 30개 레포 조합 전부에서 5.2~40.1%↓ (실측, GitHub 공개)
+- [[yc-claude-code-internal-transformation]] — Y Combinator가 Claude Code(cli-pipeline+vibe-coding)로 사내 영업 CRM·법무재무 백오피스·AI 오피스아워를 자체 구축해 운영 전반을 자동화 → 코드베이스 18년 100만 줄 미만→9개월 400만 줄, 배치 기간 $2M ARR 도달 일상화·4인 팀 $10M ARR (주장, production)
+- [[openai-voyager-gpt-ada-benchmarks]] — OpenAI가 GPT-Ada(Voyager 프로그램, cli-pipeline)로 칩 설계·커널 최적화·소프트웨어 아키텍처 등 7개 영역 난제 해결을 수행 → RISC-V CPU 설계 90% 성공·처리량 5배, GPU 커널 하드웨어비용 $100M→$28M, JS 엔진 2일 구축 (주장, pilot)
 - [[nvidia-nooa-model-self-context-management]] — NVIDIA 오픈소스 하네스 NOOA에 컨텍스트 API(cli-pipeline+hooks)를 붙여 컨텍스트 압축 결정권을 모델에게 이관 → 빡빡한 예산에서 정확도·토큰효율 개선, 효과는 모델별 편차 큼 (실측, 연구)
 - [[crew-worktree-free-multiagent-orchestration]] — Claude Code로 Crew(subagents, worktree 대신 실시간 컨텍스트 공유)를 활용해 동일 저장소 멀티 에이전트 동시 작업 충돌 방지를 수행 → 검증된 성과 수치 없음, 프로토타입 단계 (일화)
 - [[claude-code-hooks-wordswap]] — Claude Code Hooks로 출력 후처리 정규식 치환을 활용해 AI 응답의 특정 말버릇 실시간 교정을 수행 → HN 407~467점 화제성 (일화, 성능지표 없음)

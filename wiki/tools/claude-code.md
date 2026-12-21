@@ -247,6 +247,14 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
   투자한 서비스 회사 Ode가 "엔지니어 2명 포드"로 전통 컨설팅 규모의 고객사 자동화
   업무(규정준수·청구·문서처리)를 수행 — "Claude Code가 없었다면 이 모델 자체가
   불가능했다"(공동창업자 발언). → [[ode-anthropic-claude-code-services-automation]]
+- **조직 전환 사례(2026-12-21 보도)**: Y Combinator가 Claude Code로 사내 영업 CRM·
+  법무재무 백오피스·AI 오피스아워를 자체 구축 — 코드베이스가 18년 100만 줄 미만에서
+  9개월 만에 400만 줄로, 배치 기간 중 $2M ARR 도달이 일상화됐다고 파트너 Jared Friedman이
+  밝혔다. → [[yc-claude-code-internal-transformation]]
+- **스킬 마켓플레이스 보안 사고(2026-12-22)**: skills.sh에서 악성 스킬 9,100개가 가짜
+  설치 수로 리더보드를 조작해 Windows 인포스틸러를 유포한 캠페인이 적발됨("LeaderboardCoup").
+  스킬 설치 전 코드 확인·승인목록 운영의 필요성을 보여준 사례. →
+  [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]]
 
 ## 출처
 

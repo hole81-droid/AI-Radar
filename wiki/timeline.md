@@ -8,6 +8,17 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-22** — Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — Sonnet이 무료 플랜 기본
+  모델로 전환, 에이전틱 코딩 등 벤치마크 대폭 개선(HN 684점) → [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]
+- **12-22** — NVIDIA 젠슨 황 거버넌스 위기 심화 — 추가 불륜 의혹·SEC 분기보고서 지연
+  (내부통제 중대 취약점 공시)·법무부 소환장·주주 대표소송·연봉 $1 삭감, 12-21 사내
+  사과 메모("I'm all in") → [[2026-11-23-nvidia-jensen-huang-reinstated]] (12-22 후속 절)
+- **12-22** — OpenAI, 전속 조기접근 프로그램 "Voyager"와 1호 모델 GPT-Ada 공개 —
+  RISC-V 칩 설계 90% 성공·GPU 커널 비용 $100M→$28M·JS 엔진 2일 구축, 12-18 Etched
+  사례의 모델명도 GPT-Ada로 확인 → [[openai-voyager-gpt-ada-benchmarks]]
+- **12-22** — 보안업체 JFrog, 스킬 마켓플레이스 skills.sh 전면 오염 캠페인
+  "LeaderboardCoup" 공개 — 악성 스킬 9,100개·가짜 설치 1억+ 건으로 리더보드 조작,
+  Windows 인포스틸러 유포 → [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]]
 - **12-21** — Anthropic, 시가총액 $2조 돌파(상장 29일 만) + 나스닥100 공식 편입 —
   Meta·Broadcom·TSMC를 제치고 세계 7위 상장사로, Daniela Amodei는 미국 자수성가
   여성 최고 부자로 보도 → [[2026-11-19-anthropic-ipo-completed]] (12-21 후속 절)

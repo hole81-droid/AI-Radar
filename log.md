@@ -4723,3 +4723,51 @@ index.md(use-case 199→200건, 플레이어 요약줄 2건)·timeline.md(신규
 
 ⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
 세션이 처리할 예정(결과는 상위 세션 보고 참조).
+
+## [2026-12-22] scan | 항목 약 35건 스크리닝, 반영 10건(신규 페이지 4: update 2·use-case 2, 기존 2건 갱신)
+
+구루 1차 채널(Simon Willison·Latent Space·Addy Osmani)·국내 AX 블로그(AX LABS, 12-19
+FDE 연재 이후 신규 없음 재확인, lastBuildDate 정체)·L&D 3종(Josh Bersin·Harvard
+Business Impact·McKinsey Insights)·경영 실증 6종(HBR·Sloan·Wharton·McKinsey·One
+Useful Thing·Exponential View·AI as Normal Technology)·교육 트렌드 3종(EdSurge·Class
+Central·Hardman)·Papers with Code trending·HF daily papers·HN front_page(48h,
+points>40)+키워드 쿼리(claude code·anthropic·openai·codex·gemini·AI agent)+인물쿼리
+(Karpathy·Andrew Ng, 신규 히트 없음)·YouTube 10채널(AI Frontier Korea 포함) 스크리닝.
+Reddit은 12-16부터 이어진 RSS 경로 사망 확정 상태라 이번에도 시도 생략, HN으로 전량
+대체.
+
+**신규 페이지 4건**: [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]](가격 동결+
+벤치마크 대폭개선, Sonnet 5.6이 무료플랜 기본모델로 전환, HN 684점) ·
+[[2026-12-22-skillssh-leaderboardcoup-malware-campaign]](JFrog 적발, 스킬
+마켓플레이스 skills.sh에 악성 스킬 9,100개·가짜설치 1억+건으로 리더보드 조작해
+Windows 인포스틸러 유포, HN 232점) ·
+[[yc-claude-code-internal-transformation]](Latent Space, YC가 Claude Code로 사내
+영업CRM·법무재무백오피스·AI오피스아워 자체구축, 코드베이스 9개월 400만줄·배치당
+$2M ARR 일상화, claimed) · [[openai-voyager-gpt-ada-benchmarks]](OpenAI 전속
+조기접근 프로그램 Voyager+1호모델 GPT-Ada, RISC-V 설계90%성공·GPU커널비용
+$100M→$28M·JS엔진2일구축 등 7개영역, claimed·pilot).
+
+**기존 페이지 후속 갱신 2건**: [[openai-etched-chip-kernel-optimization]]에 모델명
+확인 후속 추가(12-18 "비공개 모델명"이 GPT-Ada였음을 Voyager 발표로 확인) ·
+[[2026-11-23-nvidia-jensen-huang-reinstated]]에 12-22 대형 후속 절 추가(복귀 한 달
+사이 위기 심화 — 추가 불륜 의혹[중국 정보기관 연계 의심 외국인 포함]·SEC 10-Q 제출
+지연[내부통제 중대 취약점 공시]·DOJ 소환장·주주 대표소송 2건·연봉 $1 삭감·12-21
+사내 사과 메모 "I'm all in", 2차 보도 교차확인 다수).
+
+뉴스레터에만 기록(페이지화 보류): "Fable 5.2도 Opus 5.5도 쓸 이유 없다"
+(micjm.com, Agent Duel 리더보드 품질·비용·속도 비교, HN 547점 — Opus 5.6 출시로
+순위 변동 예상되는 스냅샷성 글이라 도구실사용평가 섹션에만) · commontraces.org
+"구독 끊지 말고 트레이스를 공개하라"(HN 213점+77점, AI 보이콧 논쟁의 반론) ·
+Ben AI "무료 디자인 라이브러리 5종"·Varun Mayya의 Opus 5.6 반응 영상(둘 다 12-21
+업로드, YouTube 픽). AI Frontier Korea는 EP128(12-20) 이후 신규 업로드 없음(이미
+12-21 반영 확인). "Pi Roam"(HN 560점)·"Nvidia and SpaceXSI Join the Frontier Model
+Forum"(74점)은 확인 후 본문 비중이 낮아 페이지화·뉴스레터 모두 보류. McKinsey
+"How AI Labs at Salesforce..." 기사는 WebFetch 60초 타임아웃 재현(기존 기록과 동일
+패턴)으로 본문 확인 실패, 우회 시도 없이 보류.
+
+case-catalog(202건)·index.md(use-case 200→202건, updates 목록 3건 추가, Nvidia
+요약줄 갱신)·timeline.md(신규 4줄)·players/anthropic.md·players/openai.md·
+tools/claude-code.md·concepts/skill-file-management.md 갱신.
+
+⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
+세션이 처리할 예정(결과는 상위 세션 보고 참조).

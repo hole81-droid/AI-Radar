@@ -6,7 +6,7 @@ mechanism: [cli-pipeline]
 domain: dev-automation
 task: 학습 데이터에 없는 신규 칩 아키텍처(Etched)의 추론 커널을 아키텍처 문서만 보고 처음부터 작성·최적화
 outcome: 28시간 만에 하드웨어 이론 최대 성능(roofline)의 97% 달성, 기존 숙련엔지니어 최적화 구현도 추가로 처리량 14.2%↑
-model: 미확인 (OpenAI 사내/연구용 모델, 공개 모델명 비공개)
+model: GPT-Ada (2026-12-22 OpenAI Voyager 발표로 모델명 확인, [[openai-voyager-gpt-ada-benchmarks]] 참조)
 cost: 미확인
 permissions: 미확인
 maturity: prototype
@@ -82,7 +82,15 @@ Kimi-K3 Gated MLA(Multi-Head Latent Attention) 모델용으로 수치적으로 �
   기업이 바로 적용 가능한 사례라기보다는 "가능성 증명(proof of concept)"으로
   읽어야 한다.
 
+## 12-22 후속 — 모델명 확인: GPT-Ada (OpenAI Voyager 프로그램)
+
+OpenAI가 전속 조기접근 프로그램 **Voyager**를 공개하며 이 Etched 사례가 1호 모델
+**GPT-Ada**로 수행된 것이었음을 확인했다. Voyager는 칩 설계(RISC-V CPU 코어 90% 성공·
+처리량 5배)·소프트웨어 아키텍처(JS 엔진 2일 구축) 등 6개 영역에서 유사한 성과를 추가로
+공개했다 — 상세는 [[openai-voyager-gpt-ada-benchmarks]].
+
 ## 출처
 
 - [OpenAI — From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched/)
+- [OpenAI — Voyager](https://openai.com/index/voyager/) (12-22, 모델명 확인)
 - raw: [[raw/2026-12/openai-etched-chip-kernel-optimization]]

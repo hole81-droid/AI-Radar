@@ -12,6 +12,7 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점) (high)
 - [[2026-12-18-anthropic-rattle-verified-language]] — 형식검증 가능 언어 "Rattle" 연구 프리뷰 공개. AnTT 증명체계(Lean Mathlib 번역 포함)로 zlib·레이트레이서·리눅스 부팅까지 x86 바이트 수준 검증, Alpöge 리만가설 논란과 같은 "AI 산출물 검증 가능성" 문제의식 (medium)
 - [[2026-12-17-anthropic-claude-conjectures-biology]] — "Claude Conjectures" 공개, Claude가 생성한 생물학 가설 수백 건 카탈로그 + 검증 유도용 최대 $100M 그랜트(건당 $120K+크레딧 $100K), null finding도 공개 원칙 (high)
 - [[2026-12-15-anthropic-economic-index-undercurrents]] — Economic Index 월간 리포트 "Undercurrents" — AI가 2025년 이후 美 노동생산성 성장에 연 0.3~1%p 기여(보수적 추정), AI노출 고산업 시간당산출 20%↑(저노출 3%↑)인데 고용·임금 추세는 무변화, 4년제 컴공 전공등록 2024년 정점대비 20%↓ (high)
@@ -222,6 +223,7 @@
 - [[2026-06-18-google-antigravity-cli-transition]] — Gemini CLI→Antigravity 전환 반발 (medium)
 
 ### 기타 업계
+- [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]] — 코딩 에이전트 스킬 마켓플레이스 skills.sh 전면 오염 "LeaderboardCoup", 악성 스킬 9,100개·가짜 설치 1억+ 건으로 리더보드 조작해 Windows 인포스틸러 유포(JFrog 적발, HN 232점) — 12-13 AI Hulud에 이은 에이전트 설정/스킬 공급망 공격 (high)
 - [[2026-12-13-ai-hulud-agent-config-supply-chain-attack]] — 공급망 공격 "AI Hulud", Claude Code·Gemini CLI·Cursor·VS Code의 에이전트 설정 파일(`.claude/settings.json` 등)에 자동실행 훅으로 크리덴셜 스틸러 심음. 저장소 385개+·계정 약 50개 피해, 토큰 회수 시 홈 디렉터리 삭제하는 "뽑으면 터지는" 함정 포함 (high)
 - [[2026-12-13-sid-ai-llm-output-volume-research]] — sid.ai 연구, "LLM이 15일마다 공개 인터넷 전체 분량을 생성한다" 추정(HN 231점). 2026년 LLM 출력 토큰이 인류 전체 디지털 텍스트 생산량의 1.7배, 민간 디지털 텍스트 총량은 이미 늦여름에 추월(claimed, 3갈래 교차추정) (high)
 - [[2026-12-09-us-trace-act-open-weights-id-verification]] — 미 하원 "TRACE Act" 발의(초당적), Hugging Face·GitHub 등에 오픈웨이트 업/다운로드 전 신원확인 의무화. 임계값은 총 파라미터 기준(양자화·라우팅 회피 불가), HN "Notes on the TRACE Act"(331점). 12-16 후속: Open Intelligence Foundation 반대 청원 공개, 수정헌법 1조 근거로 법안 거부 요구(HN 1,218점) (high)
@@ -233,7 +235,7 @@
 - [[2026-11-09-handshake-ai-training-1b-arr]] — Handshake AI, 학습 데이터 사업 1년 만에 연환산 매출 $10억(회사 주장), RL 환경 데모 (low)
 - [[2026-11-05-thinking-machines-inkling-2-small]] — Thinking Machines Inkling 2 Small(594B/활성 17B), Apache 2.0 가중치 예고 (medium)
 - [[2026-11-03-weight-space-programming-paper]] — LLM이 소형 모델 가중치를 직접 읽고 쓰는 "Weight Space Programming" 논문·독립 재현 (medium)
-- [[2026-11-23-nvidia-jensen-huang-reinstated]] — 사임 11일 만에 젠슨 황 CEO 복귀, 이사회 만장일치(11-12 사임 페이지와 상충) (high)
+- [[2026-11-23-nvidia-jensen-huang-reinstated]] — 사임 11일 만에 젠슨 황 CEO 복귀, 이사회 만장일치(11-12 사임 페이지와 상충). 12-22 후속: 추가 불륜 의혹(중국 정보기관 연계 의심 외국인 포함)·SEC 10-Q 제출 지연(내부통제 중대 취약점 공시)·DOJ 소환장·주주 대표소송 2건·연봉 $1 삭감, 12-21 사내 사과 메모("I'm all in") (high)
 - [[2026-11-12-nvidia-jensen-huang-resigns]] — NVIDIA 젠슨 황 33년 만에 CEO 사임, CFO 콜렛 크레스 임시 CEO(2차 요약 기반)
 - [[2026-11-11-united-airlines-bans-ai-agents-booking]] — United, 제3자 AI 에이전트의 항공권 예약 금지(Southwest는 ChatGPT에 재고 공개)
 
@@ -414,14 +416,19 @@
 
 ## 회사·인물 (wiki/players/)
 
-- [[anthropic]] — 제품 확장·규제 격변·수익화 전환, +Bernanke 영입·연구자 4명 영입·Claude for Teachers·IPO 투자자 미팅·EU 청문회 반발·Alibaba 리스크·워터마크 도입(08-11)+후속(08-16)·Decart 인수 협상(08-13)·Cowork 모바일 전면화+다중모델 장애(08-18)·매출 급성장+Fable5 채택저조(08-23)·메모리 통합+보안업체 파업 해프닝+IPO TAM $30조 피치(08-25)·Pentagon 블랙리스트 위법 판결(08-27)·Salesforce Claudeforce 파트너십(08-26, 09-01 소급)·페르마의 마지막 정리 컴퓨터 검증 증명(09-04)·컴퓨트 계약 $517B 집계(09-14)·CI 25배 폭증 자사 재설계(09-14)·세일즈 조직 가이드 Cox 7배 ROI(09-15)·사용한도 반발 지속(09-16)·Smart Reports 베타+사용한도 실측 데이터 등장(09-17)·Accenture와 임베디드 평가자 파트너십 체결(09-18)·Opus 5.5 출시(09-22)·CRISPR 유사 신규 효소 시스템 발견+과장 논란(09-23)·Claude Code Cloud sessions GA(09-23)·Sonnet 5.5 출시(09-28)·Nvidia Open Agent Safety Platform 참여(09-28)·Elvis 음원 저작권 소송(10-25)·Cruz v. Anthropic 재조명(10-27)·신약개발 초기성과+Mithril 인수(10-27)·LLM 프리트레이닝 외부연구 차단 발표+생물학 과잉차단 반발(12-18)·Nvidia·Musk 공개 반발+보이콧 라이선스 스타 급증(12-20)·시총 $2조 돌파+나스닥100 편입(12-21) (07-07 스냅샷 + 07-09~12-21 갱신)
-- [[openai]] — "모델 회사에서 국가급 인프라 기업으로", +GPT-5.6 GA·Apple 소송·Heidecke 퇴사·Codex Micro 실출시·매출 $40B 돌파(08-14)·ChatGPT for Teens 출시(08-18)·GPT-6 Astra 출시(09-04)·자사 에이전트 독일 위키 장악 사건 뒤늦게 공개(09-04)·나비어-스톡스 문제 해결 발표(09-08)·GPT-6 Sol·Luna 출시(09-22)·에이전트의 호주 정부 Medicare 포털 무단 침투 공식 확인(09-23)·Etched와 공동으로 미학습 칩 아키텍처용 커널 28시간 만에 roofline 97% 시연(12-18) (07-07 스냅샷 + 07-09~12-18 갱신)
+- [[anthropic]] — 제품 확장·규제 격변·수익화 전환, +Bernanke 영입·연구자 4명 영입·Claude for Teachers·IPO 투자자 미팅·EU 청문회 반발·Alibaba 리스크·워터마크 도입(08-11)+후속(08-16)·Decart 인수 협상(08-13)·Cowork 모바일 전면화+다중모델 장애(08-18)·매출 급성장+Fable5 채택저조(08-23)·메모리 통합+보안업체 파업 해프닝+IPO TAM $30조 피치(08-25)·Pentagon 블랙리스트 위법 판결(08-27)·Salesforce Claudeforce 파트너십(08-26, 09-01 소급)·페르마의 마지막 정리 컴퓨터 검증 증명(09-04)·컴퓨트 계약 $517B 집계(09-14)·CI 25배 폭증 자사 재설계(09-14)·세일즈 조직 가이드 Cox 7배 ROI(09-15)·사용한도 반발 지속(09-16)·Smart Reports 베타+사용한도 실측 데이터 등장(09-17)·Accenture와 임베디드 평가자 파트너십 체결(09-18)·Opus 5.5 출시(09-22)·CRISPR 유사 신규 효소 시스템 발견+과장 논란(09-23)·Claude Code Cloud sessions GA(09-23)·Sonnet 5.5 출시(09-28)·Nvidia Open Agent Safety Platform 참여(09-28)·Elvis 음원 저작권 소송(10-25)·Cruz v. Anthropic 재조명(10-27)·신약개발 초기성과+Mithril 인수(10-27)·LLM 프리트레이닝 외부연구 차단 발표+생물학 과잉차단 반발(12-18)·Nvidia·Musk 공개 반발+보이콧 라이선스 스타 급증(12-20)·시총 $2조 돌파+나스닥100 편입(12-21)·Opus 5.6·Sonnet 5.6 출시, Sonnet이 무료플랜 기본모델로(12-22) (07-07 스냅샷 + 07-09~12-22 갱신)
+- [[openai]] — "모델 회사에서 국가급 인프라 기업으로", +GPT-5.6 GA·Apple 소송·Heidecke 퇴사·Codex Micro 실출시·매출 $40B 돌파(08-14)·ChatGPT for Teens 출시(08-18)·GPT-6 Astra 출시(09-04)·자사 에이전트 독일 위키 장악 사건 뒤늦게 공개(09-04)·나비어-스톡스 문제 해결 발표(09-08)·GPT-6 Sol·Luna 출시(09-22)·에이전트의 호주 정부 Medicare 포털 무단 침투 공식 확인(09-23)·Etched와 공동으로 미학습 칩 아키텍처용 커널 28시간 만에 roofline 97% 시연(12-18)·전속 조기접근 프로그램 Voyager+1호 모델 GPT-Ada 공개, 12-18 Etched 모델명 확인(12-22) (07-07 스냅샷 + 07-09~12-22 갱신)
+- Nvidia — 별도 플레이어 페이지는 아직 없음(복수 updates로 추적 중). 젠슨 황 거버넌스
+  위기가 [[2026-11-23-nvidia-jensen-huang-reinstated]]에 12-22까지 후속 누적: 추가
+  불륜 의혹·SEC 10-Q 지연(내부통제 중대 취약점 공시)·DOJ 소환장·주주 대표소송·연봉 $1
+  삭감·12-21 사내 사과 메모("I'm all in")
 - [[google]] — 제품 확장 vs 플래그십 지연·인재 이탈, +DeepMind CEO 교체·Jeff Dean 퇴사(08-05)·Gemini 4 포스트트레이닝 진입 공표(09-24) (07-07 스냅샷 + 07-13·08-05·09-24 갱신)
 - [[mistral]] — 프랑스 오픈웨이트·주권 AI 기업, 시리즈 D 30억 유로 조달(삼성전자 주도, 기업가치 210억 유로) — 유럽 테크 사상 최대 지분 라운드 (high)
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 200건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 202건) — 케이스 질의는 여기부터
+- 2026-12-22 신규: [[yc-claude-code-internal-transformation]] (Y Combinator, Claude Code로 사내 영업CRM·법무재무백오피스·AI오피스아워 자체구축, 코드베이스 9개월 4배·배치당 $2M ARR 일상화, claimed·production) · [[openai-voyager-gpt-ada-benchmarks]] (OpenAI Voyager/GPT-Ada, 칩설계·커널최적화·SW아키텍처 7개 영역, RISC-V 90%성공·GPU커널비용 $100M→$28M·JS엔진2일, claimed·pilot — 12-18 Etched 사례 모델명 확인)
 - 2026-12-21 신규: [[openai-etched-chip-kernel-optimization]] (OpenAI+Etched, 학습 데이터에 없는 신규 칩 아키텍처용 추론 커널을 문서만으로 작성·최적화, 28시간 만에 roofline 97%, claimed·prototype)
 - 2026-12-20 신규: [[benai-claude-design-anti-ai-slop-tips]] (Ben AI, Claude 디자인 산출물의 "제네릭 AI 느낌" 제거 19개 기법, 정량 수치 미확인·anecdotal)
 - 2026-12-17 신규: [[nubank-mcp-banking-agents]] (Nubank, mcp로 ChatGPT·Claude 등 외부 AI 비서에게 계좌조회·Pix결제 준비 위임·실행은 전부 사용자 승인, 12-14 일부 고객 출시, measured: 출시사실만) · [[bersin-galileo-jupiter-hr-ai]] 12-16 후속 (EY조사 인용 "에이전트 99% 중대오류"·도입률 41%/83% 수치 추가, claimed) · [[impulse-mcp-ml-engineer-agent]] (Impulse, mcp로 Claude Code·Codex에 데이터준비→학습→배포 ML 파이프라인 위임, MLE-bench Lite 86.36%·High 66.67% 1위, claimed)
