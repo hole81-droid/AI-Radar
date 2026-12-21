@@ -4771,3 +4771,5 @@ tools/claude-code.md·concepts/skill-file-management.md 갱신.
 
 ⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push/PR은 상위
 세션이 처리할 예정(결과는 상위 세션 보고 참조).
+
+⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh 명령 권한 거부, 12-11~22 통합 브랜치)
