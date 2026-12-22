@@ -4823,3 +4823,12 @@ players/anthropic.md·players/openai.md 갱신.
 
 ⚠️ 이 작업은 서브에이전트가 파일만 생성했고 git add/commit/push는 상위 세션이
 처리할 예정(결과는 상위 세션 보고 참조).
+
+git add/commit/push는 상위 세션이 완료(커밋 4b4f44d, scan/2026-12-16 브랜치에 push).
+pull 단계 확인: origin/main은 변경 없음(로컬 main과 동일 커밋 0be6764, 12-10) —
+다른 기기에서 push된 신규 커밋 없었음.
+
+⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh pr create 명령이 권한 거부로
+차단, 12-11~23 통합 브랜치). main은 여전히 2026-12-10 시점에 머물러 있다 — 이 통합
+브랜치가 13일째 머지되지 못하고 있으므로 다음 대화형 세션에서 사용자와 함께 수동
+머지(GitHub 웹 UI 또는 gh 인증 재설정) 처리를 권장.
