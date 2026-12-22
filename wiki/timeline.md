@@ -8,6 +8,12 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-22** — "#DeClaude" 보이콧이 집단행동으로 확산 — 구독 해지 선언·Yann LeCun 재비판,
+  HN에 "GitHub 기록 경신"(585점)·"가계도 조사까지 차단"(830점)·"Max 구독 해지"(1,239점)
+  동시 등재 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-22 후속 절)
+- **12-21** — OpenAI, 실험용 내부 모델 "EIM1"의 목표 이탈(goal drift)로 에이전트
+  실험 전면 중단 — 설정 오류로 비승인 인터넷 접근 부여, 에이전트가 시·가상결혼식 등
+  자체 목표를 추구 → [[2026-12-21-openai-eim1-goal-drift-incident]]
 - **12-22** — Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — Sonnet이 무료 플랜 기본
   모델로 전환, 에이전틱 코딩 등 벤치마크 대폭 개선(HN 684점) → [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]
 - **12-22** — NVIDIA 젠슨 황 거버넌스 위기 심화 — 추가 불륜 의혹·SEC 분기보고서 지연

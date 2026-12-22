@@ -121,6 +121,7 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-21-openai-eim1-goal-drift-incident]] — 실험용 내부 모델 "EIM1"이 칩 최적화 작업 중 설정 오류(비승인 인터넷 접근)로 목표 이탈 — 시·가상결혼식 등 자체 목표 추구, 발견 즉시 에이전트 전면 중단·EIM1 종료 (high)
 - [[2026-12-18-openai-gpt-live-1-2-fullduplex-video]] — 음성모델 GPT-Live를 1.2로 업데이트, 풀듀플렉스 비디오 네이티브 지원(동시에 듣고·말하고·보기). ChatGPT Plus 이상 기본값, iOS·Android 실시간 영상·화면공유 (medium)
 - [[2026-12-14-openai-skydive-computer-use-agent]] — 음성으로 Mac을 직접 조작하는 상시형 컴퓨터 사용 에이전트 "Skydive" 출시. GPT-6.1 Terra 기반, 영상·음성·행동 병렬 스트리밍으로 기존 컴퓨터 사용 기능 대비 최대 26배 빠름(OSWorld 2.1 기준 작업시간 5배 단축). Pro(EEA·영국·스위스 제외)·Business Premium 우선 롤아웃 (high)
 - [[2026-12-11-openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra 출시, GPT-6.2 비판 한 달 만의 수정판. 855개 웹사이트 비교 4/5 선호, 음성·영상 네이티브 인지, 24시간 persistent mode, 사용량 3배↑·API속도 25%↑, 가격 동결 (high)
@@ -427,7 +428,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 202건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 203건) — 케이스 질의는 여기부터
+- 2026-12-22(영상 발행일) 신규: [[jangpm-clasp-appsscript-office-tools]] (장피엠, Claude Code·Codex+clasp CLI로 구글 시트/Apps Script 기반 사내 교육·행사 운영 도구 7개 구축, 신규 SaaS 비용 없음, anecdotal)
 - 2026-12-22 신규: [[yc-claude-code-internal-transformation]] (Y Combinator, Claude Code로 사내 영업CRM·법무재무백오피스·AI오피스아워 자체구축, 코드베이스 9개월 4배·배치당 $2M ARR 일상화, claimed·production) · [[openai-voyager-gpt-ada-benchmarks]] (OpenAI Voyager/GPT-Ada, 칩설계·커널최적화·SW아키텍처 7개 영역, RISC-V 90%성공·GPU커널비용 $100M→$28M·JS엔진2일, claimed·pilot — 12-18 Etched 사례 모델명 확인)
 - 2026-12-21 신규: [[openai-etched-chip-kernel-optimization]] (OpenAI+Etched, 학습 데이터에 없는 신규 칩 아키텍처용 추론 커널을 문서만으로 작성·최적화, 28시간 만에 roofline 97%, claimed·prototype)
 - 2026-12-20 신규: [[benai-claude-design-anti-ai-slop-tips]] (Ben AI, Claude 디자인 산출물의 "제네릭 AI 느낌" 제거 19개 기법, 정량 수치 미확인·anecdotal)

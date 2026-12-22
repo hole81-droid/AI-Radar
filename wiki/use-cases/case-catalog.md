@@ -188,6 +188,7 @@ uses: [course, ax]
 
 - [[ode-anthropic-claude-code-services-automation]] — Anthropic 투자 AI서비스사 Ode가 Claude Code(vibe-coding)로 2인 포드를 활용해 고객사 규정준수·청구·문서처리 업무를 수행 → 벤더 온보딩 수개월→30분, 병원 청구 정확도 개선으로 수십억달러 매출 증가 (주장)
 - [[openai-codex-nemesiis-vulnerability-response]] — OpenAI가 Codex(cli-pipeline)로 바이너리 분석·대응 파이프라인을 활용해 치명적 .NET 취약점(NemesIIS, CVSS 9.8)의 공격 경로 분석과 패치 전 임시 방어책 설계·테스트를 수행 → Cloudflare·Akamai와 방어책 공유, 발견-패치 간 시차 단축을 목표로 명시 (주장)
+- [[jangpm-clasp-appsscript-office-tools]] — Claude Code·Codex(cli-pipeline+vibe-coding)로 clasp CLI를 활용해 구글 시트·Apps Script 기반 사내 교육·행사 운영 도구(신청접수·QR체크인·수료증발급) 7개 구축을 수행 → 신규 SaaS 가입·추가 비용 없이 구글 워크스페이스 안에서 완결 (일화)
 
 ## 마케팅 (marketing)
 

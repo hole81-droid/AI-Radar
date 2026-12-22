@@ -595,6 +595,20 @@ Jensen Huang 영상을 게시(8시간 130만+ 조회), Musk도 "Good point"로 �
 무료 플랜 기본 모델로 전환** — 비유료 사용자 체감 품질 상향. HN 684점.
 → [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]
 
+**12/22 — "#DeClaude" 보이콧, 집단행동으로 확산**: 12-18 LLM 프리트레이닝
+연구 외부 차단 발표 이후 Nvidia·Musk 비판(12-20)에 이어, 주말 사이
+"#declaude"가 X 구호가 되며 구독 해지·경쟁 모델 이전 선언이 잇따랐다. Yann
+LeCun 재비판, HN 상위권에 "Max 구독 해지"(1,239점)·"GitHub 기록 경신"(585점,
+보이콧 라이선스 스타 급증)·"가계도 조사까지 차단"(830점, 세이프가드 과잉차단
+조롱) 동시 등재. → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]
+(12-22 후속 절)
+
+**12/22 — Claude's Constitution v2 업데이트**: Claude의 "헌법" 문서를 4가지
+순위 가치관(안전·윤리·규정·유용성) 구조에서 "역할"·"character" 두 축으로
+재편. 다중 에이전트 협업 행동지침 신설, "신문 테스트"를 "모범적 전문가 테스트"로
+대체. Anthropic은 "일상 행동에 큰 변화는 없다"고 명시 — 대부분 내부 훈련
+프로세스 개선. [출처](https://www.anthropic.com/news/updating-claudes-constitution)
+
 ## 출처
 
 - https://www.anthropic.com/news (뉴스룸)

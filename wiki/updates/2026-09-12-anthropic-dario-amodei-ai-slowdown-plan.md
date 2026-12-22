@@ -362,6 +362,30 @@ Elon Musk가 "Good point"(좋은 지적)로 호응했고, 별도 답글에서는
 자체에 대한 업계 신뢰가 Anthropic의 핵심 파트너십 안에서도 흔들리고 있음을
 보여준다.
 
+## 12-22 후속 — "#DeClaude" 보이콧 확산, GitHub 기록 경신·대량 구독 해지
+
+12-20 Nvidia·Musk 비판 이후 주말 사이 **"#declaude"가 X의 구호가 됐다.** 개발자·
+연구자·AI 투자자들이 Claude 구독을 해지하고 경쟁 모델로 작업을 옮기겠다고
+공개적으로 밝혔다. Meta 전 수석AI과학자 **Yann LeCun**이 "외부 연구자만 불리하게
+만드는 처사"라고 재차 비판했고(10-01 Amodei 비판에 이어 두 번째), Stability AI
+창업자 Emad Mostaque는 "수백 명"이 자신에게 구독 해지를 알려왔다고 전했다.
+
+HN에는 "I'm canceling my Anthropic Max subscription"(1,239점), "Anthropic's
+developer backlash has officially broken a GitHub record"(585점, MIT + NO CLAUDE
+License의 스타 급증을 가리킴), "Anthropic and Opus 5.6 safeguards block
+researching your own family tree"(830점, 세이프가드가 가계도 조사 같은 무해한
+요청까지 차단한다는 조롱 섞인 사례) 등이 연이어 상위권에 올랐다. 같은 12-21
+Anthropic이 Claude Opus 5.6·Sonnet 5.6을 출시하자([[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]])
+Simon Willison은 소개 글 제목을 **"Claude 5.6 Sonnet and Opus, provided Anthropic
+will let them work for you"**(HN 697점)로 달아 신모델 성능과 별개로 이 반발을
+염두에 둔 반응을 보였다.
+
+**읽는 법**: 반발의 핵심 논거(내부 연구는 자유·외부 연구는 차단이라는 비대칭)는
+12-18·12-20과 동일하지만, 규모가 "비판 발언"에서 "집단 행동(보이콧 해시태그·
+구독 해지·라이선스 보이콧)"으로 넘어갔다는 점이 12-22 시점의 변화다. 신모델
+출시라는 호재와 반발 확산이라는 악재가 같은 주에 겹쳐, 제품 로드맵과 정책 신뢰도가
+서로 다른 방향으로 움직이고 있다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -392,3 +416,4 @@ Elon Musk가 "Good point"(좋은 지적)로 호응했고, 별도 답글에서는
 - 12-14 후속: [Hacker News — Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://news.ycombinator.com/item?id=50847873) · [dev.to — Anthropic's Gaberil: No Proof Claude Hid Its Thoughts](https://dev.to/jimclydegm/anthropics-gaberil-no-proof-claude-hid-its-thoughts-5ffp)
 - 12-18 후속: [Anthropic — Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News — Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)(733점) · [Hacker News — Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)(735점) · [Hacker News — Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)(752점) · [Hacker News — Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083)(1,672점) · [Hacker News — MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598)(1,452점) · [GitHub — the-shop/mitnc](https://github.com/the-shop/mitnc)
 - 12-20 후속: [Axios — Anthropic's critics say it's trying to keep the next AI breakthrough for itself](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [TheNextWeb — Nvidia joins the backlash over Anthropic's research block, and Musk agrees](https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) · [CNBC — Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · raw: [[raw/2026-12/anthropic-nvidia-musk-research-block-backlash]]
+- 12-22 후속: [Axios — Anthropic's Claude AI research restrictions draw fire from Jensen Huang, Elon Musk](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [Forbes — New Claude Restrictions on AI Research Prompt 'Declaude' Backlash Against Anthropic](https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/) · [Simon Willison — Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)(HN 697점) · Hacker News: "I'm canceling my Anthropic Max subscription"(1,239점) · "Anthropic's developer backlash has officially broken a GitHub record"(585점) · "Anthropic and Opus 5.6 safeguards block researching your own family tree"(830점)

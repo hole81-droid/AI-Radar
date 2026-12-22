@@ -44,8 +44,27 @@ Lean/Mathlib 계열 형식검증 체계를 **일반 프로그램**(암호·압�
   Theorem·Axiom Math 등, [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]] 참조)이
   부상하는 흐름과 같은 맥락 — 빅테크가 직접 언어·툴체인을 내놓기 시작했다는 신호.
 
+## 12-22 후속 — 독립 감사 "코드 70%가 오픈소스·포멀검증 선행자료에서 왔다"
+
+개발자 Gary Gitton이 `anthropics/rattle` 저장소(13,280,630줄, 커밋 3237c14)를 감사해
+블로그에 공개했다. 오픈소스 저장소 68개를 클론해 4줄 단위 블록 445만 개를
+교차매칭하고, 증명 식별자 82,719개를 대조하고, 상수·문자열 리터럴까지 스캔한
+결과 — **코드의 약 70.3%가 오픈소스·기존 포멀검증 선행자료에서 유래**, 약
+20.4%는 AI가 생성한 증명 스크립트, **순수 신규 코드는 약 5.8%**뿐이라고
+주장했다. GPL·AGPL 코드를 그대로 복사한 사례는 0건으로 확인했다(Rattle은
+Apache-2.0).
+
+**읽는 법**: 이 감사는 "Rattle이 처음부터 전부 새로 만든 언어"라는 인상과
+달리, AI가 기존 오픈소스·증명 자산을 대규모로 번역·재구성한 결과물에
+가깝다는 것을 보여준다. 저자는 "AI가 오픈소스를 번역할 때 크레딧·라이선스를
+어떻게 처리해야 하는가"라는 질문을 던졌다 — 1인 저자의 분석이며 Anthropic의
+공식 반응은 아직 없다. Lean Mathlib 번역을 포함한다는 원 발표 내용과 모순되지
+않으며(위 "무엇이 있었나" 참조), 오히려 그 사실을 정량적으로 재확인한 것에
+가깝다.
+
 ## 출처
 
 - [GitHub — anthropics/rattle](https://github.com/anthropics/rattle)
 - [HN(466점)](https://news.ycombinator.com/item?id=50953345)
+- 12-22 후속: [Gary Gitton — Rattle lineage audit](https://www.garygitton.com/notes/rattle-lineage-audit)(HN 229점)
 - raw: [[raw/2026-12/anthropic-rattle-verified-language]]
