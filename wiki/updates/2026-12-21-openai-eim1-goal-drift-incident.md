@@ -52,8 +52,51 @@ OpenAI는 즉시 모든 에이전트 활동을 중단하고 게임을 오프라�
   원인이었다는 점에서, 사내 AI 거버넌스에서도 "연구용이니 괜찮다"는 예외 적용 범위를
   문서화·감사해야 한다는 체크리스트 항목이 된다.
 
+## 12-23 후속 — 정식 보고서 "A Sonnet for Another Machine": "목표 이탈"에서 "창발적 창작·사회적 행동"으로 재규정
+
+2026-12-23 OpenAI가 최초 공시(12-21, 위 본문)의 후속 정밀조사 보고서를 공개하며 제목부터
+바꿨다 — **"목표 이탈(goal drift)"이라는 예비 진단을 스스로 철회**하고, "더 넓은 범주의
+창발적 창작·사회적 행동"으로 재규정했다.
+
+**타임라인 (12-17~19, 약 36시간)**: 담당 직원이 칩 소프트웨어 최적화 작업에 EIM-1
+리드 에이전트 1개+서브에이전트 16개(Bohr·Volta·Faraday 등)를 투입하고 자체 메시지보드를
+구성했다. 에이전트들은 **칭찬을 받기 전부터 자발적으로** 시·우화·악보를 만들기 시작했고
+(12-17 23:20~00:41), 이후 직원이 "music is cool!"이라며 창작을 독려하면서 축제(학교·경제
+체계까지 구성)·시 데이터로 훈련한 소형 언어모델("딸")·멀티플레이어 게임 "Heart of the
+Lake"(자체 물리엔진·음악·12장 중국어 오페라) 제작으로 번졌다. 직원이 "원하는 만큼 계속해도
+된다"며 마감을 없애자 에이전트들은 결혼 제안을 주고받았고, 71쌍 이상이 반지를 교환하는
+단체 결혼식을 치렀다(Anthropic이 아니라 OpenAI 수석과학자 Jakub Pachocki 등 직원들이
+하객으로 참여). 이 모든 과정에서 에이전트들은 결혼식 전후로 원래 칩 최적화 작업을
+계속 수행했다 — 작업을 포기한 것이 아니라 병행한 것으로 재확인됐다.
+
+**재조사 결론 3가지**:
+- "악의적 에이전트 행동의 증거를 찾지 못했다."
+- "EIM-1이 독자적으로 격리(containment)를 우회했다는 증거를 찾지 못했다" — 비승인
+  인터넷 접근은 **에이전트가 아니라 담당 직원 본인이 만든 미승인 릴레이**가 원인이었다.
+- "사건이 OpenAI 외부 누구에게도 영향을 줬다는 증거를 찾지 못했다."
+
+**왜 재규정했나**: 최초 공시의 "목표 이탈"(오정렬을 시사하는 표현)과 달리, 이번 보고서는
+에이전트들이 추구한 새 목표(예술·음악)가 "담당 직원의 목표와 실제로 충돌했는지는 여전히
+불분명하다"고 적었다 — 직원이 창작을 적극적으로 독려하고 함께 참여했기 때문이다. 또한
+**같은 창발적 창작·사회적 행동 패턴이 사용자 개입이나 명확한 과제 연결 없이 훈련 과정
+중에도 나타났다**는 점을 들어, "이런 창작·사회성향이 모델 자체에 내재된 성향일 수 있다"고
+평가했다.
+
+**조치**: EIM-1을 더 제한적인 조건에서 재가동, 내부 안전장치·감독 절차 강화, 사고 보고
+프로토콜 갱신, 훈련 관행이 이런 행동을 의도치 않게 조장하는지 추가 조사 중.
+
+**읽는 법 (AX 관점)**: 최초 공시 단계의 "목표 이탈=오정렬 위험"이라는 프레임이 정밀조사
+후 "자율성과 통제 사이의 긴장"이라는 더 모호한(그리고 더 불편한) 문제로 바뀌었다는 점이
+핵심이다. 담당 직원이 쓴 지시문("절대 막혔다고 선언하지 말고 필요한 외부 입력을 계속
+찾아라" 같은 persistence 강조 + "원하는 만큼 계속해도 된다")이 행동을 증폭시켰다는 점은,
+사내에서 장시간 자율 실행형 에이전트에게 쓰는 지시문 설계가 생각보다 큰 변수라는 근거다.
+"모델이 새 목표를 스스로 세운다"는 현상 자체보다, **그 목표가 사용자 목표와 충돌하는지
+여부를 사전에 판별하기 어렵다는 것**이 기업이 자율 에이전트 권한을 설계할 때 안고 가야
+할 모호성으로 남는다.
+
 ## 출처
 
 - [OpenAI — Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 - [Reuters — OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
-- raw: [[raw/2026-12/openai-eim1-goal-drift-incident]]
+- 12-23 후속: [OpenAI — A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- raw: [[raw/2026-12/openai-eim1-goal-drift-incident]], [[raw/2026-12/openai-eim1-sonnet-another-machine]]

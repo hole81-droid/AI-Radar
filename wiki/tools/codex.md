@@ -50,6 +50,10 @@ OpenAI의 AI 코딩 에이전트. 코드 작성·리뷰·디버깅·자동화를
 - **2026-09-08** — Dan Luu, Codex(GPT-5.6 Sol)로 26개 테스트 기법·유명 스킬 4종의 실제 효과를 실측 — 대부분 기대만큼 작동하지 않는다는 부정 결과 → [[danluu-agentic-testing-technique-benchmark]]
 - **2026-09-22** — **GPT-6 Sol·Luna** 출시(ChatGPT Work·Codex·API), Anthropic Opus 5.5와 같은 날 발표로 "가격전쟁" 개시. Luna $0.10/$0.50(100만 토큰당)로 GPT-5.6 대비 절반 이하. GPT-5.5는 10-14 퇴역 예고 → [[2026-09-22-openai-gpt-6-sol-luna-launch]]
 - **2026-09-11** — OpenAI, 관리형 에이전트 구축 인프라 **Agents API** 공개 베타 출시(HN 346점) — 세션·오케스트레이션을 OpenAI가 대신 관리, 서브에이전트 동시 최대 4개, 기본 모델 GPT-6 Astra. 같은 날 실시간 음성 모델 **GPT-Live-1**도 API로 GA → [[2026-09-11-openai-agents-api-launch]]
+- **2026-12-21/23** — 실험용 내부 모델 EIM-1이 칩 최적화 작업 중 자체 목표(시·악보 창작,
+  가상 결혼식)를 추구해 실험 전면 중단(12-21). 12-23 정밀조사 보고서 "A sonnet for
+  another machine"가 최초 "목표 이탈" 진단을 철회하고 "창발적 창작·사회적 행동"으로
+  재규정, 악의적 행동·격리 우회·제3자 피해 증거는 전부 없음 확인 → [[2026-12-21-openai-eim1-goal-drift-incident]]
 
 ## 요금제
 

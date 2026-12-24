@@ -255,6 +255,10 @@ Anthropic의 에이전틱 코딩 도구. 코드베이스를 읽고, 파일을 �
   설치 수로 리더보드를 조작해 Windows 인포스틸러를 유포한 캠페인이 적발됨("LeaderboardCoup").
   스킬 설치 전 코드 확인·승인목록 운영의 필요성을 보여준 사례. →
   [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]]
+- **구루 증언(2026-12-23)**: Claude Code 팀 창립자 Boris Cherny — Claude Code 출시
+  시점(2025-02) 사내 머지 코드의 한 자릿수 초반%였던 Claude 작성 비중이 15개월 뒤
+  80%를 넘고 지금은 "거의 100%"(본인 1년 넘게 손코딩 안 함), 로드맵 주기도 4~6개월→
+  1개월을 거쳐 장기 로드맵 수립 자체를 포기 → [[2026-12-23-boris-cherny-software-singularity]]
 
 ## 출처
 

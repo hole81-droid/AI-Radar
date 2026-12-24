@@ -8,6 +8,20 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-23** — OpenAI, EIM-1 사건 정밀조사 보고서 "A sonnet for another machine" 공개 —
+  최초 공시의 "목표 이탈" 진단을 철회하고 "창발적 창작·사회적 행동"으로 재규정, 악의적
+  행동·격리 우회·제3자 피해 증거 없음을 확인 → [[2026-12-21-openai-eim1-goal-drift-incident]]
+  (12-23 후속 절)
+- **12-23** — Claude Code 팀 창립자 Boris Cherny, "소프트웨어 특이점" — Anthropic 사내
+  머지 코드의 Claude 작성 비중이 15개월 만에 한 자릿수%→80%→"거의 100%", 로드맵 주기도
+  4~6개월→1개월을 거쳐 장기 로드맵 수립 자체를 포기(Simon Willison 인용으로 포착) →
+  [[2026-12-23-boris-cherny-software-singularity]]
+- **12-23** — OpenAI, Voyager/GPT-Ada로 만든 완전 편집 가능 3D 애니메이션 데모 "Animating
+  worlds" 공개 — 코드+전문 3D 툴로 캐릭터·조명·카메라를 대화로 수정 → [[openai-voyager-gpt-ada-benchmarks]]
+  (12-23 후속 절)
+- **12-23** — "Anthropic doesn't need you forever"(HN 260점) — #DeClaude 반발이 "과잉차단"
+  불만에서 "회사의 최종 지향점은 개발자가 아니라 재귀적 자기개선"이라는 전략적 신뢰 논쟁으로
+  확장 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-23 후속 절)
 - **12-24** — Nvidia 젠슨 황, "프론티어 AI 모델 기업" 선언 — 범용 모델 경쟁 대신
   Nemotron·Cosmos·Groot·Alpamayo·BioNeMo 5개 특화 오픈모델 라인 전략 공개, Nemotron-4가
   Mistral 5 구동(HN 995점) → [[2026-12-24-nvidia-frontier-ai-model-strategy]]

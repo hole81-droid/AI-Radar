@@ -404,6 +404,24 @@ Anthropic 합류 당일 조용히 사라졌다"고 주장하며, "과거 그가 
 선언 이후 누적된 "내부는 자유·외부는 차단" 비대칭 비판(12-18·12-20·12-22 후속)에
 인물 서사가 하나 더 얹힌 사례다.
 
+## 12-23 후속 — "Anthropic doesn't need you forever"(HN 260점): 반발의 프레임이 "과잉차단"에서 "전략적 목적" 논쟁으로 확장
+
+12-22 "#DeClaude" 집단행동(구독 해지·보이콧 라이선스) 다음 날, Tell HN 게시물
+"Anthropic doesn't need you forever"가 새로운 각도의 반박을 던졌다. 지난 12-18 외부
+LLM 프리트레이닝 연구 제한 발표 이후 격화된 구독 해지 움직임을 두고, 글쓴이는
+"개발자가 지금 Anthropic 매출의 큰 비중을 차지하는 건 맞지만, 그것이 회사의 최종
+목표는 아니다"라고 주장한다. 회사의 장기 지향점은 개발자 고객이 아니라 **재귀적
+자기개선(recursive self-improvement)**이며, Anthropic은 막대한 현금(지출 약정
+$1조 규모에도 아직 이익은 없음)을 쥐고 있어 "지금 당장은 개발자가 필요 없다"는
+논리다. HN 260점·360여 댓글로 상당한 토론을 낳았다.
+
+**읽는 법**: 12-18~12-22 반발이 주로 "과잉차단이 실무를 막는다"(실용적 불만)에
+초점을 맞췄다면, 이 글은 "애초에 이 회사가 개발자를 중요하게 여기지 않을 수 있다"는
+**전략적 신뢰 문제**로 논쟁을 확장시켰다. 사실 검증이 된 주장이라기보다 커뮤니티
+해석이지만, 같은 주(12-18 안전 정책 발표·12-21 Opus/Sonnet 5.6 출시·12-23 이 게시물)에
+"회사가 개발자 생태계와 자기 발전 중 어디에 우선순위를 두는가"라는 질문이 반복
+제기되고 있다는 점 자체가 AX 관점에서 벤더 리스크 평가에 참고할 신호다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -436,3 +454,4 @@ Anthropic 합류 당일 조용히 사라졌다"고 주장하며, "과거 그가 
 - 12-20 후속: [Axios — Anthropic's critics say it's trying to keep the next AI breakthrough for itself](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [TheNextWeb — Nvidia joins the backlash over Anthropic's research block, and Musk agrees](https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) · [CNBC — Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · raw: [[raw/2026-12/anthropic-nvidia-musk-research-block-backlash]]
 - 12-22 후속: [Axios — Anthropic's Claude AI research restrictions draw fire from Jensen Huang, Elon Musk](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [Forbes — New Claude Restrictions on AI Research Prompt 'Declaude' Backlash Against Anthropic](https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/) · [Simon Willison — Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)(HN 697점) · Hacker News: "I'm canceling my Anthropic Max subscription"(1,239점) · "Anthropic's developer backlash has officially broken a GitHub record"(585점) · "Anthropic and Opus 5.6 safeguards block researching your own family tree"(830점)
 - 12-24 후속: [Hacker News — Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608)(55점) · [officechai — Karpathy says he deleted the post because of "botnet-like" spam](https://officechai.com/ai/andrej-karpathy-says-he-deleted-his-anthropic-joining-post-because-he-was-getting-botnet-like-spam-on-it/) · [officechai — Teknium: working at Anthropic is "beyond hypocritical"](https://officechai.com/ai/nous-researchs-teknium-tells-andrej-karpathy-that-working-at-anthropic-is-beyond-hypocritical-to-what-he-stood-for-in-the-past/) · raw: [[raw/2026-12/karpathy-anthropic-post-deletion-declaude]]
+- 12-23 후속: [Hacker News — Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)(260점)
