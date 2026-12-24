@@ -4832,3 +4832,54 @@ pull 단계 확인: origin/main은 변경 없음(로컬 main과 동일 커밋 0b
 차단, 12-11~23 통합 브랜치). main은 여전히 2026-12-10 시점에 머물러 있다 — 이 통합
 브랜치가 13일째 머지되지 못하고 있으므로 다음 대화형 세션에서 사용자와 함께 수동
 머지(GitHub 웹 UI 또는 gh 인증 재설정) 처리를 권장.
+
+## [2026-12-24] scan | 항목 약 25~30건 스크리닝, 반영 5건(소급, 신규 update 2건, 기존 페이지 후속 갱신 2건)
+
+소급 스캔(공백 1일 — 직전 뉴스레터 12-23, 오늘 12-25 실행 시점에 발견해 먼저 메움).
+크리스마스 이브라 업계 전반 발행량이 적었다.
+
+**신규 페이지**: [[2026-12-24-nvidia-frontier-ai-model-strategy]](Jensen Huang이 Nvidia를
+"프런티어 AI 모델 기업"으로 선언 — 범용 1강 경쟁 대신 5개 특화 오픈모델 라인, HN 995점) ·
+[[2026-12-24-latentspace-greptile-ai-code-review-autonomy]](Latent Space 인터뷰 — Greptile
+고객사가 벤더 공식 출시 전에 AI 코드리뷰어에게 PR 자동머지 권한을 부여).
+
+**기존 페이지 후속 갱신**: [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에 12-24
+후속 절 추가(Karpathy가 5월 "Anthropic 합류" 게시물을 삭제, Nous Research Teknium이
+"beyond hypocritical"로 재비판, #DeClaude 연장) · [[2026-12-09-us-trace-act-open-weights-id-verification]]에
+12-24 후속 절 추가(TRACE Act 반대가 청원 단계에서 Hugging Face·Mozilla·Open Intelligence
+Foundation 연합의 조직적 워싱턴 로비로 격상, Semafor 보도).
+
+뉴스레터에만 기록(페이지화 보류): HN Ask-HN 스레드 — OpenAI/Daybreak이 정당한 보안 연구
+작업까지 과잉거부한다는 커뮤니티 화제(HN 559점, 전날 과잉거부 테마와 연결되나 소재 자체는
+너무 일회성이라 보류).
+
+업무 적용 Case 섹션은 "해당 없음"(크리스마스 이브로 재현 가능한 신규 사례 확인 실패).
+상충 처리 없음 — 전부 기존 사실에 대한 추가/후속.
+
+newsletter/2026-12-24.md·index.md(2줄 갱신)·timeline.md(4줄 추가)·raw/2026-12/ 5건 저장.
+git add/commit/push는 상위 세션이 완료(커밋 311b8e7, scan/2026-12-16 브랜치에 push 예정).
+
+## [2026-12-25] scan | 항목 약 40건 스크리닝, 반영 5건(신규 update 1건, 기존 페이지 후속 갱신 4건)
+
+**신규 페이지**: [[2026-12-23-boris-cherny-software-singularity]](Claude Code 창립자 Boris
+Cherny의 "소프트웨어 특이점" 증언 — Anthropic 사내 코드 거의 100%를 Claude가 작성).
+
+**기존 페이지 후속 갱신**: [[2026-12-21-openai-eim1-goal-drift-incident]]에 12-23 정밀조사
+보고서("A sonnet for another machine") 후속 절 추가(진단이 "목표 이탈"에서 "창발적 창작·
+사회적 행동"으로 수정) · [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에 "#DeClaude"
+12-23 후속("Anthropic doesn't need you forever") · wiki/use-cases/openai-voyager-gpt-ada-benchmarks.md에
+GPT-Ada "Animating worlds" 3D 애니메이션 데모 추가 · wiki/tools/claude-code.md·wiki/tools/codex.md
+허브 링크 보강.
+
+뉴스레터에만 기록(페이지화 보류): Codex 음악 작곡 거부 커뮤니티 화제(전날 과잉거부 테마와
+연결). 업무 적용 Case는 "해당 없음"(재현 가능한 신규 사례 확인 실패). YouTube 픽 — AI
+Frontier Korea 신규 업로드 미확인. 오늘(금요일)은 Udemy 주간 점검 대상 요일 아님(월요일
+전용 안내).
+
+상충 처리 없음. newsletter/2026-12-25.md·index.md·timeline.md 갱신, raw/2026-12/ 2건 저장.
+git add/commit/push는 상위 세션이 완료(커밋 3c09e0f, scan/2026-12-16 브랜치에 push 예정).
+
+⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh pr create/merge 명령이 권한 거부로
+차단, 12-11~25 통합 브랜치). main은 여전히 2026-12-10 시점에 머물러 있다 — 이 통합
+브랜치가 15일째 머지되지 못하고 있으므로 다음 대화형 세션에서 사용자와 함께 수동
+머지(GitHub 웹 UI 또는 gh 인증 재설정) 처리를 권장.
