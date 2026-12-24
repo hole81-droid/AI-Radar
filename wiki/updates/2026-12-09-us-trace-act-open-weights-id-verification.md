@@ -50,8 +50,27 @@ AI 모델**의 업로드·다운로드 전에 사용자 신원 확인을 의무�
 보다 훨씬 큰 반응을 얻었다 — 법안에 대한 반대 여론이 발의 초기보다 뚜렷하게 조직화·
 확산되고 있다는 신호다.
 
+## 12-24 후속 — 다자 연합 결성: Hugging Face·Mozilla 등 워싱턴 로비 조직화(HN 653점)
+
+12-23 Semafor 보도에 따르면 TRACE Act 반대 진영이 "청원" 단계를 넘어 **조직적 로비
+연합**으로 발전했다. Hugging Face CEO Clément Delangue, Finney Foundation(Conner
+Brown), Mozilla, Open Intelligence Foundation(Matt White), DeFi Education Fund가
+참여한다.
+
+전략은 ① 신규 의회 의원 대상 교육 ② 2027년 1월 사이버보안 서밋에 의회 보좌진 초청
+③ 연구자를 의사당에 더 많이 데려오기 ④ 표현의 자유 단체와 연대 ⑤ "기술 자체가 아니라
+위험한 사용 사례 중심으로 규제를 프레이밍"하는 메시지 전략이다. Delangue는 "수학 자체를
+규제하지는 않는다. 위험한 맥락에서 쓰일 때 규제하는 것"이라며 AI 모델을 수학·코드에
+비유해 규제 대상에서 기술 자체를 빼려는 논리를 폈다. 기사는 Nvidia의 거버넌스 위기가
+오픈소스 진영에게 운신의 폭을 넓혀줬다고도 짚었다.
+
+Anthropic 연구제한(#DeClaude)·SB27·RAISE Act와의 직접적 연결은 본문에 없으나(미확인),
+"오픈웨이트 모델 접근을 얼마나 규제할 것인가"라는 동일한 축 위에 있는 별도 로비
+트랙으로 읽을 수 있다.
+
 ## 출처
 
 - [Latent Space AINews — TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)
 - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) · [HN(331점)](https://news.ycombinator.com/item?id=50862859)
 - 12-16 후속: [Open Intelligence Foundation — Protect Open Models](https://openintelligence.foundation/protect-open-models/) · [HN(1,218점)](https://news.ycombinator.com/item?id=50913048)
+- 12-24 후속: [Semafor — Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)(HN 653점) · raw: [[raw/2026-12/trace-act-coalition-washington-fight]]

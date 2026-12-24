@@ -386,6 +386,24 @@ will let them work for you"**(HN 697점)로 달아 신모델 성능과 별개로
 출시라는 호재와 반발 확산이라는 악재가 같은 주에 겹쳐, 제품 로드맵과 정책 신뢰도가
 서로 다른 방향으로 움직이고 있다.
 
+## 12-24 후속 — Karpathy, 5월 "Anthropic 합류" 게시물 삭제 논란 — Teknium "위선적"이라 비판
+
+[[2026-05-19-karpathy-joins-anthropic|2026-05-19 Anthropic 프리트레이닝 팀 합류를 알렸던]]
+Andrej Karpathy가 그 X 게시물을 최근 삭제한 사실이 12-22~24 사이 포착됐다(HN 55점,
+2차 보도 officechai.com). 본인은 "봇넷 같은 지속적 스팸" 때문에 여러 게시물을 지웠을
+뿐 회사에 대한 입장 표명이 아니라고 해명했다.
+
+그러나 Nous Research의 Teknium은 "Karpathy가 우리 프리트레이닝 연구 채팅방에서
+Anthropic 합류 당일 조용히 사라졌다"고 주장하며, "과거 그가 옹호하던 것(오픈 연구)과
+정반대로 Anthropic에서 일하는 것은 극도로 위선적(beyond hypocritical)"이라고 비판했다.
+삭제 시점이 공교롭게도 12-18 "외부 LLM 프리트레이닝 연구 차단" 발표·#DeClaude 반발
+확산 시기와 겹쳐 일부 관측자는 연관성을 추측하지만, 인과관계는 확인되지 않았다.
+
+**읽는 법**: "Anthropic 프리트레이닝 팀에 합류해 AI로 AI 연구를 가속한다"던 인물 본인이,
+그 팀이 지금 외부 연구자의 프리트레이닝 접근을 막는 정책의 당사자가 된 상황 — 09-12
+선언 이후 누적된 "내부는 자유·외부는 차단" 비대칭 비판(12-18·12-20·12-22 후속)에
+인물 서사가 하나 더 얹힌 사례다.
+
 ## 관련 페이지
 
 - [[2026-11-30-openai-superintelligence-ceiling-proposal]] — 12-01 후속: OpenAI의 같은 주 독자 발표
@@ -417,3 +435,4 @@ will let them work for you"**(HN 697점)로 달아 신모델 성능과 별개로
 - 12-18 후속: [Anthropic — Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Hacker News — Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)(733점) · [Hacker News — Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)(735점) · [Hacker News — Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)(752점) · [Hacker News — Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083)(1,672점) · [Hacker News — MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598)(1,452점) · [GitHub — the-shop/mitnc](https://github.com/the-shop/mitnc)
 - 12-20 후속: [Axios — Anthropic's critics say it's trying to keep the next AI breakthrough for itself](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [TheNextWeb — Nvidia joins the backlash over Anthropic's research block, and Musk agrees](https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) · [CNBC — Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · raw: [[raw/2026-12/anthropic-nvidia-musk-research-block-backlash]]
 - 12-22 후속: [Axios — Anthropic's Claude AI research restrictions draw fire from Jensen Huang, Elon Musk](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) · [Forbes — New Claude Restrictions on AI Research Prompt 'Declaude' Backlash Against Anthropic](https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/) · [Simon Willison — Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)(HN 697점) · Hacker News: "I'm canceling my Anthropic Max subscription"(1,239점) · "Anthropic's developer backlash has officially broken a GitHub record"(585점) · "Anthropic and Opus 5.6 safeguards block researching your own family tree"(830점)
+- 12-24 후속: [Hacker News — Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608)(55점) · [officechai — Karpathy says he deleted the post because of "botnet-like" spam](https://officechai.com/ai/andrej-karpathy-says-he-deleted-his-anthropic-joining-post-because-he-was-getting-botnet-like-spam-on-it/) · [officechai — Teknium: working at Anthropic is "beyond hypocritical"](https://officechai.com/ai/nous-researchs-teknium-tells-andrej-karpathy-that-working-at-anthropic-is-beyond-hypocritical-to-what-he-stood-for-in-the-past/) · raw: [[raw/2026-12/karpathy-anthropic-post-deletion-declaude]]

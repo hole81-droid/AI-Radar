@@ -8,6 +8,14 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-24** — Nvidia 젠슨 황, "프론티어 AI 모델 기업" 선언 — 범용 모델 경쟁 대신
+  Nemotron·Cosmos·Groot·Alpamayo·BioNeMo 5개 특화 오픈모델 라인 전략 공개, Nemotron-4가
+  Mistral 5 구동(HN 995점) → [[2026-12-24-nvidia-frontier-ai-model-strategy]]
+- **12-24** — #DeClaude 후속: Karpathy, 5월 "Anthropic 합류" 게시물 삭제 논란 —
+  Teknium "beyond hypocritical" 비판(HN 55점) → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-24 후속 절)
+- **12-24** — TRACE Act 반대, Hugging Face·Mozilla 등 다자 연합의 조직적 워싱턴 로비로 발전(HN 653점) → [[2026-12-09-us-trace-act-open-weights-id-verification]] (12-24 후속 절)
+- **12-24** — Latent Space — 고객이 Greptile 공식 기능보다 먼저 AI 코드리뷰 봇에 PR
+  자동 머지 권한을 위임한 사례 공개 → [[2026-12-24-latentspace-greptile-ai-code-review-autonomy]]
 - **12-22** — "#DeClaude" 보이콧이 집단행동으로 확산 — 구독 해지 선언·Yann LeCun 재비판,
   HN에 "GitHub 기록 경신"(585점)·"가계도 조사까지 차단"(830점)·"Max 구독 해지"(1,239점)
   동시 등재 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-22 후속 절)
