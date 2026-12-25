@@ -13,9 +13,9 @@
 
 ### Anthropic / Claude
 - [[2026-12-23-boris-cherny-software-singularity]] — Claude Code 창립자 Boris Cherny, "소프트웨어 특이점" — Anthropic 사내 머지 코드의 Claude 작성 비중 한 자릿수%→80%→"거의 100%"(15개월), 로드맵 주기 4~6개월→1개월 후 장기 로드맵 수립 자체 포기 (high)
-- [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점) (high)
+- [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점). 12-25 후속: Anthropic 연구원 Sholto Douglas가 생물학 가드레일 오발동(유전학 연구 차단 등)을 직접 인정, 복수 과잉차단 사례와 #DeClaude 흐름 합류 (high)
 - [[2026-12-18-anthropic-rattle-verified-language]] — 형식검증 가능 언어 "Rattle" 연구 프리뷰 공개. AnTT 증명체계(Lean Mathlib 번역 포함)로 zlib·레이트레이서·리눅스 부팅까지 x86 바이트 수준 검증, Alpöge 리만가설 논란과 같은 "AI 산출물 검증 가능성" 문제의식 (medium)
-- [[2026-12-17-anthropic-claude-conjectures-biology]] — "Claude Conjectures" 공개, Claude가 생성한 생물학 가설 수백 건 카탈로그 + 검증 유도용 최대 $100M 그랜트(건당 $120K+크레딧 $100K), null finding도 공개 원칙 (high)
+- [[2026-12-17-anthropic-claude-conjectures-biology]] — "Claude Conjectures" 공개, Claude가 생성한 생물학 가설 수백 건 카탈로그 + 검증 유도용 최대 $100M 그랜트(건당 $120K+크레딧 $100K), null finding도 공개 원칙. 12-24 후속: 270건 중 8건에 자체 특허 출원 사실 확인 — 투자자 Bill Gurley "Red Alert" 비판, 오픈사이언스 원칙과 상충 (high)
 - [[2026-12-15-anthropic-economic-index-undercurrents]] — Economic Index 월간 리포트 "Undercurrents" — AI가 2025년 이후 美 노동생산성 성장에 연 0.3~1%p 기여(보수적 추정), AI노출 고산업 시간당산출 20%↑(저노출 3%↑)인데 고용·임금 추세는 무변화, 4년제 컴공 전공등록 2024년 정점대비 20%↓ (high)
 - [[2026-12-15-anthropic-claude-partner-network-korea-japan]] — Claude Partner Network 한국·일본 리셀러 9개사 출범(한국: 삼성SDS·LG CNS·SK AX·MegazoneCloud / 일본: Classmethod 등 5곳), 전세계 46,000+ 기업 확대, 파트너 투자 $100M (medium)
 - [[2026-10-18-anthropic-employment-report]] — 12-15 후속: The Anthropic Institute "Evidence from scaling agents" — 동시가동 에이전트 43,000개 vs 직원 5,300명, 72%가 10+팀, Claude R&D 기여 1%미만→26%, 작업량 200배↑
@@ -431,7 +431,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 203건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 205건) — 케이스 질의는 여기부터
+- 2026-12-26 신규: [[boris-cherny-claude-code-12-tips]] (Boris Cherny, Claude Code 12개 습관·3단계 성숙도 모델(AX LABS 번역), X 스레드 180만 뷰, claimed·production) · [[benai-impeccable-design-audit-skill]] (Ben AI, Claude Skill "Impeccable"로 디자인 산출물 Apple/Google/Meta 가이드라인 대조 감사, 재현 절차 미확인·demo)
 - 2026-12-22(영상 발행일) 신규: [[jangpm-clasp-appsscript-office-tools]] (장피엠, Claude Code·Codex+clasp CLI로 구글 시트/Apps Script 기반 사내 교육·행사 운영 도구 7개 구축, 신규 SaaS 비용 없음, anecdotal)
 - 2026-12-22 신규: [[yc-claude-code-internal-transformation]] (Y Combinator, Claude Code로 사내 영업CRM·법무재무백오피스·AI오피스아워 자체구축, 코드베이스 9개월 4배·배치당 $2M ARR 일상화, claimed·production) · [[openai-voyager-gpt-ada-benchmarks]] (OpenAI Voyager/GPT-Ada, 칩설계·커널최적화·SW아키텍처 7개 영역, RISC-V 90%성공·GPU커널비용 $100M→$28M·JS엔진2일, claimed·pilot — 12-18 Etched 사례 모델명 확인. 12-23 후속: "Animating worlds" — 대화로 조명·카메라·캐릭터를 수정하는 완전 편집 가능 3D 애니메이션 데모 공개)
 - 2026-12-21 신규: [[openai-etched-chip-kernel-optimization]] (OpenAI+Etched, 학습 데이터에 없는 신규 칩 아키텍처용 추론 커널을 문서만으로 작성·최적화, 28시간 만에 roofline 97%, claimed·prototype)

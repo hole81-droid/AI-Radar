@@ -42,7 +42,27 @@ HN에서 684점을 기록하며 화제가 됐다.
   당겨야 한다는 기존 결론([[2026-11-09-anthropic-claude-fable-5-2-mythos-5-2-launch]])이
   이번에도 유효하다.
 
+## 12-25 후속 — 가드레일 과잉이라는 역풍, Anthropic 직원이 직접 인정
+
+출시 직후부터 번진 "안전장치가 너무 세다"는 불만이 Anthropic 내부자의 인정으로
+이어졌다. 연구원 Sholto Douglas가 X에서 Opus 5.6의 생물학 가드레일이 **유전학
+(genealogy) 연구 같은 정상 작업에서도 오발동**한다는 점을 인정했다(X 직접 접근은
+차단돼 WebSearch로 교차확인). 같은 시기 사용자들이 보고한 추가 과잉차단 사례:
+
+- 합법적인 정수론(number theory) 작업이 암호분석(cryptanalysis) 의심으로 차단
+- 사용자 본인 트윗 재작성 거부, 참고용 웹사이트 열람 거부
+- 위 본문에 기록한 **데이터 보존 기본값 강제 변경**(HN 670점, 12-21)
+- 같은 "과잉차단" 계열로 묶이는 타사 사례: Codex의 MIDI·악보·코드 기반 음악 작곡
+  거부(2026-12-25 뉴스레터 기존 반영, HN 500점대)
+
+HN에서는 "Ask HN: 어디로 옮겨갈 건가(Claude Code 대신)", "Anthropic is speedrunning
+the trust problem" 같은 탈(脫)Claude 정서 스레드가 연속으로 수백~1,600점대를
+기록하며 [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]의 #DeClaude 흐름과
+합류했다. **벤더 자체 인정이 나왔다는 점에서 "과장된 불만"으로 치부하기 어려워진
+단계**로 평가할 수 있다.
+
 ## 출처
 
 - [Anthropic — Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ([[raw/2026-12/anthropic-claude-opus-sonnet-5-6-launch]])
 - [Hacker News](https://news.ycombinator.com/item?id=50995718)
+- 12-25 후속: [Hacker News — Anthropic employee confirms Opus 5.6's paranoia](https://news.ycombinator.com/item?id=51053188), raw: [[raw/2026-12/anthropic-opus-5-6-guardrail-overcaution]]

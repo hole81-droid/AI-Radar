@@ -43,8 +43,25 @@ Anthropic 생물학팀이 2026-12-17 **Claude Conjectures**를 공개했다. Cla
   받아 검증하는 모델로 읽을 수 있다 — 그랜트($120K+$100K 크레딧)가 실질적 연구비
   보조로 작동.
 
+## 12-24 후속 — 공개 카탈로그 중 8건에 자체 특허 출원, "Red Alert" 논란
+
+270개 가설 중 **8건(약 3%)**에 대해 Anthropic 본인이 **가특허(provisional patent)를
+출원**한 사실이 확인됐다 — 자체 검증한 4개 가설 중 **FRIDGE·Ebg** 두 건이 특허출원과
+연결된 것으로 논문 공시에 나타났다. 투자자 Bill Gurley는 이를 **"Red Alert"**로
+표현했다 — Anthropic에 비용을 지불하며 Claude를 쓰는 생명과학 기업 입장에서,
+Anthropic이 같은 생물학 영역에서 자체 IP를 쌓고 있다는 것은 이해상충 리스크라는
+지적이다. 그랜트 신청 약관에는 "Anthropic이 독립적으로 동일·유사 연구를 수행할 수
+있으며 신청자는 이에 이의를 제기하지 않는다"는 조항도 포함돼 있었다. 아직 특허가
+**등록된 것은 없음**(전부 출원 단계).
+
+> ⚠️ **상충**: 12-17 공개 당시 "null finding도 공개하는 투명성"을 원칙으로 내세웠으나,
+> 같은 카탈로그의 일부 항목에 대해 **비공개로 특허를 동시에 출원**하고 있었다는 사실은
+> "완전한 오픈사이언스" 포지셔닝과 긴장 관계에 있다. 두 사실 모두 사실관계로 확인되며,
+> "투명성 원칙"과 "자체 IP 확보"가 병행되고 있다는 점을 함께 기록해 둔다.
+
 ## 출처
 
 - [Anthropic — Claude Conjectures](https://www.anthropic.com/conjectures)
 - [Hacker News (392점)](https://news.ycombinator.com/item?id=50938868)
 - 대조: [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]
+- 12-24 후속: [Yahoo Finance — "Red Alert" per Gurley](https://finance.yahoo.com/technology/ai/articles/life-science-company-paying-anthropic-155310138.html), raw: [[raw/2026-12/anthropic-claude-conjectures-patent-filings]]

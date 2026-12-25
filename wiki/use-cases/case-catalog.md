@@ -30,6 +30,7 @@ uses: [course, ax]
 - [[benai-claude-motion-8-business-use-cases]] — Claude(Claude Motion, vibe-coding)로 텍스트·시트·덱을 코드 기반 애니메이션으로 전환해 제품 데모·온보딩·주간보고 영상 제작을 수행 → 주간보고 영상 Slack 자동 포스팅 등 8가지 용례 공개 (일화, 비즈니스 임팩트 수치 미확인)
 - [[benai-claude-skills-reverse-engineer-rea]] — Claude Skills(skills, REA 기법)로 베스트·워스트 사례 12건만 제공해 뉴스레터 스킬을 예시 기반으로 역설계·재구축 → 수작업 지시문 없이 3단계로 재구축 성공, 정량 수치 미확인 (일화)
 - [[benai-claude-design-anti-ai-slop-tips]] — Claude(skills)로 기본 스타일 차단+디자인 시스템 선구축+디자인 캔버스/트윅 패널/커넥터를 활용해 랜딩페이지·슬라이드·소셜포스트의 "제네릭 AI 느낌" 제거를 수행 → 19개 기법 공개(정량 수치 미확인, 일화)
+- [[benai-impeccable-design-audit-skill]] — Claude Skill "Impeccable"(skills)로 Apple·Google·Meta 가이드라인 대조 감사를 활용해 웹사이트·대시보드·슬라이드의 "AI 티" 제거를 수행 → 무료 배포(재현 절차 미확인, 일화)
 
 ## 리서치 (research)
 
@@ -68,6 +69,7 @@ uses: [course, ax]
 - [[perplexity-agent-api-browser-tool]] — Perplexity Agent API 브라우저 도구(browser-agent)로 로그인·동적 UI가 필요한 웹 작업(폼·다단계 클릭·대량 스크레이핑)을 수행 → 자체 벤치마크 정확도75.1%·과제당$0.60 (벤더 주장, production)
 - [[architect-labs-frostbite-ai-designed-cpu]] — 에이전트 군집+Lean 계약(subagents)으로 CPU 설계 전 과정을 수행 → 성능/전력 4.59배(비교 대상 비공개, 독립 검증 불가, prototype)
 - [[cisco-unlimited-tokens-legacy-code-rewrite]] — AI 코딩 도구로 소규모 팀 무제한 토큰 제공을 활용해 레거시 코드 리팩터링을 수행 → 24개월 내 98% 목표, 성과 수치 미공개 (주장, pilot)
+- [[boris-cherny-claude-code-12-tips]] — Claude Code 창립자 Boris Cherny가 skills+cron-routines+mcp+prd-driven 12개 습관·3단계 성숙도 모델(맡길 준비→손 떼기→크게 맡기기)을 활용해 조직의 Claude Code 도입 수준을 구조화 → 게시 4시간 만에 180만 뷰, 복수 매체 독립 재정리 (주장, production)
 - [[armil-verifiable-recursive-self-improvement]] — 논문. 자가 호스팅 옵티마이저(cli-pipeline)가 독립 검증기 Aritheia의 승인을 거쳐 자기 실행 스택을 재귀 개선하는 구조(Armil)를 활용해 LLM 서빙·학습 인프라 자율 최적화를 수행 → DeepSeek V4.1 Flash 서빙 처리량 10.17배↑, Claude Fable 5.1 TPU 학습 1.61~1.64배↑ (실측, prototype)
 
 - [[firecrawl-ai-software-factory-pipeline]] — Claude Code·Codex로 5단계 파이프라인(Intake-Isolation-Tools-Verification-Merge Gate)을 활용해 코딩 에이전트의 PR 생성·검증·병합 전 과정을 수행 → Stripe 주당 1,300+PR, Shopify 30일 3,536PR, MS 878PR(에이전트 PR 병합률 67.9% vs 인간 87.1%, 실측·다중 기업 종합)

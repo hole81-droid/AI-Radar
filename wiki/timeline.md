@@ -30,6 +30,15 @@ date: 2026-07-07
 - **12-24** — TRACE Act 반대, Hugging Face·Mozilla 등 다자 연합의 조직적 워싱턴 로비로 발전(HN 653점) → [[2026-12-09-us-trace-act-open-weights-id-verification]] (12-24 후속 절)
 - **12-24** — Latent Space — 고객이 Greptile 공식 기능보다 먼저 AI 코드리뷰 봇에 PR
   자동 머지 권한을 위임한 사례 공개 → [[2026-12-24-latentspace-greptile-ai-code-review-autonomy]]
+- **12-24** — Anthropic, Claude Conjectures(270건) 중 8건에 자체 특허 출원 사실 확인 —
+  투자자 Bill Gurley "Red Alert", 오픈사이언스 원칙과 상충 → [[2026-12-17-anthropic-claude-conjectures-biology]]
+  (12-24 후속 절)
+- **12-25** — Anthropic 연구원 Sholto Douglas, Opus 5.6 생물학 가드레일의 유전학 연구
+  오발동을 직접 인정 — 정수론 오탐·트윗 재작성 거부 등 과잉차단 사례 누적,
+  #DeClaude 흐름 합류 → [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] (12-25 후속 절)
+- **12-23·25** — Claude Code 창립자 Boris Cherny, Claude Code 사용 습관 12가지를
+  "맡길 준비→손 떼기→크게 맡기기" 3단계 성숙도 모델로 공개(X 스레드 180만 뷰,
+  12-25 AX LABS 번역) → [[boris-cherny-claude-code-12-tips]]
 - **12-22** — "#DeClaude" 보이콧이 집단행동으로 확산 — 구독 해지 선언·Yann LeCun 재비판,
   HN에 "GitHub 기록 경신"(585점)·"가계도 조사까지 차단"(830점)·"Max 구독 해지"(1,239점)
   동시 등재 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-22 후속 절)

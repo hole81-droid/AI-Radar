@@ -4883,3 +4883,46 @@ git add/commit/push는 상위 세션이 완료(커밋 3c09e0f, scan/2026-12-16 �
 차단, 12-11~25 통합 브랜치). main은 여전히 2026-12-10 시점에 머물러 있다 — 이 통합
 브랜치가 15일째 머지되지 못하고 있으므로 다음 대화형 세션에서 사용자와 함께 수동
 머지(GitHub 웹 UI 또는 gh 인증 재설정) 처리를 권장.
+
+## [2026-12-26] scan | 항목 약 35건 스크리닝, 반영 6건(신규 use-case 2건, 기존 페이지 후속 갱신 2건, 빅뉴스/커뮤니티 반영 2건)
+
+**신규 페이지**: [[boris-cherny-claude-code-12-tips]](Claude Code 창립자 Boris Cherny의
+X 스레드 12가지 활용법, AX LABS 번역 — "맡길 준비→손 떼기→크게 맡기기" 3단계 성숙도
+모델, 게시 4시간 만에 180만 뷰) · [[benai-impeccable-design-audit-skill]](Ben AI, Claude
+Skill "Impeccable"로 디자인 산출물 Apple/Google/Meta 가이드라인 대조 감사, 재현 절차
+미확인·demo).
+
+**기존 페이지 후속 갱신**: [[2026-12-17-anthropic-claude-conjectures-biology]]에 12-24
+후속 절 추가(공개 가설 270건 중 8건 자체 특허 출원, 투자자 Bill Gurley "Red Alert",
+오픈사이언스 원칙과 상충 — `> ⚠️ 상충` 처리) · [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]에
+12-25 후속 절 추가(Anthropic 연구원 Sholto Douglas가 Opus 5.6 생물학 가드레일 오발동을
+직접 인정, 복수 과잉차단 사례+#DeClaude 흐름 합류) · wiki/tools/claude-code.md·
+wiki/timeline.md·index.md·wiki/use-cases/case-catalog.md 관련 줄 갱신.
+
+**중복 생성 방지(스캔 중 확인)**: 오늘 수집한 후보 중 2건이 이미 위키에 있었다 —
+① 장피엠의 "구글 시트+Apps Script 사내 도구" 영상(2026-12-22)은 이미
+[[jangpm-clasp-appsscript-office-tools]]로 반영되어 있어 신규 생성을 중단하고 기존
+페이지로 대체. ② Latent Space의 Greptile/Daksh Gupta 인터뷰(코드리뷰 자동 머지 권한
+위임 사례)도 이미 [[2026-12-24-latentspace-greptile-ai-code-review-autonomy]]로
+반영되어 있었다. 두 건 모두 작성 중이던 중복 파일(wiki/use-cases/jangpm-apps-script-internal-tools.md,
+raw/2026-12/jangpm-apps-script-vibe-coding-internal-tools.md,
+raw/2026-12/latentspace-greptile-code-review-death.md)을 샌드박스 rm 제약으로 삭제하지
+못해 빈 스텁(HTML 주석 안내문)으로 남겨 두었다 — **다음 git 작업 시 이 3개 파일을
+커밋 대상에서 제외하거나 삭제할 것.**
+
+뉴스레터에만 기록(페이지화 보류): 미 상원의원의 Meta·Google·OpenAI·SpaceX 내부고발자
+보복 경고(Reuters, 세부 확인 안 함) · Ben AI의 두 번째 영상(문체 학습 플러그인)은
+YouTube 픽으로만 반영. YouTube 픽 — AI Frontier Korea 신규 업로드 없음(최신 EP128
+12-20). 오늘(토요일)은 Udemy 주간 점검 대상 요일 아님(월요일 전용).
+
+상충 처리: [[2026-12-17-anthropic-claude-conjectures-biology]] — "null finding도 공개"
+투명성 원칙과 "일부 가설 비공개 특허 출원"이 동시에 사실로 확인되어 `> ⚠️ 상충` 블록
+추가.
+
+newsletter/2026-12-26.md·index.md·timeline.md·wiki/tools/claude-code.md 갱신,
+raw/2026-12/ 5건 저장(그중 3건은 위 중복 사유로 빈 스텁).
+git add/commit/push는 상위 세션이 처리(이 세션은 CLAUDE.md 지침에 따라 git 작업 생략).
+
+⚠️ PR 머지 실패 — 수동 머지 필요 (전날부터 이월): `scan/2026-12-16` 통합 브랜치가
+gh 권한 거부로 아직 머지되지 못했다. main은 2026-12-10 시점에 머물러 있다 — 이 세션은
+git 상태를 직접 재확인하지 않았으므로 날짜 경과일수는 갱신하지 않는다.
