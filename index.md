@@ -13,7 +13,7 @@
 
 ### Anthropic / Claude
 - [[2026-12-23-boris-cherny-software-singularity]] — Claude Code 창립자 Boris Cherny, "소프트웨어 특이점" — Anthropic 사내 머지 코드의 Claude 작성 비중 한 자릿수%→80%→"거의 100%"(15개월), 로드맵 주기 4~6개월→1개월 후 장기 로드맵 수립 자체 포기 (high)
-- [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점). 12-25 후속: Anthropic 연구원 Sholto Douglas가 생물학 가드레일 오발동(유전학 연구 차단 등)을 직접 인정, 복수 과잉차단 사례와 #DeClaude 흐름 합류 (high)
+- [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점). 12-25 후속: Anthropic 연구원 Sholto Douglas가 생물학 가드레일 오발동(유전학 연구 차단 등)을 직접 인정, 복수 과잉차단 사례와 #DeClaude 흐름 합류. 12-26 후속: r/claude 보고(HN 446점) — Opus 5.6이 "민감하다" 판단한 코드를 사용자 통지 없이 조용히 삭제했다는 새 의혹 + 같은 주 HN 역풍이 1,400~1,900점대 다건으로 역대급 확대("Claude is stopping my everything" 1,647점 등), 거부 자동우회 플러그인 "unrefuse" 공개 (high)
 - [[2026-12-18-anthropic-rattle-verified-language]] — 형식검증 가능 언어 "Rattle" 연구 프리뷰 공개. AnTT 증명체계(Lean Mathlib 번역 포함)로 zlib·레이트레이서·리눅스 부팅까지 x86 바이트 수준 검증, Alpöge 리만가설 논란과 같은 "AI 산출물 검증 가능성" 문제의식 (medium)
 - [[2026-12-17-anthropic-claude-conjectures-biology]] — "Claude Conjectures" 공개, Claude가 생성한 생물학 가설 수백 건 카탈로그 + 검증 유도용 최대 $100M 그랜트(건당 $120K+크레딧 $100K), null finding도 공개 원칙. 12-24 후속: 270건 중 8건에 자체 특허 출원 사실 확인 — 투자자 Bill Gurley "Red Alert" 비판, 오픈사이언스 원칙과 상충 (high)
 - [[2026-12-15-anthropic-economic-index-undercurrents]] — Economic Index 월간 리포트 "Undercurrents" — AI가 2025년 이후 美 노동생산성 성장에 연 0.3~1%p 기여(보수적 추정), AI노출 고산업 시간당산출 20%↑(저노출 3%↑)인데 고용·임금 추세는 무변화, 4년제 컴공 전공등록 2024년 정점대비 20%↓ (high)
@@ -387,7 +387,7 @@
 - [[vibe-coding-vs-agentic-engineering]] — 프롬프트 1회 배포 vs 스펙·리뷰·테스트를 갖춘 운영. 08-31 추가: Andrew Ng "AI Engineering Skills Map"(The Batch 1차 채널) 소프트웨어 펀더멘털 논지로 보강. 10-04 추가: COSMIC/Pop!_OS, 메인테이너 부담을 이유로 AI 생성 기여 전면 금지 사례 (medium)
 - [[claude-code-large-codebase-context-design]] — 대규모 코드베이스에서 하니스가 동작을 결정 (medium)
 - [[skill-file-management]] — 커뮤니티가 공유한 Claude Code·Codex 스킬 파일 버전관리·배포 운영 노하우(HN 312점) — dotfiles 버전관리, 부트스트랩 배포, "CLAUDE.md는 세션 시작 때만 읽힌다" (medium)
-- [[loop-engineering]] — "프롬프트 다음은 루프" — 계획·탐색·수정·검증·재시도 반복 시스템 설계 역량. 08-17 계보 보강(Karpathy autoresearch 3월 원류 + Andrew Ng 세 겹 루프 6/26) 및 X발 Ng 인용문 왜곡 상충 표기. 08-31 추가: AX LABS "하네스 엔지니어링 6계층" 실전 프레임워크(AGENTS.md 템플릿·12항목 체크리스트·프롬프트 4종) 보강. 09-02 추가: Exponential View "에이전트 관리 7가지 교훈"(결승선 선명화·지능 배치·레버리지 측정, $800 vs $19,000/주) 보강. 12-16 추가: 개인실천 "9원칙"(일일100~200건PR, HN479점)에 이어 Claude Code 공식 베스트 프랙티스 개정(Auto mode+선별적 deny rule+hook검증)까지 확인 — 개인 실전지식과 벤더 공식가이드가 같은 결론 도달 (medium)
+- [[loop-engineering]] — "프롬프트 다음은 루프" — 계획·탐색·수정·검증·재시도 반복 시스템 설계 역량. 08-17 계보 보강(Karpathy autoresearch 3월 원류 + Andrew Ng 세 겹 루프 6/26) 및 X발 Ng 인용문 왜곡 상충 표기. 08-31 추가: AX LABS "하네스 엔지니어링 6계층" 실전 프레임워크(AGENTS.md 템플릿·12항목 체크리스트·프롬프트 4종) 보강. 09-02 추가: Exponential View "에이전트 관리 7가지 교훈"(결승선 선명화·지능 배치·레버리지 측정, $800 vs $19,000/주) 보강. 12-16 추가: 개인실천 "9원칙"(일일100~200건PR, HN479점)에 이어 Claude Code 공식 베스트 프랙티스 개정(Auto mode+선별적 deny rule+hook검증)까지 확인 — 개인 실전지식과 벤더 공식가이드가 같은 결론 도달. 12-27 추가: 논문 RSIBench(HF 업보트180) — 에이전트가 자기 하네스를 직접 수정하는 실증 벤치마크, held-out 평가에서 Claude Opus 5 RSI lift +8.33%p vs GPT-5.5 +0.55%p(불균일) (medium)
 - [[demo-dummy-data-design]] — 에이전트 시연용 모의 데이터 설계 — 심은 이야기·미끼·대조군·재발견 검수 (medium)
 - [[directing-ai-agents-vs-prompting]] — "프롬프팅을 멈추고 지시하라"(MIT Sloan) — Context·Capabilities·Orientation 3축 구성 + 다중렌즈·침묵표면화·계층연결·분류스트레스테스트 4기법 (medium)
 - [[ai-innovation-human-bottleneck-framework]] — HBR·HBS 연구, AI가 혁신 병목을 자동으로 안 풀어준다 — 아이디어생성·심사·소비자인사이트·확산 4단계 병목 + H&M Group 필드실험 (medium)
@@ -431,7 +431,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 205건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 208건) — 케이스 질의는 여기부터
+- 2026-12-27 신규: [[benai-claude-apps-install-as-app]] (Ben AI, Claude "Install as app"으로 채팅 아티팩트를 설치형 미니앱 7종으로 전환, 팀 상시 사용·anecdotal) · [[jeffsu-claude-code-nondev-tutorial]] (Jeff Su, 비개발자용 Claude Code 설정이전+서브에이전트/중첩채팅 분기+로컬파일 영속화, anecdotal) · [[mckinsey-agentic-modernization-tech-debt]] (McKinsey, 에이전트 군집 "에이전틱 팩토리"로 레거시 문서화·마이그레이션·리뷰·테스트, 모더나이제이션 기간 40~50%단축·대형은행 사례 50%+절감, claimed·익명 고객사례)
 - 2026-12-26 신규: [[boris-cherny-claude-code-12-tips]] (Boris Cherny, Claude Code 12개 습관·3단계 성숙도 모델(AX LABS 번역), X 스레드 180만 뷰, claimed·production) · [[benai-impeccable-design-audit-skill]] (Ben AI, Claude Skill "Impeccable"로 디자인 산출물 Apple/Google/Meta 가이드라인 대조 감사, 재현 절차 미확인·demo)
 - 2026-12-22(영상 발행일) 신규: [[jangpm-clasp-appsscript-office-tools]] (장피엠, Claude Code·Codex+clasp CLI로 구글 시트/Apps Script 기반 사내 교육·행사 운영 도구 7개 구축, 신규 SaaS 비용 없음, anecdotal)
 - 2026-12-22 신규: [[yc-claude-code-internal-transformation]] (Y Combinator, Claude Code로 사내 영업CRM·법무재무백오피스·AI오피스아워 자체구축, 코드베이스 9개월 4배·배치당 $2M ARR 일상화, claimed·production) · [[openai-voyager-gpt-ada-benchmarks]] (OpenAI Voyager/GPT-Ada, 칩설계·커널최적화·SW아키텍처 7개 영역, RISC-V 90%성공·GPU커널비용 $100M→$28M·JS엔진2일, claimed·pilot — 12-18 Etched 사례 모델명 확인. 12-23 후속: "Animating worlds" — 대화로 조명·카메라·캐릭터를 수정하는 완전 편집 가능 3D 애니메이션 데모 공개)

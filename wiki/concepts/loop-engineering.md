@@ -187,6 +187,28 @@ Anthropic이 2026-12-16 전후로 Claude Code 공식 베스트 프랙티스 문�
 피드백에 해당하는 항목들)이 뚜렷하다 — 개인 실전 지식과 벤더 공식 가이드가 같은
 결론에 거의 동시에 도달한 셈이다. 상세: [[anthropic-claude-code-best-practices-loop-design]]
 
+## 실증 벤치마크 — "에이전트가 자기 하네스를 고칠 수 있는가" (2026-12-27 추가)
+
+논문 **RSIBench**(2026-12-24 공개, HF 업보트 180)가 이 개념의 핵심 질문 —
+"하네스(파이프라인)를 바꾸는 자기개선이 실제로 작동하는가" — 을 벤치마크로 정면
+검증했다. 설계: 에이전트가 과거 작업 궤적을 바탕으로 **오픈소스 "Pi" 하네스를 직접
+수정**하되 모델 가중치는 고정, 수정한 하네스가 학습용 과제에서 성능이 오르면 채택해
+다음 라운드로 넘어간다. 핵심은 최종 하네스를 **홀드아웃(학습에 안 쓴) 과제**로 평가해
+"학습 과제에만 맞춰 과적합한 가짜 개선"을 걸러낸다는 점이다.
+
+7개 모델을 터미널·환경학습·SW엔지니어링·과학 4개 영역 100개 과제로 평가한 결과,
+**Claude Opus 5(RSI lift +8.33%p)**는 전 영역 홀드아웃 과제에서 뚜렷한 개선을 보인
+반면 **GPT-5.5는 전체 개선폭이 +0.55%p에 그쳤고 영역별로 들쭉날쭉**했다 — 과학 영역
+학습 과제에서는 개선했지만 해당 영역 홀드아웃 과제에서는 오히려 8.33%p 손실을 봤고,
+영역 간 전이(cross-domain transfer) 양상도 모델마다 달랐다. 코드는 공개돼 있다
+(`has_official_implementation: true`).
+
+이 결과는 바로 위 "9원칙"(개인 실천가)·"공식 벤더 확인"(Anthropic 공식 가이드)이
+공유하는 전제 — "모델이 아니라 하네스를 고치는 것이 지금 가능한 자기개선 경로다" —
+를 **모델 간 비교가 가능한 수치**로 뒷받침하면서 동시에 "모든 모델이 똑같이 잘
+하는 것은 아니다"라는 단서를 추가한다. Lilian Weng의 "하네스 엔지니어링" 이론
+(위 절)이 처음으로 held-out 기준의 정량 벤치마크를 얻은 사례다.
+
 ## 출처
 
 - [Andrej Karpathy — autoresearch (GitHub, 2026-03)](https://github.com/karpathy/autoresearch) — 원류 저장소, README가 1차 출처
@@ -199,3 +221,4 @@ Anthropic이 2026-12-16 전후로 Claude Code 공식 베스트 프랙티스 문�
 - [Exponential View — Seven lessons for managing AI agents (2026-08-05, 일부 페이월)](https://www.exponentialview.co/p/seven-lessons-for-managing-ai-agents)
 - [Jonathan Nen — Principles of Loop Engineering (2026-12-15)](https://jonathannen.com/principles-of-loop-engineering/)
 - [Hacker News — Principles of Loop Engineering (2026-12-15, 479점)](https://news.ycombinator.com/item?id=50903585)
+- [RSIBench: Can AI Agents Improve Their Own Harnesses? (arXiv 2612.41450, 2026-12-24)](https://arxiv.org/abs/2612.41450) — [Hugging Face Papers](https://huggingface.co/papers/2612.41450)

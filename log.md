@@ -4926,3 +4926,46 @@ git add/commit/push는 상위 세션이 처리(이 세션은 CLAUDE.md 지침에
 ⚠️ PR 머지 실패 — 수동 머지 필요 (전날부터 이월): `scan/2026-12-16` 통합 브랜치가
 gh 권한 거부로 아직 머지되지 못했다. main은 2026-12-10 시점에 머물러 있다 — 이 세션은
 git 상태를 직접 재확인하지 않았으므로 날짜 경과일수는 갱신하지 않는다.
+
+## [2026-12-27] scan | 항목 약 55건 스크리닝, 반영 7건(신규 use-case 3건, 기존 페이지 후속 갱신 2건, 빅뉴스/커뮤니티 반영 2건)
+
+신규 use-case 3건: [[benai-claude-apps-install-as-app]](Ben AI, Claude "Install as app"
+공식기능으로 채팅 아티팩트→설치형 미니앱 7종 운영) · [[jeffsu-claude-code-nondev-tutorial]]
+(Jeff Su, 비개발자용 Claude Code 설정이전+서브에이전트/중첩채팅 분기+로컬파일 영속화) ·
+[[mckinsey-agentic-modernization-tech-debt]](McKinsey, 에이전틱 팩토리로 레거시 기술부채
+해소, 모더나이제이션기간 40~50%단축·대형은행 사례 50%+절감, claimed·익명 고객사례).
+
+기존 페이지 후속 갱신 2건: [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] 12-26
+후속 — r/claude 보고(HN 446점)가 Opus 5.6의 "조용히 코드 삭제" 의혹 제기(기존 "과도한
+거부" 불만과 다른 더 무거운 혐의), 같은 주 HN 역풍이 1,400~1,900점대 다건으로 역대급
+확인("XSS audit" 1,769점·"stopping my everything" 1,647점·"where did you move to" 1,411점),
+거부 자동우회 플러그인 "unrefuse" 등장 — wiki/tools/claude-code.md 허브에도 한 줄 반영 ·
+[[loop-engineering]] — 논문 RSIBench(HF 업보트180, 2026-12-24) 추가, 에이전트가 자기
+하네스를 직접 수정하는 held-out 벤치마크에서 Claude Opus 5 RSI lift +8.33%p vs
+GPT-5.5 +0.55%p(불균일) 확인 — "모델 대신 하네스를 고치는 자기개선"이라는 기존 개념
+전제를 모델 간 비교 가능한 수치로 처음 뒷받침.
+
+빅뉴스/커뮤니티 반영 2건(페이지화 없이 뉴스레터로만): Show HN "unrefuse"(144점, Claude
+Code·OpenCode 거부 자동우회 플러그인) · HN "Tell HN: Everyone is building something and
+no one is using anything"(1,031점, 바이브 코딩 산출물 과잉생산·저활용 커뮤니티 정서).
+
+교차 확인 후 미반영: McKinsey 기술부채 아티클은 WebFetch 403/타임아웃이라 WebSearch
+스니펫으로 재구성(2차 확인, raw에 과정 기록) · "OpenAI Codex MIDI 거부"·"ChatGPT+Codex
+사용량 통합"은 이미 반영된 기존 사실의 재확산이라 신규 처리 안 함 · AX LABS FDE 시리즈
+2건(12-19 게시, "팔란티어 델타 원형"·"FDE 붐 숫자")은 12-10·12-20에 이미 다룬 주제의
+연속분이라 생략 · AI Frontier Korea 신규 업로드 없음(최신 EP128 12-20) · Reddit 서브레딧
+RSS·개별 게시물 permalink `.rss` 모두 이번에도 `rss.reddit.com` "Not Found"(12-16부터
+12일째 동일 증상, HN Algolia로 전량 대체) · Udemy는 일요일 비점검 요일이라 대상 제외.
+
+newsletter/2026-12-27.md·index.md·log.md·wiki/tools/claude-code.md·
+wiki/use-cases/case-catalog.md 갱신, raw/2026-12/ 5건 신규 저장.
+git add/commit/push는 상위 세션이 처리(이 세션은 CLAUDE.md 지침에 따라 git 작업 생략).
+
+이월 메모 해소: 전날(2026-12-26) 스캔이 남긴 중복 스텁 3개(wiki/use-cases/jangpm-apps-script-internal-tools.md,
+raw/2026-12/jangpm-apps-script-vibe-coding-internal-tools.md,
+raw/2026-12/latentspace-greptile-code-review-death.md)는 오늘 스캔 전 상위 세션이
+.gitignore 패턴 추가로 커밋 대상에서 제외 처리(기존 관례와 동일, 물리 삭제는 샌드박스
+rm 제약으로 여전히 불가).
+
+⚠️ PR 머지 실패 — 수동 머지 필요 (이월): `scan/2026-12-16` 통합 브랜치가 gh 권한 거부로
+아직 머지되지 못한 상태가 이어지고 있다. 이 세션은 git 상태를 직접 확인하지 않았다.

@@ -1,0 +1,84 @@
+---
+type: use-case
+date: 2026-12-26
+tools: [claude]
+mechanism: [vibe-coding]
+domain: personal-productivity
+task: 채팅으로 설명한 미니 앱을 설치형 앱으로 전환해 반복 사무 업무 7종을 자동화
+outcome: 설치형 앱 7종(Writingly·Inbox Manager·Media Studio·Claude Cal·Usage Optimizer·Sift·Vitals) 팀 상시 사용 (일화, 정량 미확인)
+model: 미확인
+cost: 미확인
+permissions: 설치 시 로컬 파일 접근·커넥터 권한을 사용자가 개별 승인(신뢰 등급 게이팅)
+maturity: production
+evidence: anecdotal
+importance: medium
+uses: [course]
+source: https://www.youtube.com/shorts/K7mQDBvy7xg
+---
+
+# Ben AI, Claude "Install as app"로 사내 미니 앱 7종을 일상 도구로 전환
+
+> **공식**: Claude(Install as app, vibe-coding)로 채팅에서 만든 아티팩트를 설치형 앱으로
+> 전환해 반복 사무 업무 7종을 수행 → 팀이 매일 쓰는 상시 도구로 정착 (일화, 정량 미확인)
+
+## 무엇을 자동화했나
+
+Anthropic이 2026-11-24 공식 출시한 **"Install as app"** 기능 — 채팅에서 설명한 앱을
+Claude가 라이브 아티팩트로 만든 뒤, Claude 데스크톱 앱(Mac·Windows)에서 "Install as app"을
+누르면 독립 아이콘·창을 갖는 상시 앱으로 전환되는 구조 — 를 활용해 Ben AI 채널이 팀이
+실제로 매일 쓰는 미니 앱 7종을 공개했다: **Writingly**(글쓰기 보조), **Inbox Manager**(메일
+정리), **Media Studio**(미디어 제작), **Claude Cal**(캘린더), **Usage Optimizer**(사용량
+최적화), **Sift**(정보 선별), **Vitals**(상태 모니터링).
+
+## 어떻게 구성했나 (아키텍처)
+
+1. 채팅에서 원하는 앱을 자연어로 설명 → Claude가 아티팩트(웹앱)로 즉시 생성
+2. 아티팩트의 공유/설치 메뉴에서 "Install as app" 실행 → 별도 아이콘·창을 가진 영속 앱으로
+   전환, 아티팩트를 수정하면 설치된 앱도 자동 갱신
+3. 설치된 앱은 사용자의 Claude 계정을 그대로 쓰며(별도 API 키·로그인 불필요), 커넥터
+   (connectors)와 로컬 파일 읽기/쓰기·프로그램 실행까지 확장 가능 — 단 조직 외부인이
+   기여한 아티팩트는 기본적으로 전체 컴퓨터 접근이 차단되는 신뢰 게이트가 있다
+4. Team·Enterprise 관리자는 기능을 조직 전체에 기본값으로 켜지 않고 명시적으로 승인해야
+   사용 가능 — 공유 설치형 앱이 조직의 승인되지 않은 자동화 경로가 되는 것을 막는 설계
+
+## 벤치마크 데이터
+
+| 항목 | 내용 |
+|---|---|
+| 모델 | 미확인 |
+| 비용 | 미확인(Claude 구독 내 포함, 별도 과금 언급 없음) |
+| 권한 | 설치 시 로컬 파일 접근·프로그램 실행 권한은 신뢰 등급(조직 내부 기여 여부)에 따라 게이팅, 관리자가 조직 차원 ON/OFF 결정 |
+| 성숙도 | production (기능 자체는 2026-11-24 정식 출시, 베타 상태 — macOS·Windows만 지원, 로그인·온라인 필수, ZDR·HIPAA 미지원) |
+
+## 성과와 수치
+
+정량 성과 수치는 공개되지 않았다. Ben AI 채널은 "팀이 매일 쓰는 7개 앱"이라고만
+소개했고(일화), HN 반응은 31점·댓글 3개로 크지 않았다 — 댓글 중 한 명은 "조직 외부
+기여자가 만든 아티팩트를 설치하는 구조 자체가 소프트웨어 공급망 리스크"라고 지적했다.
+
+## 재현 가이드
+
+- **난이도**: 하
+- **준비물**: Claude 유료 플랜(Mac·Windows 데스크톱 앱), 설치하려는 반복 업무의 명확한
+  설명
+- **핵심 단계**:
+  1. 채팅으로 원하는 미니 앱을 구체적으로 설명(입력·출력·반복 주기를 명시할수록 결과가
+     좋다)
+  2. 아티팩트가 생성되면 핵심 기능을 먼저 테스트 — 설치 전에 로직을 고친다
+  3. "Install as app"으로 전환, 필요한 경우만 로컬 파일·커넥터 권한을 추가 승인
+  4. 조직 차원 배포 전에는 관리자 설정에서 기능이 켜져 있는지, 신뢰 게이트가 의도대로
+     동작하는지 먼저 확인
+
+## 강의·AX 활용 포인트
+
+- **course**: "아티팩트"와 "설치형 앱"의 차이(일회성 산출물 vs 영속적 재사용 도구)를
+  설명하는 좋은 소재 — 같은 Claude 대화에서 나온 결과물도 "한 번 쓰고 버리는 것"과
+  "매일 쓰는 도구로 승격하는 것"을 구분하게 해준다.
+- **ax**: 조직 배포 시 "외부 기여 아티팩트의 전체 컴퓨터 접근 차단" 같은 신뢰 게이트
+  설계는 비개발자가 만든 섀도 자동화가 조직 보안 경계를 넘지 않도록 하는 참고 사례다.
+
+## 출처
+
+- [Anthropic — Install as app 공식 변경로그](https://claude.com/changelog/install-claude-artifacts-as-apps) (2026-11-24)
+- [Ben AI — "Claude can now turn any chat into a real app"](https://www.youtube.com/shorts/m2j3AWiz-58) (2026-12-26)
+- [Ben AI — "7 free Claude apps my team uses every day"](https://www.youtube.com/shorts/S9sSdh7z_fQ) (2026-12-26)
