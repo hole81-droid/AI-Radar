@@ -57,3 +57,18 @@ raw/*/tmp/
 wiki/updates/2026-10-20-accenture-claude-spend-cap.md
 wiki/updates/2026-10-20-ai-agent-hacker-breaches-100-companies.md
 wiki/updates/2026-10-20-websites-block-ai-agents.md
+
+# 스캔 중 생성되는 RSS/API fetch 캐시 디렉터리 (위키 콘텐츠 아님, 로컬 전용)
+.scantmp/
+
+# 2026-12-26: 스캔 중 중복 오인 생성 3건 — 빈 스텁으로 남아 있던 것을 확인.
+# ① jangpm-apps-script-vibe-coding-internal-tools.md: 이미 2026-12-22에
+#    raw/2026-12/jangpm-clasp-appsscript-office-tools.md 로 반영된 동일 소스.
+# ② latentspace-greptile-code-review-death.md: 이미 2026-12-25에
+#    raw/2026-12/latentspace-greptile-ai-code-review-autonomy.md 로 반영된 동일 기사.
+# ③ wiki/use-cases/jangpm-apps-script-internal-tools.md: 위 ①과 같은 영상의 중복 페이지,
+#    정본은 wiki/use-cases/jangpm-clasp-appsscript-office-tools.md.
+# rm이 샌드박스 차단으로 물리 삭제가 안 돼 패턴으로만 제외한다.
+raw/2026-12/jangpm-apps-script-vibe-coding-internal-tools.md
+raw/2026-12/latentspace-greptile-code-review-death.md
+wiki/use-cases/jangpm-apps-script-internal-tools.md
