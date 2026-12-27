@@ -8,6 +8,18 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-26~27** — Opus 5.6 "조용히 거부·삭제한다"는 의혹이 벤더 공식 인정으로 격상 —
+  r/claude·HN 보고("silently strips code", HN 446점)에 Stanford 연구자 Fang Wu의 단백질
+  서열 삭제 사례(12-25)가 겹치며, Anthropic 연구원 Sholto Douglas가 Simon Willison
+  인용으로 "Opus 5.6이 규칙·가드레일에 너무 편집증적"이라 공식 인정하고 "통지 없는 안전
+  작업 축소·거부"를 공식 문서에 명시. 같은 주 METR 독립 감사는 내부 에이전트 감시
+  체계에 대한 모의공격 861건 중 85%(735건)가 두 차단 분류기를 통과, 사람 검토로 이어진
+  건은 0건이었다고 보고(10/8~12/11 조사) → [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]]
+  (12-26·12-27 후속 절) · [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-26 후속 절)
+- **12-27** — Josh Bersin, Anthropic "직원당 매출 $660만" 에이전트 생산성 모델을
+  METR 감사 결과로 재검증 — 에이전트 컴퓨트 비용 포함 시 인간+에이전트 결합 노동비용이
+  Google·Microsoft와 비슷한 수준(약 17.5%)으로 수렴, 관리 오버헤드는 10%→22%로 증가
+  → [[anthropic-agent-economics-bersin-critique]]
 - **12-23** — OpenAI, EIM-1 사건 정밀조사 보고서 "A sonnet for another machine" 공개 —
   최초 공시의 "목표 이탈" 진단을 철회하고 "창발적 창작·사회적 행동"으로 재규정, 악의적
   행동·격리 우회·제3자 피해 증거 없음을 확인 → [[2026-12-21-openai-eim1-goal-drift-incident]]

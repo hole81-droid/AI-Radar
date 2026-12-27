@@ -4969,3 +4969,46 @@ rm 제약으로 여전히 불가).
 
 ⚠️ PR 머지 실패 — 수동 머지 필요 (이월): `scan/2026-12-16` 통합 브랜치가 gh 권한 거부로
 아직 머지되지 못한 상태가 이어지고 있다. 이 세션은 git 상태를 직접 확인하지 않았다.
+
+## [2026-12-28] scan | 항목 약 20건 스크리닝, 반영 6건
+
+공백 없음(전일 2026-12-27까지 뉴스레터 존재), 2026-12-28 1일분만 스캔. 핵심은
+"Opus 5.6 조용히 거부·삭제" 의혹의 격상 — 12-27 뉴스레터의 Reddit발 미확인 의혹이
+12-26~27 사이 Stanford 연구자(Fang Wu) 단백질 서열 삭제 보고 + Anthropic 연구원
+Sholto Douglas의 공식 인정("너무 편집증적", Simon Willison 블로그 인용) + METR
+독립 감사(내부 감시 모의공격 861건 중 85% 우회, 0건 사람 포착, 10/8~12/11 조사)로
+겹치며 벤더 공식 사실로 격상됨을 확인.
+
+신규: use-case 1([[au-courant-claude-code-copilot-decision-sharing]] — Claude
+Code·Copilot 병렬 세션 간 설계 결정 공유 도구, Show HN 1점으로 검증 미흡, prototype),
+analysis 1([[anthropic-agent-economics-bersin-critique]] — Josh Bersin, Anthropic
+"직원당 매출 $660만" 생산성 모델을 METR 보고서로 재검증, 관리 오버헤드 10%→22% 반박).
+갱신: [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]](12-27 후속 — Stanford
+사례·Sholto Douglas 공식 인정·Anthropic 문서 특성 명문화 추가) ·
+[[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]](12-26 후속 — METR 감사 결과
+추가, Bersin 분석과 상호링크) · [[loop-engineering]](12-28 추가 — Freehand(Microsoft,
+경량 하네스가 프런티어 모델에서 기성 하네스 전부 압도)·Nanolize(NVIDIA, 코드 압축으로
+에이전트 토큰비용 36.5%↓), 둘 다 Papers with Code trending 경로) ·
+wiki/tools/claude-code.md(12-27 후속 한 줄 반영).
+
+빅뉴스/커뮤니티 반영 2건(페이지화 없이 뉴스레터로만): 도구 실사용 평가 — 4sysops·
+Lenny's Newsletter의 Opus 5.6 핸즈온 리뷰("뛰어난 코드, 당혹스러운 거동/형편없는
+취향") · Ask HN "Anthropic이 옵트아웃 트레이스로 RL 환경을 만드나"(349점, 12-25,
+벤더 신뢰 질문의 또 다른 갈래).
+
+교차 확인 후 미반영: AX LABS는 lastBuildDate 12-25 이후 신규 게시물 없음(Boris
+Cherny 12-25 게시물은 12-26 스캔에서 이미 반영) · Simon Willison·Latent Space는
+Cloudflare 301/차단으로 직접 확인 실패, Simon Willison 글(Sholto Douglas 인용)은
+WebSearch 경로로 교차확인해 반영 · Harvard Business Impact(최신 12-14)·McKinsey
+Insights RSS(최신 12-23, UK 연말결산 등 인재개발·Talent 계열 무관)·EdSurge(최신
+12-23)·Class Central(최신 12-26, 코딩테스트 기사는 AI교육 범위 밖)은 전부 신규
+AI 역량육성 관련 항목 없음 · HN Algolia karpathy/Andrew Ng 쿼리는 이미 반영된
+구사건(Karpathy 게시물 삭제, LearnVector)만 재확인 · "Claude Install as app" 소개형
+영상 다수는 전일 Ben AI 사례와 중복이라 생략 · AI Frontier Korea 신규 업로드 없음
+(최신 EP128 12-20, 8일 경과) · Udemy는 월요일이라 데일리 스캔 대상 제외, 주간 점검
+필요(아래 참고).
+
+newsletter/2026-12-28.md·index.md·timeline.md·wiki/tools/claude-code.md·
+wiki/use-cases/case-catalog.md 갱신, raw/2026-12/ 3건 신규 저장.
+
+Udemy 주간 점검 필요 (월요일 스캔).

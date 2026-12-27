@@ -209,8 +209,38 @@ Anthropic이 2026-12-16 전후로 Claude Code 공식 베스트 프랙티스 문�
 하는 것은 아니다"라는 단서를 추가한다. Lilian Weng의 "하네스 엔지니어링" 이론
 (위 절)이 처음으로 held-out 기준의 정량 벤치마크를 얻은 사례다.
 
+## 실증 사례 추가 — "하네스는 가벼울수록 이긴다"(Freehand)·"에이전트용으로 코드 자체를
+압축한다"(Nanolize) (2026-12-28 추가)
+
+Papers with Code 트렌딩에서 같은 주 2건이 겹쳐 올라왔다. 둘 다 공식 구현이 공개돼
+있고(`has_official_implementation: true`), 위 "실전 프레임워크"·"실증 벤치마크" 절의
+결을 서로 다른 방향에서 보강한다.
+
+- **Freehand**(Microsoft Research, arXiv 2612.02442): "비터 레슨(Bitter Lesson)이
+  에이전트 하네스에도 왔다"는 주장을 실험으로 뒷받침한다. 행동 규칙·런타임 리마인더·
+  사전 지정 도구 목록·임계값 기반 자동 압축 같은 **정교한 설계를 다 걷어내고**
+  ~200단어 설명 + bash 도구 하나 + 모델 스스로 관리하는 컨텍스트 + 비용·시간 계측기만
+  남겼더니, 5개 영역·3개 모델 패밀리에서 OpenCode·Pi·DeepSeek Harness·bash-only 하네스를
+  **더 낫고, 더 싸고, 더 빠르게** 앞질렀다. 단, **하위 티어 모델에서는 반대로 자체
+  제작사 하네스가 이겼다** — "하네스를 가볍게 할수록 좋다"는 결론이 프런티어 모델에만
+  적용된다는 단서가 붙는다. 코드: [github.com/microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+- **Nanolize**(NVIDIA, arXiv 2612.10354): 하네스가 아니라 **코드 자체**를 에이전트가
+  읽기 쉽게 재작성해 토큰 비용을 줄이는 접근. 레거시 코드의 비대함이 에이전트의 "인지
+  부하"를 높여 이해·수정·실행 토큰 비용을 직접 늘린다는 문제의식에서, 동작을 보존하는
+  behavior check(고정된 테스트)로 먼저 원본의 동작을 못박은 뒤 압축 재작성한다.
+  Detectron2 등 9개 저장소에서 코드 크기 평균 45.3% 감소(715개 behavior check 전부
+  통과), C·C++·Rust·Go 포함 14개 저장소에서는 58.8% 감소(603개 체크 통과). 재작성된
+  Detectron2에서 에이전트가 쓰는 토큰이 예측 작업 36.5%, 엔드투엔드 실행 35.1% 감소.
+
+**읽는 법**: Freehand는 "하네스를 어떻게 설계할 것인가"(행동 설계층), Nanolize는
+"에이전트가 다룰 코드 자체를 어떻게 만들 것인가"(대상 자체의 설계)를 다룬다 —
+"에이전트에게 맞는 환경을 만드는 것"이 모델 교체보다 비용·성능에 미치는 영향이
+크다는, 이 개념 문서 전체를 관통하는 주장에 두 각도의 실증이 추가된 셈이다.
+
 ## 출처
 
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442)](https://arxiv.org/abs/2612.02442) — [GitHub](https://github.com/microsoft/FreeHand)
+- [Nanolize Code with Agents (arXiv 2612.10354)](https://arxiv.org/abs/2612.10354) — [Papers with Code](https://paperswithcode.co/paper/2612.10354)
 - [Andrej Karpathy — autoresearch (GitHub, 2026-03)](https://github.com/karpathy/autoresearch) — 원류 저장소, README가 1차 출처
 - [Andrew Ng — Three Key Loops for Building Great Software (The Batch, 2026-06-26)](https://www.deeplearning.ai/the-batch/three-key-loops-for-building-great-software) — 세 겹 루프 원문
 - [Fortune — 'The Karpathy Loop' (2026-03-17)](https://fortune.com/2026/03/17/andrej-karpathy-loop-autonomous-ai-agents-future/) — 명명·대중화 보도

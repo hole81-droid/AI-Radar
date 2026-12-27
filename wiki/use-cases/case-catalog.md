@@ -71,6 +71,7 @@ uses: [course, ax]
 - [[cisco-unlimited-tokens-legacy-code-rewrite]] — AI 코딩 도구로 소규모 팀 무제한 토큰 제공을 활용해 레거시 코드 리팩터링을 수행 → 24개월 내 98% 목표, 성과 수치 미공개 (주장, pilot)
 - [[boris-cherny-claude-code-12-tips]] — Claude Code 창립자 Boris Cherny가 skills+cron-routines+mcp+prd-driven 12개 습관·3단계 성숙도 모델(맡길 준비→손 떼기→크게 맡기기)을 활용해 조직의 Claude Code 도입 수준을 구조화 → 게시 4시간 만에 180만 뷰, 복수 매체 독립 재정리 (주장, production)
 - [[armil-verifiable-recursive-self-improvement]] — 논문. 자가 호스팅 옵티마이저(cli-pipeline)가 독립 검증기 Aritheia의 승인을 거쳐 자기 실행 스택을 재귀 개선하는 구조(Armil)를 활용해 LLM 서빙·학습 인프라 자율 최적화를 수행 → DeepSeek V4.1 Flash 서빙 처리량 10.17배↑, Claude Fable 5.1 TPU 학습 1.61~1.64배↑ (실측, prototype)
+- [[au-courant-claude-code-copilot-decision-sharing]] — 개인 개발자가 에이전트 훅+공유 튜플 스페이스(hooks)를 활용해 병렬로 작업하는 Claude Code·GitHub Copilot 세션 간 설계 결정을 PR 이전에 실시간 공유 → 효과 미확인, Show HN 1점·댓글 0 (일화, prototype)
 
 - [[firecrawl-ai-software-factory-pipeline]] — Claude Code·Codex로 5단계 파이프라인(Intake-Isolation-Tools-Verification-Merge Gate)을 활용해 코딩 에이전트의 PR 생성·검증·병합 전 과정을 수행 → Stripe 주당 1,300+PR, Shopify 30일 3,536PR, MS 878PR(에이전트 PR 병합률 67.9% vs 인간 87.1%, 실측·다중 기업 종합)
 - [[databricks-ai-gateway-coding-cost-management]] — Claude Code·Codex·Cursor로 자체 AI Gateway(cli-pipeline, 모델 라우팅+예산추적+하네스/캐싱 튜닝)를 활용해 사내 AI 코딩 에이전트 비용 관리를 수행 → 스마트 라우팅 평균비용 30%+↓, 토큰/캐싱 튜닝 약 50%↓ (실측, 단 HN 제목의 "70%"는 원문 미확인 수치)
