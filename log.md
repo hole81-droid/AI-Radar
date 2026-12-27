@@ -5012,3 +5012,6 @@ newsletter/2026-12-28.md·index.md·timeline.md·wiki/tools/claude-code.md·
 wiki/use-cases/case-catalog.md 갱신, raw/2026-12/ 3건 신규 저장.
 
 Udemy 주간 점검 필요 (월요일 스캔).
+
+⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh 권한 거부로 이번 세션도
+`gh pr create` 실패, commit/push는 정상 완료. 이월 통합 브랜치 상태 지속).
