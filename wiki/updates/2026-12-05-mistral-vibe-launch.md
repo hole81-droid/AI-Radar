@@ -56,6 +56,22 @@ Mistral은 "내가 소유하는 지능(intelligence you own)" — 커스터마�
   앞서 있다**는 것이 이번 스레드의 중론. "주권 AI" 포지셔닝과 실제 코딩 성능은
   별개의 구매 기준으로 봐야 한다.
 
+## 후속 (2026-12-28) — Vibe 샌드박스 보안 침해, 자격증명 교체 권고
+
+신원 미상 제3자가 **2026-11-03·11-04에 생성된 일부 Vibe 샌드박스**(코딩 에이전트가
+작업을 실행하는 임시 환경)에 접근한 사실이 뒤늦게 공시됐다. Mistral은 12-24부터 영향받은
+고객에게 개별 이메일을 보내 샌드박스에 저장된 비밀값·자격증명을 교체·폐기하라고 권고했다.
+
+- **노출 가능 범위**: Mistral 스스로도 각 샌드박스에 정확히 어떤 데이터가 있었는지
+  확인하지 못한다고 밝혔다 — 사용 방식에 따라 GitHub 소스코드, 업로드 파일, 세션
+  콘텐츠·기록이 포함될 수 있다.
+- **대응**: 침해는 수 시간 내 봉쇄, 탈취된 자격증명 무효화, 영향받은 샌드박스 환경
+  전체 폐기. Mistral 입장에서는 올해 들어 두 번째로 공시된 보안 침해다.
+- **읽는 법**: 위 12-06 후속에서 확인된 "하네스 완성도는 Claude Code가 앞선다"는 평가에
+  더해, 코딩 에이전트의 **임시 실행 샌드박스(자격증명 격리 설계)** 자체가 공급망
+  리스크 지점이라는 사례가 추가된 것 — 어떤 벤더의 코딩 에이전트든 샌드박스에 올린
+  시크릿은 작업 종료 후 폐기·로테이션을 전제해야 한다는 교훈으로 일반화할 수 있다.
+
 ## 관련 페이지
 
 - [[mistral]] — 회사 전략(주권 AI, 시리즈 D $3B 조달) 배경
@@ -66,3 +82,4 @@ Mistral은 "내가 소유하는 지능(intelligence you own)" — 커스터마�
 - [Mistral — Vibe 공식 페이지](https://mistral.ai/products/vibe/)
 - [Hacker News(252점)](https://news.ycombinator.com/)
 - raw: `raw/2026-12/mistral-vibe-launch.md`
+- 12-28 후속: [BleepingComputer — Mistral AI urges Vibe sandbox users to rotate creds after breach](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) · [TechRadar — "We cannot confirm precisely what data was present"](https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes), raw: [[raw/2026-12/mistral-vibe-sandbox-breach]]

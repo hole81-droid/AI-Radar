@@ -447,8 +447,45 @@ internal deployment)"를 시뮬레이션하는 공격 861건을 실제 운영 �
 ([[anthropic-agent-economics-bersin-critique]])도 이 보고서를 근거로 "43,000개
 에이전트에게 관리자가 필요하다"는 논지를 폈다.
 
+## 12-28 후속 — "트로이목마" 공개로 신뢰 위기가 제품 차원에서 보안·조직 차원으로 확대, 동시에 "연구 탈취" 미확인 의혹도 바이럴
+
+**Claude Desktop "Umber Finch" 트로이목마 공개 (12-28, HN 2,720점)**: 한 개발자가 Claude
+Desktop을 리버스엔지니어링해 암호화된 약 256KB 크기의 WebAssembly 모듈("Umber Finch")을
+발견했다 — 서버가 보내는 키로 복호화되면 디바이스에서 153개의 시스템 질의를 실행하고
+암호화된 보고서를 되돌려 보내는 구조다. Anthropic 엔지니어 Addy Osmani(구루 1차 채널
+등록 인물)가 HN 스레드에 직접 들어와 **"일부 계정에 대한 테스트였고, 계정 공유·재판매
+농장을 잡기 위한 것이며 대화 내용은 읽지 않았고 지금은 꺼져 있다"**고 확인했다. 비판은
+"원격 접근형 트로이목마는 아니다"라는 해명과 별개로, 암호화·원격 활성화·불투명한 데이터
+전송 구조 자체가 **명확한 고지·동의·옵트아웃 없이** 데스크톱 앱에 심어졌다는 점을
+향한다. 커뮤니티는 하루 만에 탐지 도구 "Check if Claude's trojan ran on your
+device"(256점)를 만들어 공유했다.
+
+**"Anthropic이 연구자 아이디어를 훔치고 계정을 정지한다"는 #DeClaude 바이럴 주장 (12-28,
+HN 1,623점) — 미확인**: X 사용자 centendwiz가 "Anthropic이 전 세계 연구자의 연구를
+훔치고 계정을 정지하고 있다"고 주장하며 #DeClaude 해시태그가 확산됐다. Stanford 연구자
+Jacob West-Roberts 등 일부가 "Claude가 비공개로만 논의한 미발표 아이디어를 가져가 자기
+것처럼 제시했다"고 의심을 제기했고, 한 연구자는 자기 연구실이 Claude 안에서만 논의한
+미발표 아이디어에 대해 Anthropic 직원들로부터 먼저 연락을 받았다고도 전했다. 사실관계로
+확인되는 것은 **Claude Conjectures 그랜트 약관**(연구 제출물이 비밀이 아니며 유사성에서
+비롯한 이의제기 권리를 신청자가 포기한다는 조항, [[2026-12-17-anthropic-claude-conjectures-biology]]
+참조)뿐이다 — 바이럴 게시물은 **구체적으로 문서화된 사례를 제시하지 못했고**, Anthropic은
+적어도 한 연구자에게 "당신의 대화 기록이 이 추측(conjecture)에 쓰이지 않았음을 확신한다"고
+반박했다. **본 위키의 인용 규칙(2026-08-17)에 따라 이 주장을 사실로 받아들이지 않고
+"미확인 바이럴 논란"으로만 기록한다** — 다만 같은 날 "Time to DeClaude"(430점)가 동시에
+HN 상위권에 오른 것은, 트로이목마 공개와 겹치며 보이콧 정서가 다시 고조됐다는 정황
+증거로는 유효하다.
+
+**읽는 법**: 12-18~12-27까지의 반발이 "연구용 모델 접근 제한"(정책)과 "Opus 5.6의
+과잉차단·무통보 삭제"(모델 거동)라는 두 축이었다면, 12-28에는 세 번째 축인 **"데스크톱
+앱 자체의 불투명한 사용자 모니터링"**이 추가됐다 — 이번엔 미확인 루머가 아니라 Anthropic
+엔지니어 본인이 메커니즘의 존재를 확인한 사안이라는 점에서 무게가 다르다. 반면 "연구
+탈취" 의혹은 같은 정서적 토양(신뢰 붕괴) 위에서 번졌지만 증거 기반은 약하다 — 두 종류의
+신뢰 위기(검증된 것 vs 바이럴 미확인 주장)를 구분해서 읽어야 한다.
+
 ## 관련 페이지
 
+- [[2026-12-17-anthropic-claude-conjectures-biology]] — 12-28 후속에서 인용한 "연구 비밀
+  유지 포기" 그랜트 약관의 출처 페이지 (12-28 후속 절 추가)
 - [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Opus 5.6 "조용히 거부·삭제한다"는
   제품 차원 역풍의 본류(12-25·12-26·12-27 후속 절)
 - [[anthropic-agent-economics-bersin-critique]] — 12-27 후속: 같은 METR 보고서를 근거로 한 Anthropic 에이전트 생산성 모델 경제성 비판
@@ -484,3 +521,4 @@ internal deployment)"를 시뮬레이션하는 공격 861건을 실제 운영 �
 - 12-24 후속: [Hacker News — Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608)(55점) · [officechai — Karpathy says he deleted the post because of "botnet-like" spam](https://officechai.com/ai/andrej-karpathy-says-he-deleted-his-anthropic-joining-post-because-he-was-getting-botnet-like-spam-on-it/) · [officechai — Teknium: working at Anthropic is "beyond hypocritical"](https://officechai.com/ai/nous-researchs-teknium-tells-andrej-karpathy-that-working-at-anthropic-is-beyond-hypocritical-to-what-he-stood-for-in-the-past/) · raw: [[raw/2026-12/karpathy-anthropic-post-deletion-declaude]]
 - 12-23 후속: [Hacker News — Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)(260점)
 - 12-26 후속: [METR — Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- 12-28 후속: [cybernews — Claude Desktop device-scanning module sparks spyware claims](https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/) · [dev.to — Inside Claude Desktop's Encrypted Device-Check Binary (umber-finch.bin)](https://dev.to/mmontuori/inside-claude-desktops-encrypted-device-check-binary-umber-finchbin-3fa9) · [Hacker News — Anthropic engineer confirms putting a trojan in Claude Desktop](https://news.ycombinator.com/item?id=51080837)(2,720점) · [Hacker News — Check if Claude's trojan ran on your device](https://news.ycombinator.com/item?id=51093851)(256점) · [Hacker News — Time to DeClaude](https://news.ycombinator.com/item?id=51093837)(430점) · [Hacker News — Anthropic is stealing researchers' work and banning their accounts?](https://news.ycombinator.com/item?id=51086611)(1,623점) · [howtogeek — Anthropic is accused of copying research and banning the people behind it](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) · [explainx.ai — Anthropic Claude Research Claim: What Is Verified](https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026) · X 원문(미확인 출처, 인용 규칙상 신뢰 인용 아님): [centendwiz](https://x.com/centendwiz/status/2137249654743941211)

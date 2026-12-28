@@ -59,9 +59,20 @@ Anthropic이 같은 생물학 영역에서 자체 IP를 쌓고 있다는 것은 
 > "완전한 오픈사이언스" 포지셔닝과 긴장 관계에 있다. 두 사실 모두 사실관계로 확인되며,
 > "투명성 원칙"과 "자체 IP 확보"가 병행되고 있다는 점을 함께 기록해 둔다.
 
+## 12-28 후속 — "연구 탈취" 바이럴 의혹의 배경으로 재소환, 그러나 문서화된 사례는 없음
+
+12-24 후속의 그랜트 약관("Anthropic이 독립적으로 동일·유사 연구를 수행할 수 있으며
+신청자는 이에 이의를 제기하지 않는다")이, 12-28 X발 바이럴 주장("Anthropic이 전 세계
+연구자의 연구를 훔치고 계정을 정지한다", #DeClaude)의 근거로 다시 인용됐다. 다만 이
+바이럴 주장 자체는 **구체적으로 문서화된 사례를 제시하지 못했고**, Anthropic은 적어도
+한 연구자에게 "당신의 대화 기록이 이 추측에 쓰이지 않았음을 확신한다"고 반박했다 —
+확인되는 사실은 그랜트 약관 조항뿐이며, "탈취·계정정지" 주장은 미확인이다. 상세:
+[[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-28 후속 절.
+
 ## 출처
 
 - [Anthropic — Claude Conjectures](https://www.anthropic.com/conjectures)
 - [Hacker News (392점)](https://news.ycombinator.com/item?id=50938868)
 - 대조: [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]]
 - 12-24 후속: [Yahoo Finance — "Red Alert" per Gurley](https://finance.yahoo.com/technology/ai/articles/life-science-company-paying-anthropic-155310138.html), raw: [[raw/2026-12/anthropic-claude-conjectures-patent-filings]]
+- 12-28 후속: [howtogeek — Anthropic is accused of copying research and banning the people behind it](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) · [explainx.ai — Anthropic Claude Research Claim: What Is Verified](https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026)

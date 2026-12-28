@@ -609,6 +609,14 @@ LeCun 재비판, HN 상위권에 "Max 구독 해지"(1,239점)·"GitHub 기록 �
 대체. Anthropic은 "일상 행동에 큰 변화는 없다"고 명시 — 대부분 내부 훈련
 프로세스 개선. [출처](https://www.anthropic.com/news/updating-claudes-constitution)
 
+**12/28 — Claude Desktop "Umber Finch" 트로이목마 공개 + "연구 탈취" 바이럴 의혹(미확인)**:
+개발자가 리버스엔지니어링으로 Claude Desktop 안의 암호화된 디바이스 점검 모듈을 발견,
+엔지니어 Addy Osmani가 "계정 재판매 농장 적발용 테스트, 대화는 안 읽음, 지금은 꺼짐"으로
+확인(HN 2,720점). 같은 날 X발 "Anthropic이 연구자 아이디어를 훔치고 계정을 정지한다"는
+#DeClaude 주장(HN 1,623점)도 바이럴됐으나 문서화된 사례는 없어 미확인으로 기록.
+→ [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-28 후속 절) ·
+[[2026-12-17-anthropic-claude-conjectures-biology]] (12-28 후속 절)
+
 ## 출처
 
 - https://www.anthropic.com/news (뉴스룸)

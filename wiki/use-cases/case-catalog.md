@@ -243,6 +243,7 @@ uses: [course, ax]
 - [[overheard-claude-code-meeting-recorder-mcp]] — Claude Code로 만든 Mac 메뉴바 앱 Overheard(mcp)가 로컬 전사·요약 후 MCP 서버로 Claude Code/Desktop에서 회의록 검색을 지원 → 오픈소스 공개, 로컬 저장 프라이버시 설계 (일화, 정량 미확인)
 - [[simonwillison-battledrones-claude-code-subagents]] — Claude Opus 5.5+Claude Code for Web로 vibe-coding과 서브에이전트 오케스트레이션(Ultracode 모드)을 활용해 RTS 게임 전체(디자인·오디오 P2P 멀티플레이어)를 제작 → 321커밋·12버전, "더 재미있게" 한마디로 1,000+회 자동 플레이테스트 밸런싱 (실측)
 - [[claude-code-vibe-coding-smart-tv-debloat]] — Claude Code(vibe-coding)로 "매 변경 전 승인" 안전장치 프롬프트를 활용해 비개발자가 스마트 TV 광고·블로트웨어 제거 및 홈스크린 재구성을 수행 → 오픈소스 카탈로그 37개 브랜드·107개 모델 공개, 바이럴 확산 (일화)
+- [[benai-claude-always-on-agents]] — Claude(Claude Duet, cron-routines)로 수동/예약/클라우드 지속실행/이벤트 즉시트리거 4가지 방식을 비교해 "에이전트를 언제 깨울지" 설정을 수행 → 정량 성과 미확인, 트리거 설계 프레이밍 자체가 가치 (일화)
 - [[benai-claude-apps-install-as-app]] — Claude "Install as app"(vibe-coding)으로 채팅에서 만든 아티팩트를 설치형 앱으로 전환해 사무 업무 미니 앱 7종(Writingly·Inbox Manager 등)을 운영 → 팀 상시 사용 도구로 정착(정량 성과 미확인) (일화)
 - [[jeffsu-claude-code-nondev-tutorial]] — Claude Code(subagents)로 Claude Chat 설정 이전+독립작업/맥락작업 구분 배정+로컬 파일 영속화를 활용해 비개발자의 Code 탭 활용을 수행 → 터미널 없이 핵심 기능 사용 가능(정량 성과 미확인) (일화)
 

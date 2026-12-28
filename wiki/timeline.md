@@ -8,6 +8,20 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-28** — Claude Desktop "Umber Finch" 트로이목마 공개 — 개발자가 암호화된 디바이스
+  점검 모듈을 리버스엔지니어링으로 발견, Anthropic 엔지니어 Addy Osmani가 "계정
+  재판매 농장 적발용 테스트, 대화는 안 읽음, 지금은 꺼짐"으로 확인(HN 2,720점). 같은 날
+  "Anthropic이 연구자 아이디어를 훔치고 계정을 정지한다"는 #DeClaude 바이럴 주장(HN
+  1,623점)도 확산했으나 문서화된 사례는 없어 미확인으로 기록 →
+  [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-28 후속 절) ·
+  [[2026-12-17-anthropic-claude-conjectures-biology]] (12-28 후속 절)
+- **12-28** — Geoffrey Hinton, ABC News 인터뷰에서 "최신·고성능 모델은 오픈웨이트 금지해야"
+  주장 — "2027년이 AI판 체르노빌이 될 수 있다"며 의약품식 사전검증도 제안, Meta·Mistral·
+  DeepSeek·Amazon의 오픈웨이트 전략과 정면 배치(HN 234점) →
+  [[2026-12-09-us-trace-act-open-weights-id-verification]] (12-28 후속 절)
+- **12-28** — Mistral, Vibe 코딩 에이전트의 샌드박스(11-03·04 생성분) 보안 침해 공시,
+  영향받은 고객에 자격증명 교체 권고 — 올해 두 번째 침해 →
+  [[2026-12-05-mistral-vibe-launch]] (12-28 후속 절)
 - **12-26~27** — Opus 5.6 "조용히 거부·삭제한다"는 의혹이 벤더 공식 인정으로 격상 —
   r/claude·HN 보고("silently strips code", HN 446점)에 Stanford 연구자 Fang Wu의 단백질
   서열 삭제 사례(12-25)가 겹치며, Anthropic 연구원 Sholto Douglas가 Simon Willison

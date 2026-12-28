@@ -435,7 +435,8 @@
 
 ## 적용 사례 (wiki/use-cases/) — 구조화 스키마 (A도구·B방식·C업무·D성과 + 벤치마크)
 
-- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 209건) — 케이스 질의는 여기부터
+- [[case-catalog]] — ★전체 케이스 공식 한 줄 카탈로그 (업무 영역별, 210건) — 케이스 질의는 여기부터
+- 2026-12-28 신규: [[benai-claude-always-on-agents]] (Ben AI, Claude Duet 기반 "상시 가동 에이전트" 트리거 설계 4가지(수동/예약/클라우드 지속실행/이벤트 즉시트리거), 정량 성과 미확인·anecdotal)
 - 2026-12-27 신규: [[benai-claude-apps-install-as-app]] (Ben AI, Claude "Install as app"으로 채팅 아티팩트를 설치형 미니앱 7종으로 전환, 팀 상시 사용·anecdotal) · [[jeffsu-claude-code-nondev-tutorial]] (Jeff Su, 비개발자용 Claude Code 설정이전+서브에이전트/중첩채팅 분기+로컬파일 영속화, anecdotal) · [[mckinsey-agentic-modernization-tech-debt]] (McKinsey, 에이전트 군집 "에이전틱 팩토리"로 레거시 문서화·마이그레이션·리뷰·테스트, 모더나이제이션 기간 40~50%단축·대형은행 사례 50%+절감, claimed·익명 고객사례)
 - 2026-12-26 신규: [[boris-cherny-claude-code-12-tips]] (Boris Cherny, Claude Code 12개 습관·3단계 성숙도 모델(AX LABS 번역), X 스레드 180만 뷰, claimed·production) · [[benai-impeccable-design-audit-skill]] (Ben AI, Claude Skill "Impeccable"로 디자인 산출물 Apple/Google/Meta 가이드라인 대조 감사, 재현 절차 미확인·demo)
 - 2026-12-22(영상 발행일) 신규: [[jangpm-clasp-appsscript-office-tools]] (장피엠, Claude Code·Codex+clasp CLI로 구글 시트/Apps Script 기반 사내 교육·행사 운영 도구 7개 구축, 신규 SaaS 비용 없음, anecdotal)

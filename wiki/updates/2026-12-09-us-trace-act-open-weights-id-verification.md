@@ -68,9 +68,30 @@ Anthropic 연구제한(#DeClaude)·SB27·RAISE Act와의 직접적 연결은 본
 "오픈웨이트 모델 접근을 얼마나 규제할 것인가"라는 동일한 축 위에 있는 별도 로비
 트랙으로 읽을 수 있다.
 
+## 후속 (2026-12-28) — Geoffrey Hinton, 반대편에서 "오픈웨이트 자체를 금지해야" 주장
+
+같은 축(오픈웨이트 규제 찬반) 위에서, 12-24 후속의 오픈소스 진영 로비 연합과 정반대
+입장이 ABC News 인터뷰를 통해 제기됐다. "AI 대부" Geoffrey Hinton이 **"최신·고성능
+모델은 가중치를 공개하면 안 된다"**고 주장 — 누구나 내려받아 추가 학습시킬 수 있어
+악의적 활용 위험이 크다는 논리다. 가중치를 핵분열 물질에 비유하며("아무도 웹에
+올리지 않는다"), 처음부터 강력한 모델을 학습시키는 비용(수억 달러 이상) 자체가
+현재의 주요 안전장치이고 가중치를 비공개로 두면 이 비용 장벽이 유지된다고 봤다.
+의약품처럼 사전 검증 의무화도 함께 제안했고, "2027년이 AI판 체르노빌이 될 수 있으며
+그런 사고가 나야 정치권이 움직일 것"이라는 비관적 전망도 밝혔다. 다만 코드를 읽고
+결함을 찾을 수 있는 "오픈소스 소프트웨어" 자체에는 반대하지 않는다고 선을 그어 —
+**금지 대상은 최신·고성능 모델의 가중치에 한정**된다. Meta·Mistral·DeepSeek·(최근)
+Amazon의 오픈웨이트 전략과 정면으로 배치되는 입장이다.
+
+**읽는 법**: TRACE Act·Open Intelligence Foundation 로비(12-16·12-24 후속)가 "신원 확인
+정도로 절충하자"는 입장이라면, Hinton은 "강력한 모델은 애초에 공개 자체를 하지 말아야
+한다"는 더 급진적인 반대쪽 극단이다. 같은 주 Anthropic의 #DeClaude 신뢰 위기
+([[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 참조)와 겹쳐 읽으면, "폐쇄형
+벤더의 신뢰 문제"와 "오픈웨이트의 안전 문제"가 동시에 도마에 오른 한 주였다는 뜻이다.
+
 ## 출처
 
 - [Latent Space AINews — TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)
 - [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) · [HN(331점)](https://news.ycombinator.com/item?id=50862859)
 - 12-16 후속: [Open Intelligence Foundation — Protect Open Models](https://openintelligence.foundation/protect-open-models/) · [HN(1,218점)](https://news.ycombinator.com/item?id=50913048)
 - 12-24 후속: [Semafor — Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)(HN 653점) · raw: [[raw/2026-12/trace-act-coalition-washington-fight]]
+- 12-28 후속: [TheNextWeb — Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) · [letsdatascience — Geoffrey Hinton Calls for Open-Weights Ban and Drug-Style AI Testing](https://letsdatascience.com/news/geoffrey-hinton-calls-for-open-weights-ban-and-drug-style-ai-392caa01)(HN 234점), raw: [[raw/2026-12/hinton-open-weights-ban-chernobyl]]

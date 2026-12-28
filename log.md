@@ -5015,3 +5015,18 @@ Udemy 주간 점검 필요 (월요일 스캔).
 
 ⚠️ PR 머지 실패 — 수동 머지 필요: `scan/2026-12-16` (gh 권한 거부로 이번 세션도
 `gh pr create` 실패, commit/push는 정상 완료. 이월 통합 브랜치 상태 지속).
+
+## [2026-12-29] scan | 항목 약 40건 스크리닝, 반영 5건(신규 use-case 1건, 기존 페이지 후속 갱신 4건)
+
+Claude Desktop "Umber Finch" 트로이목마 공개(Anthropic 엔지니어 Addy Osmani 공식 확인,
+HN 2,720점) + 같은 날 "연구 탈취" 바이럴 의혹(미확인, HN 1,623점) →
+[[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]·[[2026-12-17-anthropic-claude-conjectures-biology]]
+후속 반영. Geoffrey Hinton "오픈웨이트 금지해야" 주장 → [[2026-12-09-us-trace-act-open-weights-id-verification]]
+후속. Mistral Vibe 샌드박스 보안 침해(11-03·04분, 자격증명 교체 권고) →
+[[2026-12-05-mistral-vibe-launch]] 후속. 신규 use-case [[benai-claude-always-on-agents]]
+(Claude Duet 기반 "상시 가동 에이전트" 트리거 설계 4가지). 빅 뉴스에 NVIDIA NOCA(권한분리
+컴퓨터사용에이전트, OSWorld 90.8%) 연구 노트 추가(별도 페이지 없음). Reddit RSS는 여전히
+죽어 있어(12-16부터 2주째) HN Algolia로 커뮤니티 화제 수집. 도구 실사용 평가는 SEO형
+비교 사이트만 확인돼 "해당 없음"으로 기록. Boris Cherny 12-tips(AX LABS 12-25 게시)는
+이미 [[boris-cherny-claude-code-12-tips]]로 반영돼 있어 중복 생성 안 함. 뉴스레터:
+newsletter/2026-12-29.md
