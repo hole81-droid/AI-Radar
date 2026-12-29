@@ -89,6 +89,7 @@ Gemini 3.5 Pro가 세 차례 연기됐던 전례에 비춰 이례적으로 구�
 
 ## 관련 업데이트
 
+- [[2026-12-29-google-gemini-source-code-breach]] — 크리스마스 연휴 중 테스트 환경 침입으로 Gemini 4 Hydrogen·Carbon 소스코드 유출, 고객·학습 데이터는 무관 (high)
 - [[2026-12-18-google-gemini-helium-launch]] — 효율형 모델 Gemini Helium 출시, 신설 Gemini Agent의 기본 모델 (medium)
 - [[2026-10-08-google-gemini-universal-agent-launch]] — "Gemini at Work 2026"에서 채팅·업무위임·코딩을 통합한 유니버설 에이전트 공개, Gemini Code Assist 유료판은 단종(Antigravity로 이관) (high)
 - [[2026-10-08-trump-genesis-mission-compute-pledges]] — Genesis Mission 확장에 Google $150M 공약(Nvidia·AMD·OpenAI·Anthropic 등과 공동) (medium)

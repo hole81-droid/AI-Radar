@@ -31,6 +31,7 @@ uses: [course, ax]
 - [[benai-claude-skills-reverse-engineer-rea]] — Claude Skills(skills, REA 기법)로 베스트·워스트 사례 12건만 제공해 뉴스레터 스킬을 예시 기반으로 역설계·재구축 → 수작업 지시문 없이 3단계로 재구축 성공, 정량 수치 미확인 (일화)
 - [[benai-claude-design-anti-ai-slop-tips]] — Claude(skills)로 기본 스타일 차단+디자인 시스템 선구축+디자인 캔버스/트윅 패널/커넥터를 활용해 랜딩페이지·슬라이드·소셜포스트의 "제네릭 AI 느낌" 제거를 수행 → 19개 기법 공개(정량 수치 미확인, 일화)
 - [[benai-impeccable-design-audit-skill]] — Claude Skill "Impeccable"(skills)로 Apple·Google·Meta 가이드라인 대조 감사를 활용해 웹사이트·대시보드·슬라이드의 "AI 티" 제거를 수행 → 무료 배포(재현 절차 미확인, 일화)
+- [[simon-willison-ai-video-editing-advent-calendar]] — Claude Opus 5.6·GPT-6.3 Astra(cli-pipeline, ffmpeg)를 활용해 스크린레코딩 15~20분을 5~10분 데모로 편집하는 작업을 수행 → 25편 중 마지막 몇 편은 전량 AI 편집, 사람 수준 이상 (실측)
 
 ## 리서치 (research)
 

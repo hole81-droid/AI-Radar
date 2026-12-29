@@ -5030,3 +5030,21 @@ HN 2,720점) + 같은 날 "연구 탈취" 바이럴 의혹(미확인, HN 1,623�
 비교 사이트만 확인돼 "해당 없음"으로 기록. Boris Cherny 12-tips(AX LABS 12-25 게시)는
 이미 [[boris-cherny-claude-code-12-tips]]로 반영돼 있어 중복 생성 안 함. 뉴스레터:
 newsletter/2026-12-29.md
+
+## [2026-12-30] scan | 항목 약 30건 스크리닝, 반영 4건(신규 update 1건, 신규 use-case 1건, 기존 페이지 후속 갱신 2건)
+
+Google 소스코드 유출(크리스마스 연휴 중 테스트 환경 해킹, Gemini 4 Hydrogen·Carbon
+코드 — 가중치 아님, 고객·학습데이터 무관)을 신규 update
+[[2026-12-29-google-gemini-source-code-breach]]로 반영 + [[gemini]]·[[google]]·
+[[timeline]] 교차링크. Anthropic "Umber Finch" 테스트 종료·삭제 공식 확인(10% 미만
+계정, 136개 필드 수집·대화는 미수집)을 [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]
+12-29 후속 절로 추가. 신규 use-case [[simon-willison-ai-video-editing-advent-calendar]]
+(Simon Willison, Claude Opus 5.6·GPT-6.3 Astra+ffmpeg로 영상 25편 편집 자동화, 한 달
+롱러닝 대화로 편집기준 학습·measured) 추가 + case-catalog 갱신. Papers with Code
+트렌딩의 "Freehand" 하네스 벤치마크는 이미 [[loop-engineering]]에 반영돼 있어 중복
+생성 안 함. HBR·Sloan·Wharton·McKinsey·EdSurge·Substack(One Useful Thing·Exponential
+View) RSS 확인 — 오늘 화제성 기준 통과하는 신규 글 없음(대부분 "올해 결산"류 또는
+AI 무관). HN karpathy/Andrew Ng 쿼리 신규 없음(기존 Karpathy 게시물 삭제 건 재확인뿐).
+AI Frontier Korea·조코딩 모두 12-27·12-28 이후 신규 업로드 미확인 — 중복 게재 방지
+위해 YouTube 픽에서 생략 명시. 도구 실사용 평가는 오늘도 기준 충족 글 못 찾아
+"해당 없음"으로 기록. 뉴스레터: newsletter/2026-12-30.md

@@ -8,6 +8,12 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-29** — Google, 크리스마스 연휴(12-24~25) 중 직원 자격증명 취약점으로 클라우드 테스트
+  환경이 침입당해 Gemini 4 Hydrogen·Carbon 소스코드(가중치 아님) 유출 확인 — 고객·학습
+  데이터·다른 모델은 무관, Alphabet 주가 -1.6% → [[2026-12-29-google-gemini-source-code-breach]]
+- **12-29** — Anthropic, "Umber Finch" 테스트 종료·코드 제거·수집 데이터 삭제 공식 확인 —
+  10% 미만 Desktop 계정 대상, 수집 136개 필드(대화·입력 내용은 미수집)였다고 구체화 →
+  [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-29 후속 절)
 - **12-28** — Claude Desktop "Umber Finch" 트로이목마 공개 — 개발자가 암호화된 디바이스
   점검 모듈을 리버스엔지니어링으로 발견, Anthropic 엔지니어 Addy Osmani가 "계정
   재판매 농장 적발용 테스트, 대화는 안 읽음, 지금은 꺼짐"으로 확인(HN 2,720점). 같은 날

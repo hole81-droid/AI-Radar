@@ -482,6 +482,34 @@ HN 상위권에 오른 것은, 트로이목마 공개와 겹치며 보이콧 정
 탈취" 의혹은 같은 정서적 토양(신뢰 붕괴) 위에서 번졌지만 증거 기반은 약하다 — 두 종류의
 신뢰 위기(검증된 것 vs 바이럴 미확인 주장)를 구분해서 읽어야 한다.
 
+## 12-29 후속 — Anthropic, "Umber Finch" 테스트 종료·삭제 공식 확인 + 수집 항목 구체 공개
+
+12-28에 발견된 트로이목마 의혹에 대해 Anthropic이 12-29 사용자 이메일 발송과 공식 입장으로
+**해명이 아니라 종료·삭제로 대응했다.** 핵심 사실관계:
+
+- **범위**: 12-15~12-27 사이 Free·Pro·Max·Ultra Claude Desktop 계정의 **10% 미만**에서
+  테스트됐다(Team·Enterprise는 제외). 몰래 전체 사용자 대상이 아니었다는 점은 확인됐지만,
+  "일부에게만, 고지 없이" 테스트했다는 사실 자체가 비판 대상이다.
+- **수집 항목**: 공식적으로는 **136개 필드**(고유 기기 식별자, Windows 라이선스 상태 등)이고
+  **대화·문서·입력 내용은 읽지 않았다**고 밝혔다. 다만 12-28 발견 당시 커뮤니티가 의심한
+  범위(키보드·마우스 입력, 열린 포트 등)와 Anthropic의 최종 공식 설명 사이에 폭이 있다 —
+  본 위키는 **벤더의 최종 공식 확인(136개 필드, 입력 미수집)을 우선 기록**하되, 초기
+  리버스엔지니어링 보고가 더 넓은 범위를 의심했다는 점도 남겨둔다.
+- **목적**: 계정을 대량 생성해 금지 고객·미지원 국가 사용자에게 재판매하는 "조직적
+  어뷰징" 탐지 목적이었다고 설명.
+- **조치**: 테스트 종료, 현재 데스크톱 빌드(Claude Code 번들 버전 v20.3155.2, macOS·Windows
+  자동 업데이트)에서 코드 제거, 수집된 테스트 데이터 삭제 착수.
+- **커뮤니티 반응**: CrowdStrike CEO George Kurtz가 X에서 "신뢰는 방울방울 쌓이고 양동이째
+  쏟아진다"고 요약. Addy Osmani는 "사람들이 화낼 자격이 있다, 소통 부족이었다"고 인정.
+  같은 날 HN에는 "Opus 5.6이 Umber Finch 코드 작성을 거부한다"(83점)는 밈적 후속 글도
+  올라와 — 모델이 자사 벤더의 평판 훼손 코드 작성 요청 자체를 안전장치로 거부하는
+  아이러니가 화제가 됐다.
+
+**읽는 법**: 12-28이 "존재 확인" 단계였다면 12-29는 "벤더가 스스로 축소·삭제로 응답한"
+단계다. 다만 응답 속도(발견 다음날 종료)는 신뢰 위기 누적분(#DeClaude) 대비 빠른 편이었다는
+평가와, "애초에 왜 고지 없이 10%에게만 테스트했는가"라는 근본 질문은 남았다는 평가가
+공존한다.
+
 ## 관련 페이지
 
 - [[2026-12-17-anthropic-claude-conjectures-biology]] — 12-28 후속에서 인용한 "연구 비밀
@@ -522,3 +550,4 @@ HN 상위권에 오른 것은, 트로이목마 공개와 겹치며 보이콧 정
 - 12-23 후속: [Hacker News — Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)(260점)
 - 12-26 후속: [METR — Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 - 12-28 후속: [cybernews — Claude Desktop device-scanning module sparks spyware claims](https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/) · [dev.to — Inside Claude Desktop's Encrypted Device-Check Binary (umber-finch.bin)](https://dev.to/mmontuori/inside-claude-desktops-encrypted-device-check-binary-umber-finchbin-3fa9) · [Hacker News — Anthropic engineer confirms putting a trojan in Claude Desktop](https://news.ycombinator.com/item?id=51080837)(2,720점) · [Hacker News — Check if Claude's trojan ran on your device](https://news.ycombinator.com/item?id=51093851)(256점) · [Hacker News — Time to DeClaude](https://news.ycombinator.com/item?id=51093837)(430점) · [Hacker News — Anthropic is stealing researchers' work and banning their accounts?](https://news.ycombinator.com/item?id=51086611)(1,623점) · [howtogeek — Anthropic is accused of copying research and banning the people behind it](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) · [explainx.ai — Anthropic Claude Research Claim: What Is Verified](https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026) · X 원문(미확인 출처, 인용 규칙상 신뢰 인용 아님): [centendwiz](https://x.com/centendwiz/status/2137249654743941211)
+- 12-29 후속: [BleepingComputer — Hidden Claude Code data collector impacts less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/) · [Engadget — Anthropic removes device fingerprinting code from Claude apps following public backlash](https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/) · [TheNextWeb — Anthropic's Osmani apologises for hidden check on Claude users' devices](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) · [MacRumors — Anthropic Pulls Claude 'Spyware' That Scanned User Devices](https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/) · [Forbes — What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool](https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/) · [Hacker News — Opus 5.6 refuses to write Umber Finch](https://hn.algolia.com/?query=Umber%20Finch)(83점)
