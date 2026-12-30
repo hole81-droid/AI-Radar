@@ -8,6 +8,13 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-30** — NYT 보도: SpaceX 엔지니어들이 1년 넘게 Claude 출력으로 Grok을 몰래 학습 —
+  Anthropic 경영진 문제 제기 후 접근 차단, 이후 개인 계정·제3자 서비스 우회 시도 포착.
+  같은 회사가 "가해자"(Umber Finch)와 "피해자"(이번 건) 양쪽 구도에 동시에 놓임 →
+  [[2026-12-30-spacex-anthropic-claude-distillation-grok]]
+- **12-30** — Anthropic, Claude Mythos가 AMD MI355X 칩 이식을 약 3일 만에 완료(과거
+  최대 12개월) 공개 — 단 범위는 prefill 단계 한정, Nvidia CUDA 독점 구도 논쟁에 불을
+  붙임 → [[2026-09-17-anthropic-claude-self-directed-rd-26-percent]] (12-30 후속 절)
 - **12-29** — Google, 크리스마스 연휴(12-24~25) 중 직원 자격증명 취약점으로 클라우드 테스트
   환경이 침입당해 Gemini 4 Hydrogen·Carbon 소스코드(가중치 아님) 유출 확인 — 고객·학습
   데이터·다른 모델은 무관, Alphabet 주가 -1.6% → [[2026-12-29-google-gemini-source-code-breach]]

@@ -69,6 +69,18 @@ Claude가 라이브 아티팩트로 만든 뒤, Claude 데스크톱 앱(Mac·Win
   4. 조직 차원 배포 전에는 관리자 설정에서 기능이 켜져 있는지, 신뢰 게이트가 의도대로
      동작하는지 먼저 확인
 
+## 12-30 후속 — "Inbox Manager" 단독 딥다이브: 긴급도 분류 + 내 말투로 답장 초안
+
+Ben AI가 위 7종 중 **Inbox Manager**만 따로 떼어 별도 영상으로 공개했다("I built a Claude
+app that only shows urgent emails", 2026-12-30). 기존 소개 영상이 7개 앱을 훑기만 했다면,
+이번엔 메일 앱 하나의 구체적 동작 방식을 설명한다.
+
+- **기능**: Gmail 연동. 사용자가 정한 규칙으로 받은편지함을 긴급도순으로 재정렬하고,
+  **과거에 보낸 메일(사용자의 말투)을 학습해 답장 초안을 자동 작성**한다.
+- **읽는 법**: "Install as app"이 단순 설치 메커니즘 소개에서, 반복 업무(메일 트리아지)를
+  겨냥한 구체적 제품으로 좁혀지는 사례 — 아티팩트 하나가 범용 데모에서 특정 업무용
+  도구로 구체화되는 과정을 보여준다.
+
 ## 강의·AX 활용 포인트
 
 - **course**: "아티팩트"와 "설치형 앱"의 차이(일회성 산출물 vs 영속적 재사용 도구)를
@@ -82,3 +94,4 @@ Claude가 라이브 아티팩트로 만든 뒤, Claude 데스크톱 앱(Mac·Win
 - [Anthropic — Install as app 공식 변경로그](https://claude.com/changelog/install-claude-artifacts-as-apps) (2026-11-24)
 - [Ben AI — "Claude can now turn any chat into a real app"](https://www.youtube.com/shorts/m2j3AWiz-58) (2026-12-26)
 - [Ben AI — "7 free Claude apps my team uses every day"](https://www.youtube.com/shorts/S9sSdh7z_fQ) (2026-12-26)
+- [Ben AI — "I built a Claude app that only shows urgent emails"](https://www.youtube.com/watch?v=YXKpXdTe_zg) (2026-12-30)

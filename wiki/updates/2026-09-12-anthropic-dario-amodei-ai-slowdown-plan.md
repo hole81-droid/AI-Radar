@@ -510,8 +510,24 @@ HN 상위권에 오른 것은, 트로이목마 공개와 겹치며 보이콧 정
 평가와, "애초에 왜 고지 없이 10%에게만 테스트했는가"라는 근본 질문은 남았다는 평가가
 공존한다.
 
+## 12-30 후속 — 반발 물량 계속 누적 + 정반대 구도의 새 사건(피해자 위치)
+
+12-28~29의 "Umber Finch" 종료 발표 이후에도 HN 반발 물량은 가라앉지 않았다. 12-30
+기준 48시간 내 포인트 상위권에 "Why Anthropic is a bad company"(772점) · "Anthropic
+removes Claude feature that silently scanned your devices"(661점) · "Anthropic has lost
+the plot"(198점) · "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About
+Anthropic"(61점, 상위 10건 중 6건이 Anthropic·Claude 관련이라는 메타 관찰) 등이 동시에
+걸렸다 — 개별 신규 사실이라기보다 12-28·12-29 사건에 대한 반응이 계속 재생산되는
+양상이다.
+
+같은 날(12-30) 정반대 구도의 사건도 보도됐다 — [[2026-12-30-spacex-anthropic-claude-distillation-grok]]
+참조. SpaceX가 1년 넘게 Claude 출력으로 Grok을 몰래 학습시켰다는 NYT 보도로, 이번엔
+**Anthropic이 가해자가 아니라 피해자**로 그려진다. 같은 회사를 둘러싼 "사용자 대상
+신뢰 위기"와 "경쟁사 대상 피해자 서사"가 같은 주에 공존하는 것이 특징이다.
+
 ## 관련 페이지
 
+- [[2026-12-30-spacex-anthropic-claude-distillation-grok]] — 12-30 후속: 정반대 구도(피해자)의 새 사건
 - [[2026-12-17-anthropic-claude-conjectures-biology]] — 12-28 후속에서 인용한 "연구 비밀
   유지 포기" 그랜트 약관의 출처 페이지 (12-28 후속 절 추가)
 - [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Opus 5.6 "조용히 거부·삭제한다"는

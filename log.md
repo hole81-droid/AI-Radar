@@ -5048,3 +5048,43 @@ AI 무관). HN karpathy/Andrew Ng 쿼리 신규 없음(기존 Karpathy 게시물
 AI Frontier Korea·조코딩 모두 12-27·12-28 이후 신규 업로드 미확인 — 중복 게재 방지
 위해 YouTube 픽에서 생략 명시. 도구 실사용 평가는 오늘도 기준 충족 글 못 찾아
 "해당 없음"으로 기록. 뉴스레터: newsletter/2026-12-30.md
+
+## [2026-12-31] scan | 항목 약 35건 스크리닝, 반영 6건(신규 update 1건, 기존 페이지 후속 갱신 5건)
+
+HN front_page·키워드 쿼리에서 "SpaceX가 1년 넘게 Claude 출력으로 Grok을 몰래
+학습시켰다"는 NYT 보도(Reuters·Forbes 등 2차 확인, distillation 의혹 + 접근 차단 후
+개인계정·Blackbox AI 우회 시도)를 포착해 신규 update
+[[2026-12-30-spacex-anthropic-claude-distillation-grok]]으로 반영 — 최근 두 달
+Anthropic이 사용자 대상 신뢰 위기(Umber Finch 등)의 가해자로 몰려온 것과 정반대로
+이번엔 경쟁사에게 모델 출력을 도용당한 피해자 구도라 [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]·
+[[players/anthropic]]·timeline에 교차링크. 같은 날 공개된 "Claude Mythos가 AMD
+MI355X 칩 이식을 3일 만에"(원래 12개월) 소식은 prefill 단계 한정이라는 제한을 명시해
+[[2026-09-17-anthropic-claude-self-directed-rd-26-percent]] 후속 절로 반영. Google
+소스코드 유출 건은 전 OpenAI 이사 Helen Toner의 "발표가 모호하다" 비판(Simon
+Willison 인용, 1차 발언 대조)을 [[2026-12-29-google-gemini-source-code-breach]]
+후속 절로 추가. Ben AI 12-30 영상("Inbox Manager" 딥다이브 — 긴급도순 메일함 정리 +
+내 말투로 답장 초안)은 신규 use-case 대신 기존 [[benai-claude-apps-install-as-app]]에
+후속 절로 통합(동일 메커니즘의 심화 사례). OpenAI Skydive는 12-18 Windows 확장 +
+Simon Willison의 12-30 실사용 후기(Bambu Studio 음성 3D프린팅, "가장 아이언맨스러운
+경험")를 [[2026-12-14-openai-skydive-computer-use-agent]] 후속 절로 반영 — 오늘의
+"도구 실사용 평가" 섹션을 이 항목으로 충족. [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에는
+12-30 HN 반발 물량 지속("Why Anthropic is a bad company" 772점 등) 후속 절도 추가.
+
+교차 확인 후 미반영: AX LABS 블로그는 12-25(Boris Cherny) 이후 신규 게시물 없음 ·
+Simon Willison·Latent Space RSS는 위 두 건 외 신규 페이지화 대상 없음(Latent Space
+"[AINews] AI Engineer Europe" 분기 결산은 기존 사건 재정리 위주라 미반영) ·
+Lilian Weng(07-04)·Addy Osmani(08-31) 모두 장기 정체 지속 · Karpathy 블로그 RSS
+여전히 404, GitHub 저장소 신규 없음 · HN Algolia karpathy/Andrew Ng 쿼리 신규 히트
+없음 · Josh Bersin(12-27)·Harvard Business Impact(12-14)·McKinsey Insights RSS(최신
+12-28, Talent 계열 무관)·MIT Sloan(11-24)·Knowledge at Wharton(12-18, 의료 주제라
+AX 핵심과 거리)·EdSurge·Class Central 전부 신규 AI 역량육성/경영 관련 화제성 신호
+없음(대부분 "2026년 결산"류이거나 참고 ③ 범주) · Papers with Code trending·HF daily
+papers 확인했으나 오늘 채택할 만한 재현 가능 에이전트 논문 없음 · Reddit RSS는
+오늘도 `<title>Not Found</title>`(12-16부터 16일째 동일 증상) — HN Algolia로 대체 ·
+장피엠(12-22)·GPTers(09-03)·kooky0ai(10-28)·Liam Ottley(12-18)·Jeff Su(12-22)·Dan
+Martell 신규 영상 2건은 AI 도구와 무관한 일반 생산성/뉴스 주제라 YouTube 픽 제외 ·
+조코딩의 Boris Cherny 12-tips 소개 영상은 12-25 AX LABS 글과 동일 소재라 중복 생략.
+
+newsletter/2026-12-31.md·index.md·timeline.md·wiki/players/anthropic.md 갱신,
+raw/2026-12/ 2건 신규 저장(spacex-anthropic-claude-distillation-grok,
+anthropic-amd-mi355x-chip-port).

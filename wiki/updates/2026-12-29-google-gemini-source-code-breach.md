@@ -43,9 +43,24 @@ Claude Desktop 숨겨진 디바이스 점검 모듈("Umber Finch") 공개·철�
 사건이다. "테스트 환경이 뚫렸다"는 설명은 안심 포인트이자 동시에 "애초에 왜 테스트
 환경 자격증명이 소스코드 접근권으로 이어졌는가"라는 질문을 남긴다.
 
+## 12-30 후속 — Helen Toner(전 OpenAI 이사), "발표가 모호해 가중치 유출처럼 들린다" 비판
+
+전 OpenAI 이사회 멤버이자 AI 거버넌스 연구자 Helen Toner가 2026-12-30 자신의 X
+게시물에서 Google의 발표문을 "답답할 만큼 모호하다(frustratingly vague)"고 비판했다
+— "모델 가중치가 유출되지 **않았다면** 그 사실을 즉시 명확히 밝혀야 한다. 현재 발표는
+가중치까지 탈취됐을 수 있다는 인상을 준다. 그렇다면 주요 AI 기업에서 벌어진 첫 사례일
+것"이라는 취지다. Simon Willison이 2026-12-30 블로그에서 이 발언을 인용해 포착했다
+(X 원문 링크 직접 첨부, 본 위키의 인물 인용 규칙상 본인 발행 1차 발언으로 인정).
+
+**읽는 법**: 본문의 "가중치가 아니라 코드"라는 Google의 구분이 이번 사건의 심각도를
+가른다고 평가했는데, Toner의 비판은 정확히 이 지점을 겨냥한다 — **그 구분 자체를
+Google이 명확히 밝히지 않았다**는 것. 사건 자체의 사실관계(코드만 유출, 가중치는
+무관)는 변함없지만, 벤더의 공시 방식이 신뢰도를 갈랐다는 평가가 추가됐다.
+
 ## 출처
 
 - [CNBC — Google says attacker stole code of Gemini AI models in cyber breach](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html)
 - [The Hacker News — Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 - [TheNextWeb — Google says an attacker stole code from two Gemini AI models](https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach)
 - [ppc.land — Google had a Christmas break-in. Code for two Gemini models was copied](https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/)
+- 12-30 후속: [Simon Willison — Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) · [Google — Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)

@@ -576,7 +576,8 @@ Generate Biomedicines CAR-T 설계 길이 70%↓·수용체 10배. 선천성 근
   [[2026-12-18-anthropic-rattle-verified-language]] ·
   [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] ·
   [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]] ·
-  [[yc-claude-code-internal-transformation]]
+  [[yc-claude-code-internal-transformation]] ·
+  [[2026-12-30-spacex-anthropic-claude-distillation-grok]]
 
 **12/20 — Nvidia·Musk, 12-18 외부연구 제한 발표에 공개 반발**: 투자자이자
 칩 공급사인 Nvidia가 공식 X 계정으로 "연구를 제한하려는 시도가 당혹스럽다"는
@@ -616,6 +617,14 @@ LeCun 재비판, HN 상위권에 "Max 구독 해지"(1,239점)·"GitHub 기록 �
 #DeClaude 주장(HN 1,623점)도 바이럴됐으나 문서화된 사례는 없어 미확인으로 기록.
 → [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-28 후속 절) ·
 [[2026-12-17-anthropic-claude-conjectures-biology]] (12-28 후속 절)
+
+**12/30 — NYT 보도: SpaceX가 1년 넘게 Claude 출력으로 Grok을 몰래 학습**: 전·현직
+SpaceX 직원 인터뷰 기반 보도로, 이번엔 Anthropic이 가해자가 아니라 **경쟁사(xAI/Grok)에게
+모델 출력을 무단 도용당한 피해자**로 그려진다. Anthropic 경영진 문제 제기 후 접근 차단,
+이후 개인 계정·제3자 서비스로 우회 시도까지 포착됨. 같은 날 Claude Mythos가 AMD
+MI355X 칩 이식을 3일 만에 끝냈다는 발표도 있었다(단 범위는 prefill 단계 한정).
+→ [[2026-12-30-spacex-anthropic-claude-distillation-grok]] ·
+[[2026-09-17-anthropic-claude-self-directed-rd-26-percent]] (12-30 후속 절)
 
 ## 출처
 

@@ -47,6 +47,27 @@ Anthropic이 2026-09-17(목) 블로그 게시물을 통해 **Claude가 자기 �
 - **강의**: "재귀적 자기개선(recursive self-improvement)"이라는 추상 개념을 실측 수치
   곡선(1%→26%, 6개월)으로 설명할 수 있는 첫 사례.
 
+## 12-30 후속 — "Claude Mythos가 AMD 칩 이식을 3일 만에" 공개, 단 범위는 제한적
+
+Anthropic이 2026-12-30 자사 에이전트 시스템 **Claude Mythos**가 Claude를 AMD MI355X
+GPU로 이식하는 작업을 **약 3일 만에** 끝냈다고 공개했다. 실험 자체는 2026년 7월,
+엔지니어가 Mythos를 MI355X 하드웨어에 연결하고 "시작하라"고 지시한 뒤 소프트웨어
+이식·성능 튜닝 대부분을 최소한의 사람 개입으로 Mythos가 수행한 것이라고 설명했다.
+Anthropic은 이런 종류의 작업이 과거에는 엔지니어 팀이 **최대 12개월**을 들이던
+작업이라고 비교했다.
+
+**정직성 체크 — 과장 경계**: 이 실험은 AI 워크로드 전체가 아니라 **프롬프트 처리
+(prefill) 단계** 하나에 한정됐다. 즉 "Anthropic이 전체 인프라를 AMD로 3일 만에
+옮길 수 있다"는 뜻이 아니라, 특정 연산 단계의 이식이 그만큼 빨랐다는 것— 동등한
+성능·안정성·운영비용을 유지하며 전체 인프라를 옮기는 것과는 다른 주장이다.
+
+**읽는 법**: 09-17 본문의 "Claude가 R&D의 26%를 주도"라는 추상적 수치에, 이번엔
+**구체적 산업 사례**(칩 포팅)가 더해졌다 — 동시에 Nvidia의 CUDA 생태계 독점(이른바
+"CUDA moat")에 대한 업계 논의에도 불을 붙였다(Nvidia는 Anthropic의 투자자이자
+칩 공급사이기도 하다, [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] 12-20
+후속의 Nvidia·Anthropic 관계 참조). 다만 범위 제한을 명시하지 않은 2차 보도가 많아,
+"완전 이식 성공"으로 과장되지 않도록 원문의 "prefill 단계"라는 조건을 함께 읽어야 한다.
+
 ## 관련 페이지
 
 - [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 이 공개를 요구한 감속 계획의 원문
@@ -57,3 +78,4 @@ Anthropic이 2026-09-17(목) 블로그 게시물을 통해 **Claude가 자기 �
 - [Washington Post — Anthropic says its chatbot Claude is taking over the work of building its own successor](https://www.washingtonpost.com/technology/2026/09/17/anthropic-says-its-chatbot-claude-is-taking-over-work-building-its-own-successor/)
 - [Yahoo Finance — Anthropic says Claude now leads a quarter of work building its next AI models](https://finance.yahoo.com/news/anthropic-says-claude-now-leads-221019926.html)
 - [TechXplore — Anthropic says AI systems are moving toward building themselves](https://techxplore.com/news/2026-09-anthropic-ai.html)
+- 12-30 후속: [TokenPost — Anthropic Says Claude Mythos Ported Claude to AMD GPUs in About Three Days](https://www.tokenpost.com/news/technology/54508) · [cryptobriefing — Anthropic says Claude Mythos got Claude running on AMD GPUs in about three days](https://cryptobriefing.com/claude-mythos-amd-mi355x-three-days/)

@@ -55,8 +55,27 @@ API가 없는 구형 소프트웨어·사내 레거시 시스템에도 적용 �
   기준선으로 삼을 만하다. 단 Pro/Business Premium 한정 공개라 비용 대비 효과는
   실사용 후기가 쌓인 뒤 재평가 필요.
 
+## 12-18·12-30 후속 — Windows 확장 + Simon Willison 실사용("가장 아이언맨스러운 경험")
+
+2026-12-18 Skydive가 Windows ChatGPT 데스크톱 앱으로도 확장됐다. 같은 시기 프로모션으로
+ChatGPT Plus($20/월)·Business Standard 사용자는 2027-01-02까지 주 최대 1시간 무료 체험이
+가능했다(Mac·Windows 공통).
+
+구루 1차 채널 Simon Willison이 2026-12-30 블로그에서 직접 사용 후기를 남겼다 — macOS에서
+Skydive로 **Bambu Studio(3D 모델링 소프트웨어)를 음성으로 제어**, 간단한 3D 물체를
+말로 설명하자 Skydive가 모델을 만들어 **프린터로 직접 전송**했다고 밝히고, "지금까지
+경험한 것 중 가장 아이언맨 자비스(Jarvis)스러운 순간"이라고 평가했다. 다만 글 자체는
+짧은 소감 형태로, 구체적 프롬프트·소요 시간·실패 사례 등 재현에 필요한 세부는
+담지 않았다.
+
+**읽는 법**: 12-14 출시 발표의 "작업시간 5배 단축" 같은 벤치마크 수치가 처음으로,
+개발자 커뮤니티가 신뢰하는 1차 채널 인물의 **비업무용 실사용 사례**(3D 프린팅)로
+뒷받침됐다 — 컴퓨터 사용 에이전트가 "API 없는 레거시 소프트웨어 제어"라는 원래
+차별점을 실제로 보여준 사례로 읽을 수 있다.
+
 ## 출처
 
 - [VentureBeat — OpenAI unveils Skydive](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)
 - [9to5Mac — OpenAI launches Skydive](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/)
+- 12-18·12-30 후속: [letsdatascience — OpenAI Brings Skydive Voice Control to ChatGPT on Windows](https://letsdatascience.com/news/openai-brings-skydive-voice-control-to-chatgpt-on-windows-46d70c12) · [Simon Willison — Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
 - raw: [[raw/2026-12/openai-skydive-computer-use-agent]]
