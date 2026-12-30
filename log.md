@@ -5088,3 +5088,10 @@ Martell 신규 영상 2건은 AI 도구와 무관한 일반 생산성/뉴스 주
 newsletter/2026-12-31.md·index.md·timeline.md·wiki/players/anthropic.md 갱신,
 raw/2026-12/ 2건 신규 저장(spacex-anthropic-claude-distillation-grok,
 anthropic-amd-mi355x-chip-port).
+
+## [2026-12-31] log | PR 머지 실패 기록 (scan/2026-12-16, gh 권한 거부로 수동 머지 필요)
+
+⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-12-16. `gh pr create --fill` 시도 시
+이전 세션들과 동일하게 권한 승인 요구로 차단됨(2026-11-26부터 매 세션 재확인된 증상).
+오늘 스캔 커밋(377fdc0)은 `scan/2026-12-16` 브랜치에 정상 push 완료 — main에는
+아직 반영되지 않았으므로 GitHub 웹 UI에서 수동으로 PR 생성·머지 필요.
