@@ -81,6 +81,20 @@ app that only shows urgent emails", 2026-12-30). 기존 소개 영상이 7개 �
   겨냥한 구체적 제품으로 좁혀지는 사례 — 아티팩트 하나가 범용 데모에서 특정 업무용
   도구로 구체화되는 과정을 보여준다.
 
+## 12-29 후속 — "Writingly" 단독 딥다이브: Claude Haiku 기반 메뉴바 윤문 도구
+
+Ben AI가 7종 중 **Writingly**도 "Inbox Manager"(위 12-30 후속)와 같은 패턴으로 따로
+떼어 공개했다("Write better in any app with this free Claude app", 2026-12-29).
+
+- **기능**: 메뉴바 상주 앱. Mail·Slack·Chrome·Notes 등 **임의의 앱에서 텍스트를
+  선택**하면 윤문·동의어 찾기·문법 교정·단어 정의·요약을 수행한다.
+- **모델이 명시됨**: 이 시리즈에서 드물게 **Claude Haiku** 사용이 영상 설명에 직접
+  언급됐다 — 가벼운 텍스트 편집 작업에는 경량 모델을 쓴다는 설계 판단을 보여주는
+  사례라, 이 페이지의 "모델: 미확인" 필드를 Writingly 한정으로는 구체화할 수 있다.
+- **읽는 법**: "Install as app" 개요 → "Inbox Manager" 딥다이브 → "Writingly" 딥다이브로
+  이어지는 시리즈가, 아티팩트 하나하나를 범용 데모에서 특정 반복 업무용 도구로
+  구체화하는 같은 패턴을 반복하고 있다.
+
 ## 강의·AX 활용 포인트
 
 - **course**: "아티팩트"와 "설치형 앱"의 차이(일회성 산출물 vs 영속적 재사용 도구)를
@@ -95,3 +109,5 @@ app that only shows urgent emails", 2026-12-30). 기존 소개 영상이 7개 �
 - [Ben AI — "Claude can now turn any chat into a real app"](https://www.youtube.com/shorts/m2j3AWiz-58) (2026-12-26)
 - [Ben AI — "7 free Claude apps my team uses every day"](https://www.youtube.com/shorts/S9sSdh7z_fQ) (2026-12-26)
 - [Ben AI — "I built a Claude app that only shows urgent emails"](https://www.youtube.com/watch?v=YXKpXdTe_zg) (2026-12-30)
+- [Ben AI — "Write better in any app with this free Claude app"](https://www.youtube.com/shorts/_5bwhXjA2PI) (2026-12-29)
+- raw: [[raw/2027-01/benai-writingly-claude-haiku]]

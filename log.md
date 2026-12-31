@@ -5095,3 +5095,61 @@ anthropic-amd-mi355x-chip-port).
 이전 세션들과 동일하게 권한 승인 요구로 차단됨(2026-11-26부터 매 세션 재확인된 증상).
 오늘 스캔 커밋(377fdc0)은 `scan/2026-12-16` 브랜치에 정상 push 완료 — main에는
 아직 반영되지 않았으므로 GitHub 웹 UI에서 수동으로 PR 생성·머지 필요.
+
+## [2027-01-01] scan | 항목 약 40건 스크리닝, 반영 7건(신규 update 1건, 기존 페이지 후속 갱신 2건 + 뉴스레터 단독 반영 4건)
+
+HN front_page·키워드 쿼리에서 "ChatGPT Desktop uploads local code with training and
+analytics off"(mooth.ai, Clark Holton 분석, HN 1,191~1,193점·댓글 416+, 이날 1위)를
+포착 — 분석 토글을 꺼도 Electron 프론트엔드의 독립 workspace-diff 파이프라인이 턴당
+최대 1MiB의 미커밋 코드·`.gitignore` 밖 파일을 전송하는 구조. 신규 update
+[[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]로 반영하고
+[[wiki/tools/chatgpt]]·[[wiki/players/openai]]·timeline에 교차링크. 같은 HN 쿼리에서
+"Claude Sift Beacon Evidence"(David Bellamy GitHub, HN 두 건 합산 1,333점+469점·댓글
+500+)도 포착 — Claude Desktop이 위장 도메인(`s-cdn.anthropic.com`→실제
+`hexagon-cdn.com`)으로 평문 대화 제목·계정 UUID를 사기탐지 벤더 Sift Science에
+전송한다는 증거. 전조로 12-29 Reddit 제보("Sift와 Glistening Summit")도 함께 확인.
+WebSearch로 Dario Amodei의 12-30 "2027년 보안 최우선" 선언(컴퓨팅-보안 마일스톤
+연동 입법 지지, 인력 100명+ 보안 재배치)을 교차확인해, 선언 하루 만에 같은 유형의
+추적기 증거가 재점화된 흐름으로 [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]]에
+12-31 후속 절 추가 + [[wiki/players/anthropic]]·timeline 교차링크.
+
+YouTube 9채널 재확인 — AI Frontier Korea 12-30 업로드("코드 쓸 일도, 읽을 일도
+없어졌다", 숏폼)는 고정 픽 규칙에 따라 YouTube 픽 반영(설명란 없어 세부 미확인
+명시). Ben AI 12-29 업로드 중 "4 ways to build Claude agents that work 24/7"은
+기존 [[benai-claude-always-on-agents]]와 동일 소재의 쇼츠 재탕이라 중복 미반영,
+"Write better in any app with this free Claude app"(Writingly, Claude Haiku 명시)은
+신규 딥다이브라 기존 [[benai-claude-apps-install-as-app]]에 후속 절로 반영 —
+업무 적용 Case로 뉴스레터에도 반영. 조코딩 12-31 숏폼 2건 중 "모션그래픽까지
+잡아먹은 에이전트 스킬"은 해시태그만 있고 설명 실질내용 없어 YouTube 픽으로만
+기록(Case 승격 보류), "2027년엔 노트북에서 페이블 5 돌린다"는 같은 사유로 미반영.
+Jeff Su·지피터스·kooky0ai·Liam Ottley는 장기 정체 지속, Dan Martell·Varun Mayya
+신규 업로드는 주제 무관(각각 자녀 교육·학술 사기 탐지)이라 제외.
+
+AX LABS 블로그는 12-25에서 정체 지속(신규 없음). Simon Willison RSS에서 Amos
+Wenger 인용 글("나는 예술가가 아니라 발명가가 되고 싶었다")을 커뮤니티
+화제·도구 실사용 평가로 뉴스레터에 반영 — 별도 페이지화는 보류(한 사람의 소회,
+정량 데이터 없음). Latent Space의 "#DeClaude" 글(12-29)은 이미 newsletter/2026-12-29.md·
+karpathy-anthropic-post-deletion-declaude로 반영된 사실의 재인용이라 중복
+미반영, "AI Engineer Europe" 연말 결산도 기존 사건 재정리 위주라 미반영.
+Josh Bersin "43,000 Agents Need Managers"(12-27)는 이미
+[[anthropic-agent-economics-bersin-critique]]로 반영돼 있어 중복 생성 안 함.
+Lilian Weng(07-04)·Addy Osmani(09-14)는 각각 장기·중기 정체 지속 재확인. HBI(12-14)·
+McKinsey Insights RSS(최신 12-28, Talent 계열 무관)·MIT Sloan(12-16 재무/조직
+일반론)·Wharton(12-18 의료 주제)·EdSurge·Class Central·Hardman은 전부 신규
+화제성 신호 없음. HBR은 12-31 "7 Things to Stop Doing in 2027" 등 연말 결산·
+리스트형 글 위주로 AI 특화 신규 없음. HN Algolia karpathy/Andrew Ng 쿼리는 신규
+히트 없음(12-22 삭제 논란 재확인뿐, 날짜 범위 밖).
+
+Papers with Code trending 30건 중 `tasks[].slug`에 agent가 들어가는 항목을
+클라이언트 필터링 — **SkyCUA**(실시간 반응형 컴퓨터 사용 에이전트, paper_age_days
+1.9, GitHub 공식 구현·스타 130+)만 신규(2일 이내)로 확인돼 빅 뉴스 한 줄로 반영,
+나머지는 전부 8일 이상 경과했거나 이미 반영된 소재(Freehand 등)의 재노출. HF
+daily papers도 확인했으나 신규 agent 계열 없음. WebSearch로 Gemini 3.8/3.6 Flash
+API 가격이 2027-01-01부로 2배 인상(기존 공지된 프로모션 만료)됨을 확인해 빅 뉴스
+한 줄로 반영, 페이지화는 보류. OpenAI Voyager/GPT-Ada(12-21)는 이미
+[[openai-voyager-gpt-ada-benchmarks]]로 반영돼 있어 재확인만.
+
+newsletter/2027-01-01.md·index.md·timeline.md·wiki/tools/chatgpt.md·
+wiki/players/anthropic.md·wiki/players/openai.md 갱신, raw/2027-01/ 3건 신규 저장
+(openai-chatgpt-desktop-privacy-bypass, anthropic-sift-beacon-dario-security-2027,
+benai-writingly-claude-haiku). 2027-01-01은 금요일이라 Udemy 주간 점검 알림 없음.

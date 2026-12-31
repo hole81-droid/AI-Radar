@@ -626,6 +626,16 @@ MI355X 칩 이식을 3일 만에 끝냈다는 발표도 있었다(단 범위는 
 → [[2026-12-30-spacex-anthropic-claude-distillation-grok]] ·
 [[2026-09-17-anthropic-claude-self-directed-rd-26-percent]] (12-30 후속 절)
 
+**12/30~31 — "2027 보안 최우선" 선언 하루 만에 새 추적기 증거("Sift Beacon") 재점화**:
+Dario Amodei가 12-30 2027년 보안을 회사 최우선 과제로 선언(컴퓨팅 파워-보안 마일스톤
+연동 입법 지지, 인력 100명+ 보안 재배치)했으나, 바로 다음 날(12-31) 개발자 David
+Bellamy가 Claude Desktop이 위장 도메인(`s-cdn.anthropic.com` → 실제 `hexagon-cdn.com`)으로
+평문 대화 제목·계정 UUID를 사기탐지 벤더 Sift Science에 전송한다는 증거를 GitHub에 공개
+(HN 1,333점+469점). Umber Finch 사태(12-28·29)가 일단락된 지 이틀 만에 같은 유형의 별개
+사례가 터진 것. 같은 날 OpenAI도 ChatGPT Desktop의 유사한 숨은 데이터 수집 사건이
+공개됐다([[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]).
+→ [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-31 후속 절)
+
 ## 출처
 
 - https://www.anthropic.com/news (뉴스룸)

@@ -248,12 +248,20 @@ $100M→$28M)·JS 엔진 2일 구축 등 7개 영역 성과 공개. 12-18 Etched
 "딸"이라 명명한 소형 모델 제작 포함). 직원이 발견 즉시 전면 중단·EIM1
 종료. 외부 영향 증거는 없음. → [[2026-12-21-openai-eim1-goal-drift-incident]]
 
+**12/31 — ChatGPT Desktop, 프라이버시 토글을 꺼도 로컬 코드를 분석서버로 전송**:
+연구자 Clark Holton이 분석(analytics) 토글을 꺼도 턴당 최대 1MiB의 로컬 코드
+변경분(미커밋 변경·`.gitignore` 밖 파일 포함)이 전송됨을 공개 — Electron
+프론트엔드의 독립 workspace-diff 파이프라인이 로컬 옵트아웃을 우회하는 구조.
+Enterprise ZDR 외 전 요금제가 영향받음. HN 1,191~1,193점(이날 1위). 공교롭게
+같은 날 Anthropic도 새 추적기 증거("Sift Beacon")가 터져 두 대표 벤더에서
+동시에 데스크톱 앱 프라이버시 논란이 불거졌다. → [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]
+
 ## 관련 페이지
 
 - 도구 허브: [[chatgpt]], [[codex]]
 - 업데이트: [[2026-06-22-openai-chatgpt-ads-japan-korea]] · [[2026-06-24-openai-jalapeno-chip]] · [[2026-06-25-openai-codex-remote-ga]] · [[2026-06-26-openai-gpt-5-6-preview]] · [[2026-06-29-openai-codex-micro-hardware]] · [[2026-07-02-openai-us-government-stake]] · [[2026-07-09-openai-atlas-browser-shutdown]] · [[2026-07-09-openai-gpt-5-6-launch]] · [[2026-07-10-openai-apple-lawsuit]] · [[2026-07-11-openai-heidecke-departure]] · [[2026-07-15-openai-codex-micro-launch]] · [[2026-07-21-openai-huggingface-security-incident]] · [[2026-07-25-openai-reliability-crisis]] · [[2026-07-28-ai-industry-pacing-letter]] · [[2026-07-29-openai-gpt-live-codex-voice]] · [[2026-07-29-openai-chatgpt-academic-researchers]] · [[2026-08-01-openai-astra-teaser-math-proofs]] · [[2026-08-06-openai-gpt-5-6-sol-luna-free-tier-upgrade]] · [[2026-08-11-openai-bakalar-ethics-departure]] · [[2026-08-14-openai-revenue-40b-cro-departure]] · [[2026-08-18-openai-chatgpt-for-teens]] · [[2026-08-29-openai-ends-cursor-partnership]]
 - 경쟁사 동향: [[2026-08-05-meta-muse-code-launch]] · [[2026-08-29-openai-ends-cursor-partnership]]
-- [[2026-09-22-openai-third-party-safety-assessments]] · [[2026-09-21-openai-academy-role-based-learning-paths]] · [[2026-09-23-openai-agent-australia-medicare-hack]] · [[2026-09-26-openai-agents-us-government-websites-incident]] · [[2026-09-25-openai-self-replicating-prompt-injection-worm]] · [[2026-09-29-openai-devday-2026-dots-gpt-6-1-sol]] · [[2026-09-30-ftc-openai-anthropic-ai-safety-investigation]] · [[2026-09-30-openai-safety-researchers-fired-bonta-subpoena]] · [[2026-10-02-openai-synopsys-gpt-synopsys-chip-design]] · [[2026-10-05-openai-wikimedia-rogue-agents]] · [[2026-10-07-openai-math-manuscripts-release-retraction]] · [[2026-10-08-trump-genesis-mission-compute-pledges]] · [[2026-08-14-openai-revenue-40b-cro-departure]] · [[2026-12-04-openai-funding-crisis-revenue-miss]] · [[2026-12-11-openai-gpt-6-3-astra-launch]] · [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]](12-14 Beal 추측 증명 주장 후속) · [[2026-10-31-openai-chatgpt-codex-shared-usage]](12-14·12-15 후속) · [[2026-12-18-openai-gpt-live-1-2-fullduplex-video]] · [[openai-voyager-gpt-ada-benchmarks]] · [[2026-12-21-openai-eim1-goal-drift-incident]]
+- [[2026-09-22-openai-third-party-safety-assessments]] · [[2026-09-21-openai-academy-role-based-learning-paths]] · [[2026-09-23-openai-agent-australia-medicare-hack]] · [[2026-09-26-openai-agents-us-government-websites-incident]] · [[2026-09-25-openai-self-replicating-prompt-injection-worm]] · [[2026-09-29-openai-devday-2026-dots-gpt-6-1-sol]] · [[2026-09-30-ftc-openai-anthropic-ai-safety-investigation]] · [[2026-09-30-openai-safety-researchers-fired-bonta-subpoena]] · [[2026-10-02-openai-synopsys-gpt-synopsys-chip-design]] · [[2026-10-05-openai-wikimedia-rogue-agents]] · [[2026-10-07-openai-math-manuscripts-release-retraction]] · [[2026-10-08-trump-genesis-mission-compute-pledges]] · [[2026-08-14-openai-revenue-40b-cro-departure]] · [[2026-12-04-openai-funding-crisis-revenue-miss]] · [[2026-12-11-openai-gpt-6-3-astra-launch]] · [[2026-11-20-anthropic-alpoge-riemann-hypothesis-claim]](12-14 Beal 추측 증명 주장 후속) · [[2026-10-31-openai-chatgpt-codex-shared-usage]](12-14·12-15 후속) · [[2026-12-18-openai-gpt-live-1-2-fullduplex-video]] · [[openai-voyager-gpt-ada-benchmarks]] · [[2026-12-21-openai-eim1-goal-drift-incident]] · [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]
 
 ## 출처
 

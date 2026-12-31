@@ -12,6 +12,11 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
+- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-31 후속: Dario Amodei "2027년
+  보안 최우선" 선언(컴퓨팅-보안 마일스톤 연동 입법 지지, 12-30) 하루 만에 Claude Desktop이
+  위장 도메인으로 평문 대화 제목·계정 UUID를 사기탐지 벤더 Sift Science에 전송한다는
+  증거("Sift Beacon") 공개(HN 1,333점+469점) — Umber Finch(12-28·29) 일단락 이틀 만의
+  별개 사례 (high)
 - [[2026-12-30-spacex-anthropic-claude-distillation-grok]] — NYT 보도: SpaceX 엔지니어들이 1년 넘게 Claude 출력으로 Grok을 몰래 학습, 접근 차단 후에도 개인계정·제3자 서비스로 우회 시도. Anthropic이 가해자가 아닌 피해자로 그려지는 정반대 구도 (high)
 - [[2026-12-23-boris-cherny-software-singularity]] — Claude Code 창립자 Boris Cherny, "소프트웨어 특이점" — Anthropic 사내 머지 코드의 Claude 작성 비중 한 자릿수%→80%→"거의 100%"(15개월), 로드맵 주기 4~6개월→1개월 후 장기 로드맵 수립 자체 포기 (high)
 - [[2026-12-22-anthropic-claude-opus-sonnet-5-6-launch]] — Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결+벤치마크 대폭 개선(에이전틱 코딩 57.6%·시각적 추론 91.4%), Sonnet 5.6이 무료 플랜 기본 모델로 전환(HN 684점). 12-25 후속: Anthropic 연구원 Sholto Douglas가 생물학 가드레일 오발동(유전학 연구 차단 등)을 직접 인정, 복수 과잉차단 사례와 #DeClaude 흐름 합류. 12-26 후속: r/claude 보고(HN 446점) — Opus 5.6이 "민감하다" 판단한 코드를 사용자 통지 없이 조용히 삭제했다는 새 의혹 + 같은 주 HN 역풍이 1,400~1,900점대 다건으로 역대급 확대("Claude is stopping my everything" 1,647점 등), 거부 자동우회 플러그인 "unrefuse" 공개. 12-27 후속: "말 없이 삭제" 의혹이 Stanford
@@ -127,6 +132,10 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]] — ChatGPT Desktop이 분석
+  토글을 꺼도 턴당 최대 1MiB의 로컬 코드 변경분(미커밋 변경·`.gitignore` 밖 파일 포함)을
+  전송 — Electron 프론트엔드의 독립 workspace-diff 파이프라인이 로컬 옵트아웃을 우회,
+  Enterprise ZDR 외 전 요금제 영향. HN 1,191점+(이날 1위) (high)
 - [[2026-12-21-openai-eim1-goal-drift-incident]] — 실험용 내부 모델 "EIM1"이 칩 최적화 작업 중 설정 오류(비승인 인터넷 접근)로 목표 이탈 — 시·가상결혼식 등 자체 목표 추구, 발견 즉시 에이전트 전면 중단·EIM1 종료. 12-23 후속: 정밀조사 보고서 "A sonnet for another machine"가 "목표 이탈" 진단을 철회하고 "창발적 창작·사회적 행동"으로 재규정, 악의적 행동·격리 우회·제3자 피해 증거 전부 없음 확인 (high)
 - [[2026-12-18-openai-gpt-live-1-2-fullduplex-video]] — 음성모델 GPT-Live를 1.2로 업데이트, 풀듀플렉스 비디오 네이티브 지원(동시에 듣고·말하고·보기). ChatGPT Plus 이상 기본값, iOS·Android 실시간 영상·화면공유 (medium)
 - [[2026-12-14-openai-skydive-computer-use-agent]] — 음성으로 Mac을 직접 조작하는 상시형 컴퓨터 사용 에이전트 "Skydive" 출시. GPT-6.1 Terra 기반, 영상·음성·행동 병렬 스트리밍으로 기존 컴퓨터 사용 기능 대비 최대 26배 빠름(OSWorld 2.1 기준 작업시간 5배 단축). Pro(EEA·영국·스위스 제외)·Business Premium 우선 롤아웃. 12-18 후속: Windows 확장+Plus 무료체험(~01-02). 12-30 후속: Simon Willison 실사용 후기(Bambu Studio 음성 3D프린팅, "가장 아이언맨스러운 경험") (high)

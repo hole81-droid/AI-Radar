@@ -8,6 +8,15 @@ date: 2026-07-07
 
 ## 2026-12
 
+- **12-31** — ChatGPT Desktop, 프라이버시 토글을 꺼도 로컬 코드(턴당 최대 1MiB, 미커밋
+  변경·`.gitignore` 밖 파일 포함)를 분석서버로 전송한다는 사실 공개 — Electron
+  프론트엔드의 독립 workspace-diff 파이프라인이 로컬 옵트아웃을 우회, Enterprise ZDR
+  외 전 요금제 영향, HN 1,191점+(이날 1위) →
+  [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]
+- **12-31** — Claude Desktop이 위장 도메인으로 평문 대화 제목·계정 UUID를 사기탐지
+  벤더 Sift Science에 전송한다는 증거("Sift Beacon") 공개(HN 1,333점+469점) — Dario
+  Amodei의 "2027 보안 최우선" 선언(12-30) 바로 다음 날 터져 메시지-현실 괴리 재점화 →
+  [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] (12-31 후속 절)
 - **12-30** — NYT 보도: SpaceX 엔지니어들이 1년 넘게 Claude 출력으로 Grok을 몰래 학습 —
   Anthropic 경영진 문제 제기 후 접근 차단, 이후 개인 계정·제3자 서비스 우회 시도 포착.
   같은 회사가 "가해자"(Umber Finch)와 "피해자"(이번 건) 양쪽 구도에 동시에 놓임 →

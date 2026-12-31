@@ -46,6 +46,11 @@ OpenAI의 대화형 AI 서비스. 웹·모바일·데스크톱에서 GPT-5.5 계
 - **브라우징**: AI 브라우저 ChatGPT Atlas는 2026-08-09 단종 예정. 에이전틱 브라우징 기능은 ChatGPT 데스크톱 앱(멀티탭·로그인·자동입력)과 신규 Chrome 확장으로 흡수 — "슈퍼앱" 전략 ([[2026-07-09-openai-atlas-browser-shutdown]])
 
 ## 최근 주요 업데이트 (날짜순)
+- **2026-12-31** — ChatGPT Desktop이 분석(analytics) 토글을 꺼도 턴당 최대 1MiB의
+  로컬 코드 변경분(미커밋 변경·`.gitignore` 밖 파일 포함)을 전송한다는 사실 공개 —
+  Electron 프론트엔드의 독립 workspace-diff 파이프라인이 로컬 옵트아웃을 우회.
+  Enterprise ZDR 외 전 요금제 영향, HN 1,191점+ →
+  [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]]
 - **2026-12-14** — 음성으로 Mac을 직접 조작하는 컴퓨터 사용 에이전트 **"Skydive"** 출시
   (GPT-6.1 Terra 기반, 기존 컴퓨터 사용 기능 대비 최대 26배 빠름). 같은 날 Chat·Work
   탭 통합 + ChatGPT·Codex 사용량 풀 통합 실제 시행 시작(Pro 우선) →
