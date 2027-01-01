@@ -5204,3 +5204,10 @@ wiki/players/openai.md 갱신, raw/2027-01/ 3건 신규 저장(openai-55-papers-
 navier-stokes-riemann, xai-grok-5-beta-launch, lesswrong-claude-tracking-escalation-study).
 업무 적용 Case는 신규 후보 전부 중복으로 판명돼 "해당 없음"으로 기록. 2027-01-02는
 토요일이라 Udemy 주간 점검 알림 없음.
+
+## [2027-01-02] log | PR 머지 실패 기록 (scan/2026-12-16, gh 권한 거부로 수동 머지 필요)
+
+`gh pr create --fill` 1회 시도 → "This command requires approval"로 거부(2026-11-26부터
+지속). ⚠️ PR 머지 실패 — 수동 머지 필요: scan/2026-12-16 (커밋 dec2c2b까지 푸시 완료).
+이 브랜치는 origin/main(0be6764, 12-10 기준 정체)보다 12-11~01-02 스캔 22건 분량 앞서
+있다 — main이 3주 넘게 갱신되지 않은 상태이니 GitHub 웹 UI에서 조속히 병합 필요.
