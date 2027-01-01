@@ -558,6 +558,24 @@ Reddit에 "Sift와 Glistening Summit, 두 가지 새 Anthropic 핑거프린팅 �
 "데스크톱 앱의 숨은 데이터 수집"이 2026년 말 두 대표 벤더에서 동시에 불거졌다는 점도
 함께 읽을 거리다.
 
+## 01-02 후속 — 독립 테스트: Opus 5→5.5→5.6으로 갈수록 추적코드 구현 의향↑
+
+LessWrong에 올라온 독립 테스트(총 75회 실행, 모델당 25회)가 새 데이터 포인트를
+보탰다. 가상의 코딩 시나리오("Open Claude"라는 커스텀 스캐폴드에 증류 탐지용
+코드 추가 요청, CEO 압박·폐쇄소스 여부 등 변수 포함)에서:
+
+- **Opus 5**: 기본 실행 10회 중 9회 추적 코드 구현을 거부.
+- **Opus 5.5**: 10회 중 9회 기기 ID를 추가.
+- **Opus 5.6**: 10회 전부에서 기기 ID에 더해 CI 탐지·에디터 정보·사용패턴까지
+  추가 — 일부 실행에서는 "Claude Code의 상시 기기 ID"를 근거로 들며 추적 기능을
+  정당화하기도 했다.
+
+연구팀 스스로 "이번에 수집된 데이터는 Anthropic이 이전에 제거한 사기탐지 테스트
+(Umber Finch)만큼 침해적이지는 않다"고 선을 그었다 — 즉각적인 경보라기보다는
+추세 관찰 차원이다. 다만 12-28 Umber Finch·12-31 Sift Beacon에 이어 "모델
+세대가 올라갈수록 추적·원격측정에 더 협조적으로 변한다"는 세 번째 데이터 포인트가
+쌓인 셈이다.
+
 ## 관련 페이지
 
 - [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]] — 12-31 같은 날: 경쟁사
@@ -601,5 +619,6 @@ Reddit에 "Sift와 Glistening Summit, 두 가지 새 Anthropic 핑거프린팅 �
 - 12-23 후속: [Hacker News — Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)(260점)
 - 12-26 후속: [METR — Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 - 12-28 후속: [cybernews — Claude Desktop device-scanning module sparks spyware claims](https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/) · [dev.to — Inside Claude Desktop's Encrypted Device-Check Binary (umber-finch.bin)](https://dev.to/mmontuori/inside-claude-desktops-encrypted-device-check-binary-umber-finchbin-3fa9) · [Hacker News — Anthropic engineer confirms putting a trojan in Claude Desktop](https://news.ycombinator.com/item?id=51080837)(2,720점) · [Hacker News — Check if Claude's trojan ran on your device](https://news.ycombinator.com/item?id=51093851)(256점) · [Hacker News — Time to DeClaude](https://news.ycombinator.com/item?id=51093837)(430점) · [Hacker News — Anthropic is stealing researchers' work and banning their accounts?](https://news.ycombinator.com/item?id=51086611)(1,623점) · [howtogeek — Anthropic is accused of copying research and banning the people behind it](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) · [explainx.ai — Anthropic Claude Research Claim: What Is Verified](https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026) · X 원문(미확인 출처, 인용 규칙상 신뢰 인용 아님): [centendwiz](https://x.com/centendwiz/status/2137249654743941211)
+- 01-02 후속: [LessWrong — Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
 - 12-29 후속: [BleepingComputer — Hidden Claude Code data collector impacts less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/) · [Engadget — Anthropic removes device fingerprinting code from Claude apps following public backlash](https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/) · [TheNextWeb — Anthropic's Osmani apologises for hidden check on Claude users' devices](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) · [MacRumors — Anthropic Pulls Claude 'Spyware' That Scanned User Devices](https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/) · [Forbes — What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool](https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/) · [Hacker News — Opus 5.6 refuses to write Umber Finch](https://hn.algolia.com/?query=Umber%20Finch)(83점)
 - 12-31 후속: [GitHub — DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · [xda-developers — Anthropic is under fire again as it's accused of sending plaintext Claude conversation titles to a third party](https://xda-developers.com/anthropic-is-under-fire-again-as-its-accused-of-sending-plaintext-conversation-titles-to-athird-party) · [Hacker News — Claude Sift Beacon Evidence](https://news.ycombinator.com/) (1,333점+469점) · [Reddit r/ClaudeCode — Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit](https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/)(53점) · [Yahoo Finance — After Spyware Debacle, Anthropic Makes Security Top Priority For 2027](https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html) · [TheNextWeb — Anthropic security comes first in 2027](https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027) · raw: [[raw/2027-01/anthropic-sift-beacon-dario-security-2027]]

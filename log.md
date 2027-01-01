@@ -5153,3 +5153,54 @@ newsletter/2027-01-01.md·index.md·timeline.md·wiki/tools/chatgpt.md·
 wiki/players/anthropic.md·wiki/players/openai.md 갱신, raw/2027-01/ 3건 신규 저장
 (openai-chatgpt-desktop-privacy-bypass, anthropic-sift-beacon-dario-security-2027,
 benai-writingly-claude-haiku). 2027-01-01은 금요일이라 Udemy 주간 점검 알림 없음.
+
+## [2027-01-02] scan | 항목 약 35건 스크리닝, 반영 9건(신규 update 2건, 기존 페이지 후속 갱신 3건 + 뉴스레터 단독 반영 4건)
+
+구루 1차 채널 5종(Simon Willison·Latent Space·Lilian Weng·Karpathy bearblog(403 유지)·
+Addy Osmani) + HN Algolia 인물쿼리(karpathy·"Andrew Ng", points>50) RSS 확인 — Addy
+Osmani·Lilian Weng은 장기 정체 지속, 인물쿼리 신규 히트 없음(기존 확인분 재확인뿐).
+Karpathy GitHub 저장소는 커밋 갱신만(신규 저장소 없음). Latent Space RSS는 301
+리다이렉트(`latent.space/feed`로 재시도해 정상 확인) — [AINews] Grok 5·#DeClaude 관련
+항목 확인, 전부 아래 반영분과 연결되거나 중복.
+
+국내 AX 블로그(theaxlabs.com)는 최신글이 12-25 "보리스 체르니 12가지 활용법"로
+정체(이미 [[boris-cherny-claude-code-12-tips]]·[[2026-12-23-boris-cherny-software-singularity]]
+로 반영됨, 중복 제외). 기업 인재개발·L&D 3종(Josh Bersin·Harvard Business Impact·
+McKinsey Insights) 중 HBI는 이날 Cloudflare 차단, Bersin 최신글("Anthropic's
+Productivity Model Tested: Why The 43,000 Agents Need Managers", 12-27)은 이미
+[[anthropic-agent-economics-bersin-critique]]로 반영돼 중복 제외. AI 경영·교육 트렌드
+RSS(HBR·MIT Sloan·Wharton·McKinsey·One Useful Thing·Exponential View·AI as Normal
+Technology·EdSurge·Class Central·Hardman)는 전부 화제성 신호 부족 또는 기존 반영
+주제의 반복으로 신규 채택 없음(HBR은 이날도 Cloudflare 차단).
+
+YouTube 9채널 재확인 — Ben AI(12-29·12-30 신규 2건)는 각각 [[benai-claude-always-on-agents]]·
+Writingly 딥다이브(01-01 뉴스레터)와 중복, 장피엠(12-22 구글시트 영상)도 12-23 뉴스레터
+반영분과 동일해 "업무 적용 Case" 신규 후보 없음(오늘자 해당 없음으로 명시). Varun
+Mayya(01-01 "OpenAI's singularity breakthrough explained!")는 YouTube 픽으로 반영.
+AI Frontier Korea는 신규 업로드 없음(최신 12-30은 어제 픽 처리됨).
+
+Papers with Code trending 30건 — SkyCUA(이미 반영)·MiniCPM-o 5.5(agent 슬러그,
+paper_age_days 3.9, 단순 모델 공지 수준이라 미채택)·Agensh 1.5(버전 갱신, 기존
+[[agensh-claude-code-decentralized-multi-agent-harness]]와 동일 계열이라 미채택) 확인,
+신규 페이지화 대상 없음. HF daily papers에서 "webProgramBench"(코딩 에이전트 완전
+재구축 실패율 벤치마크, upvotes 22)를 커뮤니티 화제로 채택.
+
+HN Algolia 키워드 검색(claude code·AI agent, points>30~40, 48h)으로 "Newer Claude
+seems more willing to implement user tracking"(LessWrong, 211점)·"Three low-cost
+models scored above Claude Opus 5.5 on 28 coding tasks"(66점)·"Tell HN: Today I have
+some hope about programming"(155점)를 확보해 도구 실사용 평가·커뮤니티 화제로 반영.
+WebSearch로 Varun Mayya 영상이 가리키는 **OpenAI 55편 동시 수학·물리 주장**(우주검열
+가설 반례·나비어-스톡스·그랜드 리만 가설, 전부 동료검토 전·독립확인 0건)과 **xAI Grok 5
+비공개 베타**(파라미터 1.8조, Intelligence Index 4위)를 확인해 각각 신규 update
+페이지로 반영, 기존 [[2026-09-08-openai-navier-stokes-solved]]·
+[[2026-08-12-xai-grok-4-6-launch]]에 후속 절 추가.
+
+신규 페이지: [[2026-12-31-openai-math-physics-claims-55-papers]]·
+[[2026-12-31-xai-grok-5-beta-launch]]. 기존 페이지 후속 갱신:
+[[2026-09-08-openai-navier-stokes-solved]](12-31 후속)·[[2026-08-12-xai-grok-4-6-launch]]
+(12-31 후속)·[[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]](01-02 후속, Claude
+추적 의향 escalation 연구). newsletter/2027-01-02.md·index.md·timeline.md·
+wiki/players/openai.md 갱신, raw/2027-01/ 3건 신규 저장(openai-55-papers-cosmic-censorship-
+navier-stokes-riemann, xai-grok-5-beta-launch, lesswrong-claude-tracking-escalation-study).
+업무 적용 Case는 신규 후보 전부 중복으로 판명돼 "해당 없음"으로 기록. 2027-01-02는
+토요일이라 Udemy 주간 점검 알림 없음.

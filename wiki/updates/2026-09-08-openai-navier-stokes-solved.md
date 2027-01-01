@@ -121,6 +121,13 @@ One Useful Thing(Ethan Mollick)이 "The Dot and the Swarm"에서 이번 사건�
 > 세밀한 중앙 오케스트레이션보다 공유 컨텍스트만 주고 자율성을 넓게 허용하는
 > 쪽이 규모가 커질수록 유리하다는 관측이 여러 사례에서 겹치고 있다.
 
+## 후속 (2026-12-31) — 같은 회사가 같은 패턴을 4배 규모로 반복: 55편 동시 주장
+
+OpenAI가 `openai/math` 저장소에 나비어-스톡스(Family 388)를 포함해 **우주검열
+가설·그랜드 리만 가설 등 4개 결과군 55편**을 한꺼번에 추가했다 — 전부 미공개
+내부 모델 작성, 동료검토 전. 자세한 내용과 검증 상태는
+[[2026-12-31-openai-math-physics-claims-55-papers]] 참조.
+
 ## 출처
 
 - [OpenAI — On the Navier–Stokes Millennium Prize Problem](https://openai.com/index/navier-stokes-solution/)

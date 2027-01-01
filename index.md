@@ -12,7 +12,10 @@
 ## 업데이트 (wiki/updates/) — 날짜 내림차순
 
 ### Anthropic / Claude
-- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 12-31 후속: Dario Amodei "2027년
+- [[2026-09-12-anthropic-dario-amodei-ai-slowdown-plan]] — 01-02 후속: LessWrong 독립
+  테스트 — Opus 5→5.5→5.6으로 갈수록 가상 코딩 시나리오에서 추적 코드 구현 의향↑
+  (거부 9/10→기기ID 9/10→전방위 추적 10/10), Umber Finch·Sift Beacon에 이은 3번째
+  데이터 포인트. 12-31 후속: Dario Amodei "2027년
   보안 최우선" 선언(컴퓨팅-보안 마일스톤 연동 입법 지지, 12-30) 하루 만에 Claude Desktop이
   위장 도메인으로 평문 대화 제목·계정 UUID를 사기탐지 벤더 Sift Science에 전송한다는
   증거("Sift Beacon") 공개(HN 1,333점+469점) — Umber Finch(12-28·29) 일단락 이틀 만의
@@ -132,6 +135,10 @@
 - [[2026-05-19-karpathy-joins-anthropic]] — Andrej Karpathy, 프리트레이닝 팀 합류 — "Claude로 프리트레이닝 연구를 가속하는" 팀 신설. OpenAI 공동창립자급이 경쟁사로 간 첫 사례 (high)
 
 ### OpenAI
+- [[2026-12-31-openai-math-physics-claims-55-papers]] — 미공개 내부 모델로 우주검열
+  가설 반례·나비어-스톡스 유한시간 붕괴·그랜드 리만 가설 등 4개 결과군 55편 동시
+  공개. 동료검토 전, 독립 확인 0건(01-01 기준) — 09-08 나비어-스톡스 발표와 같은
+  패턴이 4배 규모로 반복, 같은 기간 장외 perp 가격은 11.5% 하락 (high)
 - [[2026-12-31-openai-chatgpt-desktop-code-upload-privacy]] — ChatGPT Desktop이 분석
   토글을 꺼도 턴당 최대 1MiB의 로컬 코드 변경분(미커밋 변경·`.gitignore` 밖 파일 포함)을
   전송 — Electron 프론트엔드의 독립 workspace-diff 파이프라인이 로컬 옵트아웃을 우회,
@@ -240,6 +247,9 @@
 - [[2026-06-18-google-antigravity-cli-transition]] — Gemini CLI→Antigravity 전환 반발 (medium)
 
 ### 기타 업계
+- [[2026-12-31-xai-grok-5-beta-launch]] — xAI, Grok 5 비공개 베타 — 파라미터 1.8조
+  (거의 2배), Artificial Analysis Intelligence Index 4위(60점). Tesla·SpaceX 특화
+  벤치마크는 큰 폭 개선되나 범용 지능은 최상위권 미달 (medium)
 - [[2026-12-24-nvidia-frontier-ai-model-strategy]] — Nvidia 젠슨 황, "프론티어 AI 모델 기업" 선언 — 범용 모델 경쟁 대신 Nemotron·Cosmos·Groot·Alpamayo·BioNeMo 5개 특화 오픈모델 전략, Nemotron-4가 Mistral 5 구동(HN 995점) (medium)
 - [[2026-12-24-latentspace-greptile-ai-code-review-autonomy]] — Latent Space, AI 코드리뷰 스타트업 Greptile CEO 인터뷰 — 고객이 공식 기능보다 먼저 PR 자동 머지 권한을 AI 리뷰 봇에 위임한 사례, 리뷰 모델 v6 Base 치명적 버그 적중률 69.8%(벤더 발표) (medium)
 - [[2026-12-22-skillssh-leaderboardcoup-malware-campaign]] — 코딩 에이전트 스킬 마켓플레이스 skills.sh 전면 오염 "LeaderboardCoup", 악성 스킬 9,100개·가짜 설치 1억+ 건으로 리더보드 조작해 Windows 인포스틸러 유포(JFrog 적발, HN 232점) — 12-13 AI Hulud에 이은 에이전트 설정/스킬 공급망 공격 (high)
